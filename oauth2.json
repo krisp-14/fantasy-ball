@@ -1,0 +1,6 @@
+{
+  "consumer_key": "dj0yJmk9bWM3YXhiVEkxTmZEJmQ9WVdrOU1reFJUSEJXWm5FbWNHbzlNQT09JnM9Y29uc3VtZXJzZWNyZXQmc3Y9MCZ4PTUx",
+  "consumer_secret": "42081801a9d9a5c02217766c3f3025f898f65bf6",
+  "redirect_uri": "http://localhost:8080/",
+  "token_type": "bearer"
+}
