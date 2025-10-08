@@ -1,0 +1,49 @@
+{
+  "scoring_type": "head",
+  "stat_modifiers": {
+    "9004003": {
+      "name": "FGM/A",
+      "modifier": 1.0
+    },
+    "5": {
+      "name": "FG%",
+      "modifier": 1.0
+    },
+    "9007006": {
+      "name": "FTM/A",
+      "modifier": 1.0
+    },
+    "8": {
+      "name": "FT%",
+      "modifier": 1.0
+    },
+    "10": {
+      "name": "3PTM",
+      "modifier": 1.0
+    },
+    "12": {
+      "name": "PTS",
+      "modifier": 1.0
+    },
+    "15": {
+      "name": "REB",
+      "modifier": 1.0
+    },
+    "16": {
+      "name": "AST",
+      "modifier": 1.0
+    },
+    "17": {
+      "name": "ST",
+      "modifier": 1.0
+    },
+    "18": {
+      "name": "BLK",
+      "modifier": 1.0
+    },
+    "19": {
+      "name": "TO",
+      "modifier": 1.0
+    }
+  }
+}

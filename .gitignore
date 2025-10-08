@@ -1,4 +1,8 @@
 learning_guide.md
 oauth2.json
+secrets.json
 steps.md
 .ejson/keys/*
+CLAUDE.md
+token.json
+oauth2_creds_token.json
