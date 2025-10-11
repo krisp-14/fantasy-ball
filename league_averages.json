@@ -1,0 +1,47 @@
+{
+  "fg_pct": {
+    "mean": 0.468,
+    "std": 0.072,
+    "sample_size": 545
+  },
+  "ft_pct": {
+    "mean": 0.76,
+    "std": 0.097,
+    "sample_size": 545
+  },
+  "three_pm": {
+    "mean": 67.803,
+    "std": 61.042,
+    "sample_size": 507
+  },
+  "pts": {
+    "mean": 554.466,
+    "std": 466.262,
+    "sample_size": 545
+  },
+  "reb": {
+    "mean": 216.123,
+    "std": 176.4,
+    "sample_size": 545
+  },
+  "ast": {
+    "mean": 126.485,
+    "std": 125.935,
+    "sample_size": 544
+  },
+  "stl": {
+    "mean": 38.776,
+    "std": 28.298,
+    "sample_size": 540
+  },
+  "blk": {
+    "mean": 25.994,
+    "std": 27.51,
+    "sample_size": 535
+  },
+  "to": {
+    "mean": 65.489,
+    "std": 56.479,
+    "sample_size": 544
+  }
+}

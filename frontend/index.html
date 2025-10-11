@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Basketball Draft Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🏀 Fantasy Basketball Draft Assistant</h1>
+            <div class="header-stats">
+                <span id="pick-number">Pick #4</span>
+                <span id="team-size">Team: 0/13</span>
+            </div>
+        </header>
+
+        <!-- Alert Banner -->
+        <div id="alerts" class="alerts"></div>
+
+        <!-- Main Layout: 3 Columns -->
+        <div class="main-layout">
+            <!-- Left: My Team -->
+            <section class="my-team">
+                <h2>My Team</h2>
+                <div id="my-roster" class="roster-list">
+                    <p class="empty-state">No players drafted yet</p>
+                </div>
+
+                <h3>Category Balance</h3>
+                <div id="category-balance" class="category-grid">
+                    <!-- Will be populated by JS -->
+                </div>
+            </section>
+
+            <!-- Middle: Recommendations -->
+            <section class="recommendations">
+                <div class="section-header">
+                    <h2>Top Recommendations</h2>
+                    <div class="controls">
+                        <input
+                            type="text"
+                            id="search-input"
+                            placeholder="Search players..."
+                            class="search-input"
+                        >
+                        <select id="position-filter" class="filter-select">
+                            <option value="">All Positions</option>
+                            <option value="PG">PG</option>
+                            <option value="SG">SG</option>
+                            <option value="SF">SF</option>
+                            <option value="PF">PF</option>
+                            <option value="C">C</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="recommendations-list" class="player-list">
+                    <!-- Will be populated by JS -->
+                </div>
+            </section>
+
+            <!-- Right: Draft Board -->
+            <section class="draft-board">
+                <h2>Recent Picks</h2>
+                <div id="recent-picks" class="picks-list">
+                    <p class="empty-state">No picks yet</p>
+                </div>
+
+                <div class="draft-actions">
+                    <button id="undo-btn" class="btn btn-secondary" disabled>
+                        Undo Last Pick
+                    </button>
+                    <button id="reset-btn" class="btn btn-danger">
+                        Reset Draft
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Player Detail Modal -->
+        <div id="player-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="player-details">
+                    <!-- Will be populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
