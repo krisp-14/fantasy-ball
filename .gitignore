@@ -1,8 +1,19 @@
-learning_guide.md
-oauth2.json
-secrets.json
-steps.md
+# Private keys (DO NOT COMMIT)
 .ejson/keys/*
-CLAUDE.md
-token.json
+
+# OAuth credentials (encrypted versions are safe)
+oauth2.json
 oauth2_creds_token.json
+secrets.json
+token.json
+
+# Personal notes
+learning_guide.md
+steps.md
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.Python

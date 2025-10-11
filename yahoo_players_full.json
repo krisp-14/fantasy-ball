@@ -1,0 +1,4106 @@
+[
+  {
+    "player_id": "5352",
+    "name": "Nikola Joki\u0107",
+    "team": "DEN",
+    "position": "C"
+  },
+  {
+    "player_id": "10094",
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "position": "C"
+  },
+  {
+    "player_id": "5185",
+    "name": "Giannis Antetokounmpo",
+    "team": "MIL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6022",
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "position": "PG"
+  },
+  {
+    "player_id": "6014",
+    "name": "Luka Don\u010di\u0107",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6512",
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5007",
+    "name": "Anthony Davis",
+    "team": "DAL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5432",
+    "name": "Karl-Anthony Towns",
+    "team": "NYK",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6355",
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5473",
+    "name": "Devin Booker",
+    "team": "PHX",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6016",
+    "name": "Trae Young",
+    "team": "ATL",
+    "position": "PG"
+  },
+  {
+    "player_id": "4563",
+    "name": "James Harden",
+    "team": "LAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5642",
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "position": "C"
+  },
+  {
+    "player_id": "4244",
+    "name": "Kevin Durant",
+    "team": "HOU",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5826",
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "4612",
+    "name": "Stephen Curry",
+    "team": "GSW",
+    "position": "PG"
+  },
+  {
+    "player_id": "6514",
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6413",
+    "name": "Tyrese Maxey",
+    "team": "PHI",
+    "position": "PG"
+  },
+  {
+    "player_id": "10108",
+    "name": "Amen Thompson",
+    "team": "HOU",
+    "position": "PG,SG,SF"
+  },
+  {
+    "player_id": "6044",
+    "name": "Jalen Brunson",
+    "team": "NYK",
+    "position": "PG"
+  },
+  {
+    "player_id": "6702",
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6558",
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "position": "C"
+  },
+  {
+    "player_id": "6692",
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6562",
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "3704",
+    "name": "LeBron James",
+    "team": "LAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6395",
+    "name": "LaMelo Ball",
+    "team": "CHA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6515",
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "position": "SG,SF,PF"
+  },
+  {
+    "player_id": "5602",
+    "name": "Jaylen Brown",
+    "team": "BOS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6548",
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5658",
+    "name": "Pascal Siakam",
+    "team": "IND",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5638",
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5827",
+    "name": "Bam Adebayo",
+    "team": "MIA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5842",
+    "name": "Derrick White",
+    "team": "BOS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6550",
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5663",
+    "name": "Ivica Zubac",
+    "team": "LAC",
+    "position": "C"
+  },
+  {
+    "player_id": "5767",
+    "name": "De'Aaron Fox",
+    "team": "SAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6422",
+    "name": "Desmond Bane",
+    "team": "ORL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6559",
+    "name": "Trey Murphy III",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6015",
+    "name": "Jaren Jackson Jr.",
+    "team": "MEM",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6691",
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "4896",
+    "name": "Kawhi Leonard",
+    "team": "LAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6698",
+    "name": "Dyson Daniels",
+    "team": "ATL",
+    "position": "PG,SG,SF"
+  },
+  {
+    "player_id": "6401",
+    "name": "Deni Avdija",
+    "team": "POR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4912",
+    "name": "Jimmy Butler III",
+    "team": "GSW",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6164",
+    "name": "Ja Morant",
+    "team": "MEM",
+    "position": "PG"
+  },
+  {
+    "player_id": "6163",
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5471",
+    "name": "Myles Turner",
+    "team": "MIL",
+    "position": "C"
+  },
+  {
+    "player_id": "5464",
+    "name": "Kristaps Porzi\u0146\u0123is",
+    "team": "ATL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5294",
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "position": "C"
+  },
+  {
+    "player_id": "10104",
+    "name": "Brandon Miller",
+    "team": "CHA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5471",
+    "name": "Myles Turner",
+    "team": "MIL",
+    "position": "C"
+  },
+  {
+    "player_id": "10468",
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "position": "SF"
+  },
+  {
+    "player_id": "6023",
+    "name": "Miles Bridges",
+    "team": "CHA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4897",
+    "name": "Nikola Vu\u010devi\u0107",
+    "team": "CHI",
+    "position": "C"
+  },
+  {
+    "player_id": "4614",
+    "name": "DeMar DeRozan",
+    "team": "SAC",
+    "position": "SF"
+  },
+  {
+    "player_id": "5601",
+    "name": "Brandon Ingram",
+    "team": "TOR",
+    "position": "SG,SF,PF"
+  },
+  {
+    "player_id": "5769",
+    "name": "Lauri Markkanen",
+    "team": "UTA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6703",
+    "name": "Jalen Duren",
+    "team": "DET",
+    "position": "C"
+  },
+  {
+    "player_id": "6167",
+    "name": "Darius Garland",
+    "team": "CLE",
+    "position": "PG"
+  },
+  {
+    "player_id": "6712",
+    "name": "Walker Kessler",
+    "team": "UTA",
+    "position": "C"
+  },
+  {
+    "player_id": "5324",
+    "name": "Zach LaVine",
+    "team": "SAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5835",
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "position": "C"
+  },
+  {
+    "player_id": "6169",
+    "name": "Coby White",
+    "team": "CHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6417",
+    "name": "Immanuel Quickley",
+    "team": "TOR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5958",
+    "name": "Deandre Ayton",
+    "team": "LAL",
+    "position": "C"
+  },
+  {
+    "player_id": "6175",
+    "name": "Tyler Herro",
+    "team": "MIA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6216",
+    "name": "Jordan Poole",
+    "team": "NOP",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6418",
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "position": "PG"
+  },
+  {
+    "player_id": "6721",
+    "name": "Andrew Nembhard",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5318",
+    "name": "Julius Randle",
+    "team": "MIN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5856",
+    "name": "Isaiah Hartenstein",
+    "team": "OKC",
+    "position": "C"
+  },
+  {
+    "player_id": "5836",
+    "name": "OG Anunoby",
+    "team": "NYK",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4725",
+    "name": "Paul George",
+    "team": "PHI",
+    "position": "SG,SF,PF"
+  },
+  {
+    "player_id": "5197",
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "position": "C"
+  },
+  {
+    "player_id": "5640",
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "position": "C"
+  },
+  {
+    "player_id": "6025",
+    "name": "Michael Porter Jr.",
+    "team": "BKN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10096",
+    "name": "Ausar Thompson",
+    "team": "DET",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5506",
+    "name": "Norman Powell",
+    "team": "MIA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6035",
+    "name": "Anfernee Simons",
+    "team": "BOS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5009",
+    "name": "Bradley Beal",
+    "team": "LAC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "4622",
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6516",
+    "name": "Jalen Suggs",
+    "team": "ORL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6513",
+    "name": "Jalen Green",
+    "team": "PHX",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5640",
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "position": "C"
+  },
+  {
+    "player_id": "6569",
+    "name": "Cam Thomas",
+    "team": "BKN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6711",
+    "name": "Christian Braun",
+    "team": "DEN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10285",
+    "name": "Donovan Clingan",
+    "team": "POR",
+    "position": "C"
+  },
+  {
+    "player_id": "10265",
+    "name": "Matas Buzelis",
+    "team": "CHI",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6705",
+    "name": "Mark Williams",
+    "team": "PHX",
+    "position": "C"
+  },
+  {
+    "player_id": "6696",
+    "name": "Bennedict Mathurin",
+    "team": "IND",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6173",
+    "name": "Cameron Johnson",
+    "team": "DEN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5832",
+    "name": "John Collins",
+    "team": "LAC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6165",
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10274",
+    "name": "Kel'el Ware",
+    "team": "MIA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6398",
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "position": "C"
+  },
+  {
+    "player_id": "6697",
+    "name": "Shaedon Sharpe",
+    "team": "POR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6021",
+    "name": "Mikal Bridges",
+    "team": "NYK",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6403",
+    "name": "Devin Vassell",
+    "team": "SAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6572",
+    "name": "Santi Aldama",
+    "team": "MEM",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5433",
+    "name": "D'Angelo Russell",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6707",
+    "name": "Tari Eason",
+    "team": "HOU",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6218",
+    "name": "Kevin Porter Jr.",
+    "team": "MIL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6695",
+    "name": "Jaden Ivey",
+    "team": "DET",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5161",
+    "name": "CJ McCollum",
+    "team": "WAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5292",
+    "name": "Andrew Wiggins",
+    "team": "MIA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "4622",
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5843",
+    "name": "Josh Hart",
+    "team": "NYK",
+    "position": "SG,SF,PF"
+  },
+  {
+    "player_id": "10288",
+    "name": "Reed Sheppard",
+    "team": "HOU",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6219",
+    "name": "Nic Claxton",
+    "team": "BKN",
+    "position": "C"
+  },
+  {
+    "player_id": "6694",
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6165",
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10100",
+    "name": "Keyonte George",
+    "team": "UTA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5187",
+    "name": "Dennis Schr\u00f6der",
+    "team": "SAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5433",
+    "name": "D'Angelo Russell",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6717",
+    "name": "Nikola Jovi\u0107",
+    "team": "MIA",
+    "position": "PF"
+  },
+  {
+    "player_id": "6028",
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "4901",
+    "name": "Tobias Harris",
+    "team": "DET",
+    "position": "PF"
+  },
+  {
+    "player_id": "6551",
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10287",
+    "name": "Zach Edey",
+    "team": "MEM",
+    "position": "C"
+  },
+  {
+    "player_id": "10065",
+    "name": "Toumani Camara",
+    "team": "POR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5295",
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6420",
+    "name": "Jaden McDaniels",
+    "team": "MIN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6174",
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5482",
+    "name": "Bobby Portis",
+    "team": "MIL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6577",
+    "name": "Herbert Jones",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4892",
+    "name": "Klay Thompson",
+    "team": "DAL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5824",
+    "name": "Malik Monk",
+    "team": "SAC",
+    "position": "SG"
+  },
+  {
+    "player_id": "6549",
+    "name": "Jonathan Kuminga",
+    "team": "GSW",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10107",
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10290",
+    "name": "Stephon Castle",
+    "team": "SAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6018",
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "position": "C"
+  },
+  {
+    "player_id": "3930",
+    "name": "Chris Paul",
+    "team": "LAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "6699",
+    "name": "Jeremy Sochan",
+    "team": "SAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6406",
+    "name": "Aaron Nesmith",
+    "team": "IND",
+    "position": "SF"
+  },
+  {
+    "player_id": "5482",
+    "name": "Bobby Portis",
+    "team": "MIL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6693",
+    "name": "Jabari Smith Jr.",
+    "team": "HOU",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6551",
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10272",
+    "name": "Kyshawn George",
+    "team": "WAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6212",
+    "name": "Ty Jerome",
+    "team": "MEM",
+    "position": "SG"
+  },
+  {
+    "player_id": "10289",
+    "name": "Yves Missi",
+    "team": "NOP",
+    "position": "C"
+  },
+  {
+    "player_id": "6707",
+    "name": "Tari Eason",
+    "team": "HOU",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5840",
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4472",
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "position": "C"
+  },
+  {
+    "player_id": "6226",
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "position": "C"
+  },
+  {
+    "player_id": "6174",
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10315",
+    "name": "Kyle Filipowski",
+    "team": "UTA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10282",
+    "name": "Isaiah Collier",
+    "team": "UTA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10296",
+    "name": "Zaccharie Risacher",
+    "team": "ATL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5582",
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "position": "PG"
+  },
+  {
+    "player_id": "10048",
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "position": "PG"
+  },
+  {
+    "player_id": "10315",
+    "name": "Kyle Filipowski",
+    "team": "UTA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10296",
+    "name": "Zaccharie Risacher",
+    "team": "ATL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5582",
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "position": "PG"
+  },
+  {
+    "player_id": "5764",
+    "name": "Lonzo Ball",
+    "team": "CLE",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5840",
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10462",
+    "name": "Ace Bailey",
+    "team": "UTA",
+    "position": "SF"
+  },
+  {
+    "player_id": "10454",
+    "name": "VJ Edgecombe",
+    "team": "PHI",
+    "position": "SG"
+  },
+  {
+    "player_id": "5660",
+    "name": "Dejounte Murray",
+    "team": "NOP",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6617",
+    "name": "Jay Huff",
+    "team": "IND",
+    "position": "C"
+  },
+  {
+    "player_id": "6581",
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6407",
+    "name": "Cole Anthony",
+    "team": "MIL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10099",
+    "name": "Bilal Coulibaly",
+    "team": "WAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10273",
+    "name": "Bub Carrington",
+    "team": "WAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10276",
+    "name": "Jared McCain",
+    "team": "PHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10448",
+    "name": "Tre Johnson",
+    "team": "WAS",
+    "position": "SG"
+  },
+  {
+    "player_id": "4840",
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10467",
+    "name": "Dylan Harper",
+    "team": "SAS",
+    "position": "SG"
+  },
+  {
+    "player_id": "10118",
+    "name": "Cam Whitmore",
+    "team": "WAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6019",
+    "name": "Collin Sexton",
+    "team": "CHA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6166",
+    "name": "De'Andre Hunter",
+    "team": "CLE",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10110",
+    "name": "Taylor Hendricks",
+    "team": "UTA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10464",
+    "name": "Yang Hansen",
+    "team": "POR",
+    "position": "C"
+  },
+  {
+    "player_id": "5484",
+    "name": "Tyus Jones",
+    "team": "ORL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10450",
+    "name": "Kon Knueppel",
+    "team": "CHA",
+    "position": "SF"
+  },
+  {
+    "player_id": "10095",
+    "name": "Anthony Black",
+    "team": "ORL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6753",
+    "name": "Keon Ellis",
+    "team": "SAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6619",
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4390",
+    "name": "Russell Westbrook",
+    "team": "DEN",
+    "position": "PG"
+  },
+  {
+    "player_id": "10101",
+    "name": "Gradey Dick",
+    "team": "TOR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5858",
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5754",
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6254",
+    "name": "Luguentz Dort",
+    "team": "OKC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5357",
+    "name": "Jordan Clarkson",
+    "team": "NYK",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6048",
+    "name": "Gary Trent Jr.",
+    "team": "MIL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10445",
+    "name": "Egor D\u00ebmin",
+    "team": "BKN",
+    "position": "PG"
+  },
+  {
+    "player_id": "6400",
+    "name": "Obi Toppin",
+    "team": "IND",
+    "position": "PF"
+  },
+  {
+    "player_id": "6597",
+    "name": "Aaron Wiggins",
+    "team": "OKC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5475",
+    "name": "Kelly Oubre Jr.",
+    "team": "PHI",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5073",
+    "name": "Khris Middleton",
+    "team": "WAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5651",
+    "name": "Caris LeVert",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6720",
+    "name": "Peyton Watson",
+    "team": "DEN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10121",
+    "name": "Noah Clowney",
+    "team": "BKN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6556",
+    "name": "Moses Moody",
+    "team": "GSW",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5637",
+    "name": "Buddy Hield",
+    "team": "GSW",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10447",
+    "name": "Khaman Maluach",
+    "team": "PHX",
+    "position": "C"
+  },
+  {
+    "player_id": "10476",
+    "name": "Ryan Kalkbrenner",
+    "team": "CHA",
+    "position": "C"
+  },
+  {
+    "player_id": "6267",
+    "name": "Max Strus",
+    "team": "CLE",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5905",
+    "name": "Royce O'Neale",
+    "team": "PHX",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6210",
+    "name": "Grant Williams",
+    "team": "CHA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10092",
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6171",
+    "name": "Rui Hachimura",
+    "team": "LAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6404",
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5765",
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5012",
+    "name": "Damian Lillard",
+    "team": "POR",
+    "position": "PG"
+  },
+  {
+    "player_id": "5727",
+    "name": "Fred VanVleet",
+    "team": "HOU",
+    "position": "PG"
+  },
+  {
+    "player_id": "4886",
+    "name": "Jonas Valan\u010di\u016bnas",
+    "team": "DEN",
+    "position": "C"
+  },
+  {
+    "player_id": "5159",
+    "name": "Kentavious Caldwell-Pope",
+    "team": "MEM",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "4246",
+    "name": "Mike Conley",
+    "team": "MIN",
+    "position": "PG"
+  },
+  {
+    "player_id": "5650",
+    "name": "Malik Beasley",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5013",
+    "name": "Harrison Barnes",
+    "team": "SAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6754",
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5636",
+    "name": "Kris Dunn",
+    "team": "LAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "4245",
+    "name": "Al Horford",
+    "team": "GSW",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6032",
+    "name": "Grayson Allen",
+    "team": "PHX",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5643",
+    "name": "Taurean Prince",
+    "team": "MIL",
+    "position": "SF"
+  },
+  {
+    "player_id": "6217",
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6206",
+    "name": "Goga Bitadze",
+    "team": "ORL",
+    "position": "C"
+  },
+  {
+    "player_id": "5349",
+    "name": "Spencer Dinwiddie",
+    "team": "CHA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6499",
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5903",
+    "name": "Luke Kornet",
+    "team": "SAS",
+    "position": "C"
+  },
+  {
+    "player_id": "6441",
+    "name": "Isaiah Joe",
+    "team": "OKC",
+    "position": "SG"
+  },
+  {
+    "player_id": "5747",
+    "name": "Derrick Jones Jr.",
+    "team": "LAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6408",
+    "name": "Isaiah Stewart",
+    "team": "DET",
+    "position": "C"
+  },
+  {
+    "player_id": "6073",
+    "name": "Duncan Robinson",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6155",
+    "name": "Haywood Highsmith",
+    "team": "BKN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6030",
+    "name": "Kevin Huerter",
+    "team": "CHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6704",
+    "name": "Ochai Agbaji",
+    "team": "TOR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5194",
+    "name": "Tim Hardaway Jr.",
+    "team": "DEN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6725",
+    "name": "Max Christie",
+    "team": "DAL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5338",
+    "name": "Bogdan Bogdanovi\u0107",
+    "team": "LAC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6578",
+    "name": "Miles McBride",
+    "team": "NYK",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5693",
+    "name": "Dorian Finney-Smith",
+    "team": "HOU",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5768",
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5681",
+    "name": "Georges Niang",
+    "team": "UTA",
+    "position": "PF"
+  },
+  {
+    "player_id": "4487",
+    "name": "Nicolas Batum",
+    "team": "LAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5825",
+    "name": "Luke Kennard",
+    "team": "ATL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5336",
+    "name": "Clint Capela",
+    "team": "HOU",
+    "position": "C"
+  },
+  {
+    "player_id": "5647",
+    "name": "Guerschon Yabusele",
+    "team": "NYK",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6632",
+    "name": "Justin Champagnie",
+    "team": "WAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6402",
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "position": "C"
+  },
+  {
+    "player_id": "6315",
+    "name": "Amir Coffey",
+    "team": "MIL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6552",
+    "name": "Ziaire Williams",
+    "team": "BKN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6452",
+    "name": "Sam Merrill",
+    "team": "CLE",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6613",
+    "name": "Jose Alvarado",
+    "team": "NOP",
+    "position": "PG"
+  },
+  {
+    "player_id": "5476",
+    "name": "Terry Rozier",
+    "team": "MIA",
+    "position": "PG"
+  },
+  {
+    "player_id": "6434",
+    "name": "Nick Richards",
+    "team": "PHX",
+    "position": "C"
+  },
+  {
+    "player_id": "6557",
+    "name": "Corey Kispert",
+    "team": "WAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6433",
+    "name": "Tre Jones",
+    "team": "CHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5823",
+    "name": "Zach Collins",
+    "team": "CHI",
+    "position": "C"
+  },
+  {
+    "player_id": "6563",
+    "name": "Keon Johnson",
+    "team": "BKN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10122",
+    "name": "Brice Sensabaugh",
+    "team": "UTA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5341",
+    "name": "Kyle Anderson",
+    "team": "UTA",
+    "position": "PF"
+  },
+  {
+    "player_id": "5474",
+    "name": "Cameron Payne",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5855",
+    "name": "Thomas Bryant",
+    "team": "CLE",
+    "position": "C"
+  },
+  {
+    "player_id": "5327",
+    "name": "Jusuf Nurki\u0107",
+    "team": "UTA",
+    "position": "C"
+  },
+  {
+    "player_id": "6410",
+    "name": "Josh Green",
+    "team": "CHA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6571",
+    "name": "Day'Ron Sharpe",
+    "team": "BKN",
+    "position": "C"
+  },
+  {
+    "player_id": "5490",
+    "name": "Kevon Looney",
+    "team": "NOP",
+    "position": "C"
+  },
+  {
+    "player_id": "6755",
+    "name": "AJ Green",
+    "team": "MIL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6412",
+    "name": "Precious Achiuwa",
+    "team": "MIA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5164",
+    "name": "Kelly Olynyk",
+    "team": "SAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6076",
+    "name": "Kenrich Williams",
+    "team": "OKC",
+    "position": "PF"
+  },
+  {
+    "player_id": "5739",
+    "name": "Gary Payton II",
+    "team": "GSW",
+    "position": "SG"
+  },
+  {
+    "player_id": "5472",
+    "name": "Trey Lyles",
+    "team": "SAC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6256",
+    "name": "Dean Wade",
+    "team": "CLE",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5192",
+    "name": "Mason Plumlee",
+    "team": "CHA",
+    "position": "C"
+  },
+  {
+    "player_id": "6396",
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "6717",
+    "name": "Nikola Jovi\u0107",
+    "team": "MIA",
+    "position": "PF"
+  },
+  {
+    "player_id": "6724",
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10077",
+    "name": "Jalen Wilson",
+    "team": "BKN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6170",
+    "name": "Jaxson Hayes",
+    "team": "LAL",
+    "position": "C"
+  },
+  {
+    "player_id": "6709",
+    "name": "Jake LaRavia",
+    "team": "LAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6429",
+    "name": "V\u00edt Krej\u010d\u00ed",
+    "team": "ATL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5894",
+    "name": "Chris Boucher",
+    "team": "BOS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6269",
+    "name": "Javonte Green",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6269",
+    "name": "Javonte Green",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6450",
+    "name": "Paul Reed",
+    "team": "DET",
+    "position": "C"
+  },
+  {
+    "player_id": "6766",
+    "name": "Simone Fontecchio",
+    "team": "MIA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6762",
+    "name": "Johnny Juzang",
+    "team": "MIN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10103",
+    "name": "Jarace Walker",
+    "team": "IND",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6224",
+    "name": "Cody Martin",
+    "team": "PHX",
+    "position": "SG,SF,PF"
+  },
+  {
+    "player_id": "10113",
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6582",
+    "name": "Jared Butler",
+    "team": "PHX",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10291",
+    "name": "Dalton Knecht",
+    "team": "LAL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6397",
+    "name": "Isaac Okoro",
+    "team": "CHI",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6574",
+    "name": "Jeremiah Robinson-Earl",
+    "team": "DAL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10080",
+    "name": "Trayce Jackson-Davis",
+    "team": "GSW",
+    "position": "C"
+  },
+  {
+    "player_id": "10292",
+    "name": "Ryan Dunn",
+    "team": "PHX",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10330",
+    "name": "Jonathan Mogbo",
+    "team": "TOR",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10112",
+    "name": "Julian Strawther",
+    "team": "DEN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6733",
+    "name": "Moussa Diabat\u00e9",
+    "team": "CHA",
+    "position": "C"
+  },
+  {
+    "player_id": "10275",
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6053",
+    "name": "Bruce Brown",
+    "team": "DEN",
+    "position": "SG"
+  },
+  {
+    "player_id": "10114",
+    "name": "Marcus Sasser",
+    "team": "DET",
+    "position": "PG"
+  },
+  {
+    "player_id": "10098",
+    "name": "Jordan Hawkins",
+    "team": "NOP",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5600",
+    "name": "Ben Simmons",
+    "team": "LAC",
+    "position": "PG,C"
+  },
+  {
+    "player_id": "4893",
+    "name": "Alec Burks",
+    "team": "MIA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6353",
+    "name": "Gabe Vincent",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5245",
+    "name": "Seth Curry",
+    "team": "GSW",
+    "position": "SG"
+  },
+  {
+    "player_id": "10335",
+    "name": "Adem Bona",
+    "team": "PHI",
+    "position": "C"
+  },
+  {
+    "player_id": "10333",
+    "name": "Jamal Shead",
+    "team": "TOR",
+    "position": "PG"
+  },
+  {
+    "player_id": "6747",
+    "name": "Jabari Walker",
+    "team": "PHI",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6109",
+    "name": "Drew Eubanks",
+    "team": "SAC",
+    "position": "C"
+  },
+  {
+    "player_id": "6596",
+    "name": "Sandro Mamukelashvili",
+    "team": "TOR",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6255",
+    "name": "John Konchar",
+    "team": "MEM",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6036",
+    "name": "Moritz Wagner",
+    "team": "ORL",
+    "position": "C"
+  },
+  {
+    "player_id": "6742",
+    "name": "Karlo Matkovi\u0107",
+    "team": "NOP",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5015",
+    "name": "Andre Drummond",
+    "team": "PHI",
+    "position": "C"
+  },
+  {
+    "player_id": "4469",
+    "name": "Eric Gordon",
+    "team": "PHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6034",
+    "name": "Aaron Holiday",
+    "team": "HOU",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6275",
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6259",
+    "name": "Garrison Mathews",
+    "team": "NYK",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10083",
+    "name": "Julian Phillips",
+    "team": "CHI",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4152",
+    "name": "Kyle Lowry",
+    "team": "PHI",
+    "position": "PG"
+  },
+  {
+    "player_id": "5487",
+    "name": "Larry Nance Jr.",
+    "team": "CLE",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6734",
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10263",
+    "name": "Ronald Holland II",
+    "team": "DET",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6593",
+    "name": "Brandon Boston",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6031",
+    "name": "Josh Okogie",
+    "team": "HOU",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6741",
+    "name": "Tyrese Martin",
+    "team": "BKN",
+    "position": "PG,SG,SF"
+  },
+  {
+    "player_id": "10310",
+    "name": "Justin Edwards",
+    "team": "PHI",
+    "position": "SF"
+  },
+  {
+    "player_id": "6208",
+    "name": "Matisse Thybulle",
+    "team": "POR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10391",
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10125",
+    "name": "Ricky Council IV",
+    "team": "BKN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10278",
+    "name": "Ja'Kobe Walter",
+    "team": "TOR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5497",
+    "name": "Richaun Holmes",
+    "team": "WAS",
+    "position": "C"
+  },
+  {
+    "player_id": "6708",
+    "name": "Dalen Terry",
+    "team": "CHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10120",
+    "name": "Nick Smith Jr.",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6616",
+    "name": "Jordan Goodwin",
+    "team": "PHX",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6444",
+    "name": "KJ Martin",
+    "team": "UTA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6604",
+    "name": "Trendon Watford",
+    "team": "PHI",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10164",
+    "name": "Duop Reath",
+    "team": "POR",
+    "position": "C"
+  },
+  {
+    "player_id": "5667",
+    "name": "Malcolm Brogdon",
+    "team": "NYK",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6234",
+    "name": "Talen Horton-Tucker",
+    "team": "CHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5501",
+    "name": "Pat Connaughton",
+    "team": "CHA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10308",
+    "name": "Quinten Post",
+    "team": "GSW",
+    "position": "C"
+  },
+  {
+    "player_id": "10313",
+    "name": "Oso Ighodaro",
+    "team": "PHX",
+    "position": "C"
+  },
+  {
+    "player_id": "6232",
+    "name": "Bol Bol",
+    "team": "PHX",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10069",
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6722",
+    "name": "Caleb Houstan",
+    "team": "ATL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6276",
+    "name": "DaQuan Jeffries",
+    "team": "CHA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5317",
+    "name": "Marcus Smart",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6017",
+    "name": "Mo Bamba",
+    "team": "UTA",
+    "position": "C"
+  },
+  {
+    "player_id": "10082",
+    "name": "Andre Jackson Jr.",
+    "team": "MIL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6414",
+    "name": "Zeke Nnaji",
+    "team": "DEN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6687",
+    "name": "Lindy Waters III",
+    "team": "SAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6065",
+    "name": "Shake Milton",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6586",
+    "name": "Kessler Edwards",
+    "team": "DEN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5330",
+    "name": "Gary Harris",
+    "team": "MIL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5480",
+    "name": "Delon Wright",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5480",
+    "name": "Delon Wright",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6037",
+    "name": "Landry Shamet",
+    "team": "NYK",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5356",
+    "name": "Dwight Powell",
+    "team": "DAL",
+    "position": "C"
+  },
+  {
+    "player_id": "6636",
+    "name": "Jeff Dowtin Jr.",
+    "team": "PHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6561",
+    "name": "Kai Jones",
+    "team": "DAL",
+    "position": "C"
+  },
+  {
+    "player_id": "6737",
+    "name": "Vince Williams Jr.",
+    "team": "MEM",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6802",
+    "name": "Orlando Robinson",
+    "team": "ORL",
+    "position": "C"
+  },
+  {
+    "player_id": "6463",
+    "name": "Jae'Sean Tate",
+    "team": "HOU",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6038",
+    "name": "Robert Williams III",
+    "team": "POR",
+    "position": "C"
+  },
+  {
+    "player_id": "6052",
+    "name": "Jarred Vanderbilt",
+    "team": "LAL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10078",
+    "name": "Tristan Vukcevic",
+    "team": "WAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6745",
+    "name": "Gui Santos",
+    "team": "GSW",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10119",
+    "name": "Kris Murray",
+    "team": "POR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6614",
+    "name": "Jock Landale",
+    "team": "MEM",
+    "position": "C"
+  },
+  {
+    "player_id": "5864",
+    "name": "Mont\u00e9 Morris",
+    "team": "IND",
+    "position": "PG"
+  },
+  {
+    "player_id": "6751",
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "position": "PG"
+  },
+  {
+    "player_id": "6029",
+    "name": "Lonnie Walker IV",
+    "team": "PHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6727",
+    "name": "Jaden Hardy",
+    "team": "DAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "4906",
+    "name": "Reggie Jackson",
+    "team": "PHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6595",
+    "name": "Charles Bassey",
+    "team": "ATL",
+    "position": "C"
+  },
+  {
+    "player_id": "10145",
+    "name": "Craig Porter Jr.",
+    "team": "CLE",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6047",
+    "name": "Mitchell Robinson",
+    "team": "NYK",
+    "position": "C"
+  },
+  {
+    "player_id": "6058",
+    "name": "Svi Mykhailiuk",
+    "team": "UTA",
+    "position": "SF"
+  },
+  {
+    "player_id": "4247",
+    "name": "Jeff Green",
+    "team": "HOU",
+    "position": "PF"
+  },
+  {
+    "player_id": "6679",
+    "name": "Brandon Williams",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10295",
+    "name": "Tidjane Sala\u00fcn",
+    "team": "CHA",
+    "position": "PF"
+  },
+  {
+    "player_id": "4911",
+    "name": "Cory Joseph",
+    "team": "ORL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6655",
+    "name": "Micah Potter",
+    "team": "SAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10074",
+    "name": "Jalen Pickett",
+    "team": "DEN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5893",
+    "name": "Torrey Craig",
+    "team": "BOS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4391",
+    "name": "Kevin Love",
+    "team": "UTA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6710",
+    "name": "Malaki Branham",
+    "team": "WAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10304",
+    "name": "Ajay Mitchell",
+    "team": "OKC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10086",
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "4497",
+    "name": "DeAndre Jordan",
+    "team": "DEN",
+    "position": "C"
+  },
+  {
+    "player_id": "10338",
+    "name": "Antonio Reeves",
+    "team": "CHA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "4888",
+    "name": "Bismack Biyombo",
+    "team": "SAS",
+    "position": "C"
+  },
+  {
+    "player_id": "5316",
+    "name": "Dant\u00e9 Exum",
+    "team": "DAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10199",
+    "name": "Tosan Evbuomwan",
+    "team": "NYK",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6713",
+    "name": "David Roddy",
+    "team": "TOR",
+    "position": "SF"
+  },
+  {
+    "player_id": "10312",
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6560",
+    "name": "Tre Mann",
+    "team": "CHA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10053",
+    "name": "Keaton Wallace",
+    "team": "ATL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5959",
+    "name": "Marvin Bagley III",
+    "team": "WAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6043",
+    "name": "Jevon Carter",
+    "team": "CHI",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6500",
+    "name": "Trevelin Queen",
+    "team": "ORL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "5892",
+    "name": "Maxi Kleber",
+    "team": "LAL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10323",
+    "name": "KJ Simpson",
+    "team": "CHA",
+    "position": "PG"
+  },
+  {
+    "player_id": "6133",
+    "name": "Jordan McLaughlin",
+    "team": "SAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6715",
+    "name": "Blake Wesley",
+    "team": "POR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6715",
+    "name": "Blake Wesley",
+    "team": "POR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10087",
+    "name": "Colby Jones",
+    "team": "DET",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10070",
+    "name": "GG Jackson",
+    "team": "MEM",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6791",
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6568",
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "position": "PG"
+  },
+  {
+    "player_id": "6735",
+    "name": "Josh Minott",
+    "team": "BOS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6701",
+    "name": "Ousmane Dieng",
+    "team": "OKC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6716",
+    "name": "Wendell Moore Jr.",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "6570",
+    "name": "Jaden Springer",
+    "team": "NOP",
+    "position": "SG"
+  },
+  {
+    "player_id": "5363",
+    "name": "Vasilije Mici\u0107",
+    "team": "MIL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6801",
+    "name": "Jamal Cain",
+    "team": "ORL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6057",
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6411",
+    "name": "Saddiq Bey",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6776",
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5156",
+    "name": "Alex Len",
+    "team": "NYK",
+    "position": "C"
+  },
+  {
+    "player_id": "5163",
+    "name": "Steven Adams",
+    "team": "HOU",
+    "position": "C"
+  },
+  {
+    "player_id": "5323",
+    "name": "Dario \u0160ari\u0107",
+    "team": "SAC",
+    "position": "C"
+  },
+  {
+    "player_id": "5322",
+    "name": "Doug McDermott",
+    "team": "SAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6652",
+    "name": "Dru Smith",
+    "team": "MIA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10342",
+    "name": "Branden Carlson",
+    "team": "OKC",
+    "position": "C"
+  },
+  {
+    "player_id": "10305",
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10116",
+    "name": "Olivier-Maxence Prosper",
+    "team": "MEM",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6603",
+    "name": "A.J. Lawson",
+    "team": "TOR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6723",
+    "name": "Christian Koloko",
+    "team": "LAL",
+    "position": "C"
+  },
+  {
+    "player_id": "10106",
+    "name": "Jett Howard",
+    "team": "ORL",
+    "position": "SF"
+  },
+  {
+    "player_id": "10283",
+    "name": "Cody Williams",
+    "team": "UTA",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10127",
+    "name": "Oscar Tshiebwe",
+    "team": "UTA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "4631",
+    "name": "Taj Gibson",
+    "team": "CHA",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10279",
+    "name": "Jaylon Tyson",
+    "team": "CLE",
+    "position": "SF"
+  },
+  {
+    "player_id": "5321",
+    "name": "Elfrid Payton",
+    "team": "NOP",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "4660",
+    "name": "Patty Mills",
+    "team": "LAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "10332",
+    "name": "Reece Beekman",
+    "team": "ORL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6803",
+    "name": "Jared Rhoden",
+    "team": "TOR",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6399",
+    "name": "Killian Hayes",
+    "team": "CLE",
+    "position": "PG"
+  },
+  {
+    "player_id": "6427",
+    "name": "Xavier Tillman",
+    "team": "BOS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5500",
+    "name": "Josh Richardson",
+    "team": "UTA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "5763",
+    "name": "Markelle Fultz",
+    "team": "SAC",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10147",
+    "name": "Colin Castleton",
+    "team": "ORL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10277",
+    "name": "Baylor Scheierman",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10300",
+    "name": "AJ Johnson",
+    "team": "WAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10064",
+    "name": "Rayan Rupert",
+    "team": "POR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10327",
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "position": "SG"
+  },
+  {
+    "player_id": "10409",
+    "name": "Keion Brooks Jr.",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6579",
+    "name": "JT Thor",
+    "team": "WAS",
+    "position": "PF"
+  },
+  {
+    "player_id": "10084",
+    "name": "Jordan Miller",
+    "team": "LAC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10413",
+    "name": "Alex Reese",
+    "team": "PHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "5822",
+    "name": "Dennis Smith Jr.",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6459",
+    "name": "Lamar Stevens",
+    "team": "MEM",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10281",
+    "name": "Rob Dillingham",
+    "team": "MIN",
+    "position": "PG"
+  },
+  {
+    "player_id": "10117",
+    "name": "Kobe Brown",
+    "team": "LAC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10284",
+    "name": "Dillon Jones",
+    "team": "WAS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "4682",
+    "name": "Garrett Temple",
+    "team": "TOR",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10067",
+    "name": "Hunter Tyson",
+    "team": "DEN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5393",
+    "name": "Joe Ingles",
+    "team": "MIN",
+    "position": "SF"
+  },
+  {
+    "player_id": "5068",
+    "name": "Jae Crowder",
+    "team": "SAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6204",
+    "name": "Chuma Okeke",
+    "team": "CLE",
+    "position": "PF"
+  },
+  {
+    "player_id": "10280",
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10075",
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6471",
+    "name": "Anthony Gill",
+    "team": "WAS",
+    "position": "PF"
+  },
+  {
+    "player_id": "10220",
+    "name": "Trey Jemison III",
+    "team": "NYK",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10079",
+    "name": "Maxwell Lewis",
+    "team": "BKN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6718",
+    "name": "Patrick Baldwin Jr.",
+    "team": "LAC",
+    "position": "PF"
+  },
+  {
+    "player_id": "6772",
+    "name": "Pat Spencer",
+    "team": "GSW",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6356",
+    "name": "James Wiseman",
+    "team": "IND",
+    "position": "C"
+  },
+  {
+    "player_id": "10314",
+    "name": "Tyler Kolek",
+    "team": "NYK",
+    "position": "PG"
+  },
+  {
+    "player_id": "10293",
+    "name": "Devin Carter",
+    "team": "SAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "10341",
+    "name": "Isaac Jones",
+    "team": "SAC",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6020",
+    "name": "Kevin Knox II",
+    "team": "GSW",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6594",
+    "name": "Luka Garza",
+    "team": "BOS",
+    "position": "C"
+  },
+  {
+    "player_id": "6714",
+    "name": "MarJon Beauchamp",
+    "team": "NYK",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10213",
+    "name": "Damion Baugh",
+    "team": "PHX",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6289",
+    "name": "Moses Brown",
+    "team": "DEN",
+    "position": "C"
+  },
+  {
+    "player_id": "10111",
+    "name": "Dariq Whitehead",
+    "team": "BKN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10134",
+    "name": "Jaylen Martin",
+    "team": "WAS",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10109",
+    "name": "Jalen Hood-Schifino",
+    "team": "PHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6750",
+    "name": "Lester Quinones",
+    "team": "ORL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10206",
+    "name": "Drew Peterson",
+    "team": "CHA",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "5841",
+    "name": "Tony Bradley",
+    "team": "IND",
+    "position": "C"
+  },
+  {
+    "player_id": "10262",
+    "name": "Tyler Smith",
+    "team": "MIL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "5733",
+    "name": "Damion Lee",
+    "team": "PHX",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6730",
+    "name": "Bryce McGowens",
+    "team": "NOP",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6782",
+    "name": "Stanley Umude",
+    "team": "SAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10141",
+    "name": "Drew Timme",
+    "team": "BKN",
+    "position": "C"
+  },
+  {
+    "player_id": "4163",
+    "name": "P.J. Tucker",
+    "team": "NYK",
+    "position": "PF"
+  },
+  {
+    "player_id": "10343",
+    "name": "Alex Ducas",
+    "team": "OKC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10311",
+    "name": "Keshad Johnson",
+    "team": "MIA",
+    "position": "PF"
+  },
+  {
+    "player_id": "4894",
+    "name": "Markieff Morris",
+    "team": "LAL",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10317",
+    "name": "Ariel Hukporti",
+    "team": "NYK",
+    "position": "C"
+  },
+  {
+    "player_id": "10416",
+    "name": "RayJ Dennis",
+    "team": "IND",
+    "position": "PG"
+  },
+  {
+    "player_id": "6806",
+    "name": "Nate Williams",
+    "team": "LAL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10339",
+    "name": "Bronny James",
+    "team": "LAL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6654",
+    "name": "Matt Ryan",
+    "team": "NYK",
+    "position": "SF"
+  },
+  {
+    "player_id": "10423",
+    "name": "Elijah Harkless",
+    "team": "UTA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10328",
+    "name": "N'Faly Dante",
+    "team": "ATL",
+    "position": "C"
+  },
+  {
+    "player_id": "10329",
+    "name": "PJ Hall",
+    "team": "MEM",
+    "position": "C"
+  },
+  {
+    "player_id": "10061",
+    "name": "Justin Minaya",
+    "team": "ORL",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10168",
+    "name": "Pete Nance",
+    "team": "MIL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10393",
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10244",
+    "name": "Adam Flagler",
+    "team": "SAS",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10105",
+    "name": "Kobe Bufkin",
+    "team": "BKN",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "6786",
+    "name": "Daeqwon Plowden",
+    "team": "SAC",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10050",
+    "name": "Leonard Miller",
+    "team": "MIN",
+    "position": "PF"
+  },
+  {
+    "player_id": "5862",
+    "name": "Vlatko \u010can\u010dar",
+    "team": "DEN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10088",
+    "name": "Chris Livingston",
+    "team": "MIL",
+    "position": "SF"
+  },
+  {
+    "player_id": "6731",
+    "name": "E.J. Liddell",
+    "team": "BKN",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "10129",
+    "name": "Jacob Toppin",
+    "team": "ATL",
+    "position": "SF"
+  },
+  {
+    "player_id": "10415",
+    "name": "Yuki Kawamura",
+    "team": "CHI",
+    "position": "PG"
+  },
+  {
+    "player_id": "6240",
+    "name": "Jalen McDaniels",
+    "team": "NOP",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6785",
+    "name": "Tyson Etienne",
+    "team": "BKN",
+    "position": "PG"
+  },
+  {
+    "player_id": "10324",
+    "name": "Enrique Freeman",
+    "team": "MIN",
+    "position": "PF"
+  },
+  {
+    "player_id": "10066",
+    "name": "Emoni Bates",
+    "team": "PHI",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6566",
+    "name": "Josh Christopher",
+    "team": "MIA",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10297",
+    "name": "Pac\u00f4me Dadiet",
+    "team": "NYK",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10331",
+    "name": "Bobi Klintman",
+    "team": "DET",
+    "position": "PF"
+  },
+  {
+    "player_id": "6453",
+    "name": "Mason Jones",
+    "team": "SAC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6584",
+    "name": "Isaiah Livers",
+    "team": "PHX",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6743",
+    "name": "JD Davison",
+    "team": "HOU",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10358",
+    "name": "Jackson Rowe",
+    "team": "GSW",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6800",
+    "name": "Jamaree Bouyea",
+    "team": "MIL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10336",
+    "name": "Harrison Ingram",
+    "team": "SAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "4884",
+    "name": "Tristan Thompson",
+    "team": "CLE",
+    "position": "C"
+  },
+  {
+    "player_id": "10337",
+    "name": "Cam Christie",
+    "team": "LAC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "6821",
+    "name": "Ibou Badji",
+    "team": "CHA",
+    "position": "C"
+  },
+  {
+    "player_id": "6326",
+    "name": "Marques Bolden",
+    "team": "GSW",
+    "position": "C"
+  },
+  {
+    "player_id": "6624",
+    "name": "David Duke Jr.",
+    "team": "PHX",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10410",
+    "name": "Emanuel Miller",
+    "team": "CHI",
+    "position": "SF"
+  },
+  {
+    "player_id": "10402",
+    "name": "Jahmir Young",
+    "team": "MIA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10303",
+    "name": "Kevin McCullar Jr.",
+    "team": "NYK",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10397",
+    "name": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "position": "PF"
+  },
+  {
+    "player_id": "6719",
+    "name": "TyTy Washington Jr.",
+    "team": "LAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "10385",
+    "name": "Trey Alexander",
+    "team": "NOP",
+    "position": "SG"
+  },
+  {
+    "player_id": "10148",
+    "name": "Miles Norris",
+    "team": "BOS",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6783",
+    "name": "Jules Bernard",
+    "team": "MIN",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10320",
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "position": "SF"
+  },
+  {
+    "player_id": "10051",
+    "name": "Sidy Cissoko",
+    "team": "POR",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "6673",
+    "name": "Olivier Sarr",
+    "team": "TOR",
+    "position": "C"
+  },
+  {
+    "player_id": "10389",
+    "name": "Jack McVeigh",
+    "team": "HOU",
+    "position": "PF"
+  },
+  {
+    "player_id": "5362",
+    "name": "Thanasis Antetokounmpo",
+    "team": "MIL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10223",
+    "name": "Jazian Gortman",
+    "team": "OKC",
+    "position": "PG"
+  },
+  {
+    "player_id": "6575",
+    "name": "Jason Preston",
+    "team": "LAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "6773",
+    "name": "Mouhamadou Gueye",
+    "team": "CHI",
+    "position": "C"
+  },
+  {
+    "player_id": "10418",
+    "name": "Tolu Smith",
+    "team": "DET",
+    "position": "C"
+  },
+  {
+    "player_id": "5659",
+    "name": "Skal Labissi\u00e8re",
+    "team": "WAS",
+    "position": "PF,C"
+  },
+  {
+    "player_id": "6749",
+    "name": "Alondes Williams",
+    "team": "WAS",
+    "position": "SG"
+  },
+  {
+    "player_id": "6746",
+    "name": "Luke Travers",
+    "team": "CLE",
+    "position": "SF"
+  },
+  {
+    "player_id": "4621",
+    "name": "James Johnson",
+    "team": "IND",
+    "position": "PF"
+  },
+  {
+    "player_id": "10321",
+    "name": "Anton Watson",
+    "team": "LAL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10395",
+    "name": "Trentyn Flowers",
+    "team": "LAC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10089",
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "position": "SF"
+  },
+  {
+    "player_id": "10383",
+    "name": "Isaiah Stevens",
+    "team": "SAC",
+    "position": "PG"
+  },
+  {
+    "player_id": "6761",
+    "name": "Ron Harper Jr.",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10325",
+    "name": "Ulrich Chomche",
+    "team": "TOR",
+    "position": "C"
+  },
+  {
+    "player_id": "10155",
+    "name": "Dexter Dennis",
+    "team": "SAC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10387",
+    "name": "Jesse Edwards",
+    "team": "MIN",
+    "position": "C"
+  },
+  {
+    "player_id": "6767",
+    "name": "Kevon Harris",
+    "team": "HOU",
+    "position": "SG"
+  },
+  {
+    "player_id": "6628",
+    "name": "Mac McClung",
+    "team": "ORL",
+    "position": "PG,SG"
+  },
+  {
+    "player_id": "10367",
+    "name": "Riley Minix",
+    "team": "SAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10456",
+    "name": "Danny Wolf",
+    "team": "BKN",
+    "position": "PF"
+  },
+  {
+    "player_id": "10407",
+    "name": "Max Abmas",
+    "team": "UTA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10486",
+    "name": "Chaz Lanier",
+    "team": "DET",
+    "position": "SG"
+  },
+  {
+    "player_id": "10441",
+    "name": "Yanic Konan Niederh\u00e4user",
+    "team": "LAC",
+    "position": "C"
+  },
+  {
+    "player_id": "10210",
+    "name": "Charles Bediako",
+    "team": "DET",
+    "position": "C"
+  },
+  {
+    "player_id": "10421",
+    "name": "Miller Kopp",
+    "team": "CLE",
+    "position": "SF"
+  },
+  {
+    "player_id": "10301",
+    "name": "Nikola Topi\u0107",
+    "team": "OKC",
+    "position": "PG"
+  },
+  {
+    "player_id": "10520",
+    "name": "R.J. Davis",
+    "team": "LAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6662",
+    "name": "Cameron McGriff",
+    "team": "UTA",
+    "position": "PF"
+  },
+  {
+    "player_id": "10461",
+    "name": "Walter Clayton Jr.",
+    "team": "UTA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10541",
+    "name": "Fanbo Zeng",
+    "team": "BKN",
+    "position": "PF"
+  },
+  {
+    "player_id": "10526",
+    "name": "Norchad Omier",
+    "team": "CLE",
+    "position": "PF"
+  },
+  {
+    "player_id": "10507",
+    "name": "Eric Dixon",
+    "team": "CHA",
+    "position": "PF"
+  },
+  {
+    "player_id": "10480",
+    "name": "Rocco Zikarsky",
+    "team": "MIN",
+    "position": "C"
+  },
+  {
+    "player_id": "10494",
+    "name": "Javon Small",
+    "team": "MEM",
+    "position": "PG"
+  },
+  {
+    "player_id": "10466",
+    "name": "Carter Bryant",
+    "team": "SAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10511",
+    "name": "Ryan Nembhard",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10539",
+    "name": "Christian Shumate",
+    "team": "NOP",
+    "position": "SF"
+  },
+  {
+    "player_id": "10513",
+    "name": "Cameron Matthews",
+    "team": "HOU",
+    "position": "SF"
+  },
+  {
+    "player_id": "10225",
+    "name": "Taevion Kinsey",
+    "team": "GSW",
+    "position": "SG"
+  },
+  {
+    "player_id": "10495",
+    "name": "Rasheer Fleming",
+    "team": "PHX",
+    "position": "PF"
+  },
+  {
+    "player_id": "10286",
+    "name": "DaRon Holmes II",
+    "team": "DEN",
+    "position": "PF"
+  },
+  {
+    "player_id": "10546",
+    "name": "Saint Thomas",
+    "team": "PHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "10400",
+    "name": "Gabe McGlothan",
+    "team": "IND",
+    "position": "PF"
+  },
+  {
+    "player_id": "10479",
+    "name": "Noah Penda",
+    "team": "ORL",
+    "position": "SF"
+  },
+  {
+    "player_id": "10530",
+    "name": "Keshon Gilbert",
+    "team": "WAS",
+    "position": "PG"
+  },
+  {
+    "player_id": "6637",
+    "name": "Ethan Thompson",
+    "team": "MIA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10531",
+    "name": "Jonathan Pierre",
+    "team": "WAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10509",
+    "name": "Tamar Bates",
+    "team": "DEN",
+    "position": "SG"
+  },
+  {
+    "player_id": "10442",
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "10542",
+    "name": "Dawson Garcia",
+    "team": "DET",
+    "position": "PF"
+  },
+  {
+    "player_id": "10474",
+    "name": "Johni Broome",
+    "team": "PHI",
+    "position": "C"
+  },
+  {
+    "player_id": "10455",
+    "name": "Nolan Traore",
+    "team": "BKN",
+    "position": "PG"
+  },
+  {
+    "player_id": "10491",
+    "name": "Jahmai Mashack",
+    "team": "HOU",
+    "position": "SG"
+  },
+  {
+    "player_id": "10475",
+    "name": "Koby Brea",
+    "team": "PHX",
+    "position": "SG"
+  },
+  {
+    "player_id": "10525",
+    "name": "Matthew Cleveland",
+    "team": "DAL",
+    "position": "SG"
+  },
+  {
+    "player_id": "10392",
+    "name": "Tristan Enaruna",
+    "team": "CLE",
+    "position": "SF"
+  },
+  {
+    "player_id": "10527",
+    "name": "Chaney Johnson",
+    "team": "CLE",
+    "position": "PF"
+  },
+  {
+    "player_id": "10444",
+    "name": "Derik Queen",
+    "team": "NOP",
+    "position": "C"
+  },
+  {
+    "player_id": "10449",
+    "name": "Will Riley",
+    "team": "WAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10510",
+    "name": "Dylan Cardwell",
+    "team": "SAC",
+    "position": "C"
+  },
+  {
+    "player_id": "10460",
+    "name": "Joan Beringer",
+    "team": "MIN",
+    "position": "C"
+  },
+  {
+    "player_id": "10538",
+    "name": "Zack Austin",
+    "team": "OKC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10485",
+    "name": "Will Richard",
+    "team": "GSW",
+    "position": "SG"
+  },
+  {
+    "player_id": "10532",
+    "name": "John Poulakidas",
+    "team": "LAC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10505",
+    "name": "Vladislav Goldin",
+    "team": "MIA",
+    "position": "C"
+  },
+  {
+    "player_id": "10503",
+    "name": "RJ Luis Jr.",
+    "team": "BOS",
+    "position": "SG"
+  },
+  {
+    "player_id": "10478",
+    "name": "Brooks Barnhizer",
+    "team": "OKC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10458",
+    "name": "Ben Saraf",
+    "team": "BKN",
+    "position": "SG"
+  },
+  {
+    "player_id": "10515",
+    "name": "Curtis Jones",
+    "team": "DEN",
+    "position": "SG"
+  },
+  {
+    "player_id": "10492",
+    "name": "Taelon Peter",
+    "team": "IND",
+    "position": "SG"
+  },
+  {
+    "player_id": "10161",
+    "name": "Javonte Cooke",
+    "team": "POR",
+    "position": "SG"
+  },
+  {
+    "player_id": "10471",
+    "name": "Mohamed Diawara",
+    "team": "NYK",
+    "position": "PF"
+  },
+  {
+    "player_id": "10493",
+    "name": "John Tonje",
+    "team": "UTA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10537",
+    "name": "Igor Milicic Jr.",
+    "team": "PHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "10440",
+    "name": "Jeremiah Fears",
+    "team": "NOP",
+    "position": "PG"
+  },
+  {
+    "player_id": "10533",
+    "name": "Jahmyl Telfort",
+    "team": "LAC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10463",
+    "name": "Thomas Sorber",
+    "team": "OKC",
+    "position": "C"
+  },
+  {
+    "player_id": "10508",
+    "name": "Caleb Love",
+    "team": "POR",
+    "position": "SG"
+  },
+  {
+    "player_id": "10516",
+    "name": "Chris Ma\u00f1on",
+    "team": "LAL",
+    "position": "SG"
+  },
+  {
+    "player_id": "10457",
+    "name": "Drake Powell",
+    "team": "BKN",
+    "position": "SG"
+  },
+  {
+    "player_id": "10544",
+    "name": "LJ Cryer",
+    "team": "GSW",
+    "position": "PG"
+  },
+  {
+    "player_id": "10518",
+    "name": "Augustas Mar\u010diulionis",
+    "team": "LAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "6590",
+    "name": "Sharife Cooper",
+    "team": "WAS",
+    "position": "PG"
+  },
+  {
+    "player_id": "10524",
+    "name": "Moussa Cisse",
+    "team": "DAL",
+    "position": "C"
+  },
+  {
+    "player_id": "10504",
+    "name": "Miles Kelly",
+    "team": "DAL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10470",
+    "name": "Kobe Sanders",
+    "team": "LAC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10472",
+    "name": "Tyrese Proctor",
+    "team": "CLE",
+    "position": "PG"
+  },
+  {
+    "player_id": "10322",
+    "name": "Nikola \u0110uri\u0161i\u0107",
+    "team": "ATL",
+    "position": "SF"
+  },
+  {
+    "player_id": "10453",
+    "name": "Jase Richardson",
+    "team": "ORL",
+    "position": "SG"
+  },
+  {
+    "player_id": "10512",
+    "name": "CJ Huntley",
+    "team": "PHX",
+    "position": "PF"
+  },
+  {
+    "player_id": "10501",
+    "name": "Hunter Dickinson",
+    "team": "NOP",
+    "position": "C"
+  },
+  {
+    "player_id": "10435",
+    "name": "Taran Armstrong",
+    "team": "GSW",
+    "position": "PG"
+  },
+  {
+    "player_id": "10488",
+    "name": "Adou Thiero",
+    "team": "LAL",
+    "position": "SF"
+  },
+  {
+    "player_id": "10543",
+    "name": "Brice Williams",
+    "team": "DET",
+    "position": "SF"
+  },
+  {
+    "player_id": "10483",
+    "name": "Max Shulga",
+    "team": "BOS",
+    "position": "SG"
+  },
+  {
+    "player_id": "5908",
+    "name": "Nigel Hayes-Davis",
+    "team": "PHX",
+    "position": "PF"
+  },
+  {
+    "player_id": "10452",
+    "name": "Kasparas Jaku\u010dionis",
+    "team": "MIA",
+    "position": "PG"
+  },
+  {
+    "player_id": "10169",
+    "name": "Alex Morales",
+    "team": "ORL",
+    "position": "SG"
+  },
+  {
+    "player_id": "6660",
+    "name": "Malcolm Hill",
+    "team": "PHI",
+    "position": "SF"
+  },
+  {
+    "player_id": "10528",
+    "name": "Lawson Lovering",
+    "team": "MEM",
+    "position": "C"
+  },
+  {
+    "player_id": "10535",
+    "name": "Steven Crowl",
+    "team": "UTA",
+    "position": "C"
+  },
+  {
+    "player_id": "10484",
+    "name": "Alex Toohey",
+    "team": "GSW",
+    "position": "PF"
+  },
+  {
+    "player_id": "10473",
+    "name": "Amari Williams",
+    "team": "BOS",
+    "position": "C"
+  },
+  {
+    "player_id": "10412",
+    "name": "Cormac Ryan",
+    "team": "MIL",
+    "position": "SG"
+  },
+  {
+    "player_id": "6732",
+    "name": "Trevor Keels",
+    "team": "MIA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10506",
+    "name": "Chucky Hepburn",
+    "team": "TOR",
+    "position": "PG"
+  },
+  {
+    "player_id": "10459",
+    "name": "Hugo Gonz\u00e1lez",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10529",
+    "name": "Tyler Burton",
+    "team": "MEM",
+    "position": "SF"
+  },
+  {
+    "player_id": "10547",
+    "name": "Johnell Davis",
+    "team": "ORL",
+    "position": "SG"
+  },
+  {
+    "player_id": "10499",
+    "name": "Hunter Sallis",
+    "team": "PHI",
+    "position": "SG"
+  },
+  {
+    "player_id": "10451",
+    "name": "Asa Newell",
+    "team": "ATL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10536",
+    "name": "Chris Youngblood",
+    "team": "OKC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10465",
+    "name": "Cedric Coward",
+    "team": "MEM",
+    "position": "SG"
+  },
+  {
+    "player_id": "10489",
+    "name": "Jamir Watkins",
+    "team": "WAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10490",
+    "name": "Alijah Martin",
+    "team": "TOR",
+    "position": "SG"
+  },
+  {
+    "player_id": "10545",
+    "name": "Dain Dainja",
+    "team": "MIA",
+    "position": "PF"
+  },
+  {
+    "player_id": "10498",
+    "name": "Sion James",
+    "team": "CHA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10522",
+    "name": "Garrison Brooks",
+    "team": "NOP",
+    "position": "C"
+  },
+  {
+    "player_id": "10502",
+    "name": "Eli John Ndiaye",
+    "team": "ATL",
+    "position": "PF"
+  },
+  {
+    "player_id": "6061",
+    "name": "Alize Johnson",
+    "team": "MIN",
+    "position": "PF"
+  },
+  {
+    "player_id": "10469",
+    "name": "Nique Clifford",
+    "team": "SAC",
+    "position": "SG"
+  },
+  {
+    "player_id": "10519",
+    "name": "Arthur Kaluma",
+    "team": "LAL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10446",
+    "name": "Liam McNeeley",
+    "team": "CHA",
+    "position": "SF"
+  },
+  {
+    "player_id": "10443",
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "position": "PF"
+  },
+  {
+    "player_id": "10523",
+    "name": "Tyrese Samuel",
+    "team": "PHX",
+    "position": "PF"
+  },
+  {
+    "player_id": "10497",
+    "name": "Micah Peavy",
+    "team": "NOP",
+    "position": "SG"
+  },
+  {
+    "player_id": "10487",
+    "name": "Kam Jones",
+    "team": "IND",
+    "position": "SG"
+  },
+  {
+    "player_id": "10500",
+    "name": "Mark Sears",
+    "team": "MIL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10496",
+    "name": "Maxime Raynaud",
+    "team": "SAC",
+    "position": "C"
+  },
+  {
+    "player_id": "10517",
+    "name": "Myron Gardner",
+    "team": "MIA",
+    "position": "SF"
+  },
+  {
+    "player_id": "10477",
+    "name": "Bogoljub Markovi\u0107",
+    "team": "MIL",
+    "position": "PF"
+  },
+  {
+    "player_id": "10372",
+    "name": "David Jones Garcia",
+    "team": "SAS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10540",
+    "name": "Matthew Murrell",
+    "team": "UTA",
+    "position": "SG"
+  },
+  {
+    "player_id": "10482",
+    "name": "Lachlan Olbrich",
+    "team": "CHI",
+    "position": "PF"
+  },
+  {
+    "player_id": "6728",
+    "name": "Kennedy Chandler",
+    "team": "PHI",
+    "position": "PG"
+  },
+  {
+    "player_id": "10481",
+    "name": "Saliou Niang",
+    "team": "CLE",
+    "position": "SF"
+  },
+  {
+    "player_id": "6738",
+    "name": "Kendall Brown",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "6661",
+    "name": "Jalen Crutcher",
+    "team": "ORL",
+    "position": "PG"
+  },
+  {
+    "player_id": "10073",
+    "name": "Seth Lundy",
+    "team": "LAC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10318",
+    "name": "Tristen Newton",
+    "team": "MIN",
+    "position": "PG"
+  },
+  {
+    "player_id": "6280",
+    "name": "Terence Davis",
+    "team": "SAC",
+    "position": "SG,SF"
+  },
+  {
+    "player_id": "10344",
+    "name": "Zyon Pullin",
+    "team": "MIN",
+    "position": "SG"
+  },
+  {
+    "player_id": "6686",
+    "name": "Braxton Key",
+    "team": "MEM",
+    "position": "SF,PF"
+  },
+  {
+    "player_id": "10309",
+    "name": "Jalen Bridges",
+    "team": "BOS",
+    "position": "SF"
+  },
+  {
+    "player_id": "10411",
+    "name": "Malevy Leons",
+    "team": "OKC",
+    "position": "SF"
+  },
+  {
+    "player_id": "10316",
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "position": "PG"
+  }
+]

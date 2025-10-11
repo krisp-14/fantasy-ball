@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "position": "SG,SF,PF",
+    "best_match": "Jamison Battle",
+    "confidence": 0.7285714285714285
+  },
+  {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "position": "C",
+    "best_match": "Tyler Smith",
+    "confidence": 0.7347826086956522
+  },
+  {
+    "name": "Keon Ellis",
+    "team": "SAC",
+    "position": "PG,SG",
+    "best_match": "Mason Jones",
+    "confidence": 0.7761904761904762
+  },
+  {
+    "name": "LaMelo Ball",
+    "team": "CHA",
+    "position": "PG,SG",
+    "best_match": "Lonzo Ball",
+    "confidence": 0.7666666666666666
+  },
+  {
+    "name": "Bobby Portis",
+    "team": "MIL",
+    "position": "PF,C",
+    "best_match": "Bogoljub Marković",
+    "confidence": 0.7137931034482758
+  },
+  {
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "position": "SF,PF",
+    "best_match": "Chris Boucher",
+    "confidence": 0.7347826086956522
+  },
+  {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "position": "SF,PF",
+    "best_match": "Taj Gibson",
+    "confidence": 0.7
+  },
+  {
+    "name": "Russell Westbrook",
+    "team": "FA",
+    "position": "PG",
+    "best_match": "Tyrese Proctor",
+    "confidence": 0.5516129032258065
+  },
+  {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "position": "SF,PF",
+    "best_match": "A.J. Lawson",
+    "confidence": 0.7153846153846154
+  },
+  {
+    "name": "Kevin Huerter",
+    "team": "FA",
+    "position": "SG,SF",
+    "best_match": "Kevin Durant",
+    "confidence": 0.82
+  },
+  {
+    "name": "Hansen Yang",
+    "team": "POR",
+    "position": "C",
+    "best_match": "Yang Hansen",
+    "confidence": 0.8454545454545453
+  },
+  {
+    "name": "Cedi Osman",
+    "team": "FA",
+    "position": "SF,PF",
+    "best_match": "Caleb Houstan",
+    "confidence": 0.7086956521739131
+  },
+  {
+    "name": "Chimezie Metu",
+    "team": "FA",
+    "position": "PF,C",
+    "best_match": "Pacôme Dadiet",
+    "confidence": 0.5615384615384615
+  },
+  {
+    "name": "Ochai Agbaji",
+    "team": "TOR",
+    "position": "SG,SF",
+    "best_match": "Jonathan Mogbo",
+    "confidence": 0.6615384615384616
+  },
+  {
+    "name": "Dalano Banton",
+    "team": "FA",
+    "position": "SG,SF",
+    "best_match": "Brandon Boston",
+    "confidence": 0.6925925925925925
+  },
+  {
+    "name": "Daniel Theis",
+    "team": "FA",
+    "position": "C",
+    "best_match": "Daniel Gafford",
+    "confidence": 0.6384615384615384
+  },
+  {
+    "name": "Marcus Morris Sr.",
+    "team": "FA",
+    "position": "PF,C",
+    "best_match": "Markieff Morris",
+    "confidence": 0.725
+  },
+  {
+    "name": "Cam Reddish",
+    "team": "FA",
+    "position": "SG,SF",
+    "best_match": "Cam Christie",
+    "confidence": 0.7086956521739131
+  },
+  {
+    "name": "Bruno Fernando",
+    "team": "FA",
+    "position": "C",
+    "best_match": "Aaron Gordon",
+    "confidence": 0.5615384615384615
+  },
+  {
+    "name": "Evan Fournier",
+    "team": "FA",
+    "position": "SG,SF",
+    "best_match": "De'Andre Hunter",
+    "confidence": 0.6714285714285714
+  },
+  {
+    "name": "Derrick Rose",
+    "team": "FA",
+    "position": "PG",
+    "best_match": "Derrick White",
+    "confidence": 0.82
+  },
+  {
+    "name": "Malachi Flynn",
+    "team": "FA",
+    "position": "PG",
+    "best_match": "Malcolm Hill",
+    "confidence": 0.56
+  },
+  {
+    "name": "Oshae Brissett",
+    "team": "FA",
+    "position": "SF,PF",
+    "best_match": "Josh Minott",
+    "confidence": 0.66
+  },
+  {
+    "name": "Chris Duarte",
+    "team": "FA",
+    "position": "SG",
+    "best_match": "Chris Mañon",
+    "confidence": 0.7086956521739131
+  },
+  {
+    "name": "Marcus Bagley",
+    "team": "FA",
+    "position": "",
+    "best_match": "Ace Bailey",
+    "confidence": 0.6956521739130435
+  },
+  {
+    "name": "Kylor Kelley",
+    "team": "FA",
+    "position": "",
+    "best_match": "Tyler Kolek",
+    "confidence": 0.6086956521739131
+  },
+  {
+    "name": "Zavier Simpson",
+    "team": "FA",
+    "position": "PG",
+    "best_match": "KJ Simpson",
+    "confidence": 0.7666666666666666
+  },
+  {
+    "name": "Cole Swider",
+    "team": "FA",
+    "position": "PF",
+    "best_match": "Corey Kispert",
+    "confidence": 0.6833333333333333
+  },
+  {
+    "name": "Isaiah Mobley",
+    "team": "FA",
+    "position": "SF,PF",
+    "best_match": "Isaiah Livers",
+    "confidence": 0.7923076923076923
+  },
+  {
+    "name": "Taze Moore",
+    "team": "FA",
+    "position": "",
+    "best_match": "Alex Morales",
+    "confidence": 0.6363636363636364
+  }
+]
