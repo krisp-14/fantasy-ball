@@ -6,6 +6,9 @@ let myTeam = [];
 let draftHistory = [];
 let recommendations = [];
 let allPlayers = [];
+let leagueTeams = [];
+let teamRosters = {}; // { "Team 1": [...players], "Team 2": [...] }
+let currentRecommendations = [];
 
 // ============================================================================
 // API Functions
@@ -77,9 +80,28 @@ async function resetDraft() {
     return await fetchAPI('/reset', { method: 'POST' });
 }
 
+async function refreshInjuries() {
+    return await fetchAPI('/refresh-injuries', { method: 'POST' });
+}
+
+async function markDrafted(playerName, teamName) {
+    return await markPlayerDrafted(playerName, teamName);
+}
+
 // ============================================================================
 // UI Rendering Functions
 // ============================================================================
+
+function getStatusIcon(status) {
+    const icons = {
+        'Out': '🔴',
+        'Day-To-Day': '🟡',
+        'Questionable': '🟠',
+        'Probable': '🟢',
+        'GTD': '🟡'
+    };
+    return icons[status] || '';
+}
 
 function showAlert(message, type = 'info') {
     const alertsContainer = document.getElementById('alerts');
@@ -156,34 +178,59 @@ function renderRecommendations(recs) {
         return;
     }
 
-    container.innerHTML = recs.map((rec, index) => `
-        <div class="player-card" onclick="draftPlayer('${rec.name}')">
-            <div class="player-rank">${index + 1}</div>
-            <div class="player-info">
-                <div class="player-name">${rec.name}</div>
-                <div class="player-position">${rec.position}</div>
-            </div>
-            <div class="player-stats">
-                <div class="stat">
-                    <span class="stat-label">Score</span>
-                    <span class="stat-value">${rec.recommendation_score.toFixed(1)}</span>
+    // Store for later use
+    currentRecommendations = recs;
+
+    container.innerHTML = recs.map((rec, index) => {
+        const injuryBadge = rec.injury_status && rec.injury_status !== 'Healthy'
+            ? `<span class="injury-badge injury-${rec.injury_status.toLowerCase().replace(/\s+/g, '-')}">${getStatusIcon(rec.injury_status)} ${rec.injury_status}</span>`
+            : '';
+
+        // Build team dropdown options
+        const teamOptions = leagueTeams.length > 0
+            ? leagueTeams.map(team => `<option value="${team}">${team}</option>`).join('')
+            : '';
+
+        return `
+            <div class="player-card">
+                <div class="player-rank">${index + 1}</div>
+                <div class="player-info">
+                    <div class="player-name">
+                        ${rec.name}
+                        ${injuryBadge}
+                    </div>
+                    <div class="player-position">${rec.position}</div>
                 </div>
-                <div class="stat">
-                    <span class="stat-label">Rank</span>
-                    <span class="stat-value">#${rec.adjusted_rank}</span>
+                <div class="player-stats">
+                    <div class="stat">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value">${rec.recommendation_score.toFixed(1)}</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Rank</span>
+                        <span class="stat-value">#${rec.adjusted_rank}</span>
+                    </div>
+                </div>
+                <div class="player-reason">${rec.reason}</div>
+                <div class="player-actions">
+                    ${leagueTeams.length > 0 ? `
+                        <select class="team-draft-select" data-player="${rec.name}">
+                            <option value="">Draft as...</option>
+                            <option value="my-team">🏀 My Team</option>
+                            ${teamOptions}
+                        </select>
+                    ` : `
+                        <button class="btn btn-primary" onclick="draftPlayer('${rec.name}')">
+                            Draft
+                        </button>
+                        <button class="btn btn-secondary" onclick="markAsOtherTeam('${rec.name}')">
+                            Other Team
+                        </button>
+                    `}
                 </div>
             </div>
-            <div class="player-reason">${rec.reason}</div>
-            <div class="player-actions">
-                <button class="btn btn-primary" onclick="event.stopPropagation(); draftPlayer('${rec.name}')">
-                    Draft
-                </button>
-                <button class="btn btn-secondary" onclick="event.stopPropagation(); markAsOtherTeam('${rec.name}')">
-                    Other Team
-                </button>
-            </div>
-        </div>
-    `).join('');
+        `;
+    }).join('');
 }
 
 function renderRecentPicks(picks) {
@@ -293,6 +340,208 @@ async function handleResetDraft() {
     }
 }
 
+async function handleRefreshInjuries() {
+    console.log('🏥 handleRefreshInjuries called');
+
+    if (!confirm('This will scrape the latest injury data from ESPN.\n\nThis may take 10-15 seconds. Continue?')) {
+        console.log('User cancelled confirmation');
+        return;
+    }
+
+    console.log('User confirmed, updating button state...');
+    const btn = document.getElementById('refresh-injuries-btn');
+    const originalText = btn.textContent;
+    btn.textContent = '⏳ Updating...';
+    btn.disabled = true;
+
+    try {
+        console.log('Calling refreshInjuries API...');
+        const result = await refreshInjuries();
+        console.log('API Response:', result);
+
+        if (result && result.success) {
+            console.log('Building success message...');
+            const status = result.status_counts || {};
+            let message = `✅ Injuries Updated!\n\n`;
+            message += `Total: ${result.injuries_found} injuries found\n`;
+            message += `Updated: ${result.players_updated} players\n\n`;
+            message += `Breakdown:\n`;
+
+            if (status.Out) message += `❌ Out: ${status.Out}\n`;
+            if (status.DTD) message += `🤕 Day-to-Day: ${status.DTD}\n`;
+            if (status.Questionable) message += `⚠️ Questionable: ${status.Questionable}\n`;
+            if (status.Probable) message += `🟡 Probable: ${status.Probable}\n`;
+
+            console.log('Final message:', message);
+            console.log('Showing alert...');
+            showAlert(message, 'success');
+            console.log('Alert shown, refreshing recommendations...');
+
+            await refreshRecommendations();
+            console.log('Recommendations refreshed');
+        } else {
+            console.log('API returned failure:', result);
+            showAlert(`❌ Failed to update injuries: ${result?.error || 'Unknown error'}`, 'error');
+        }
+    } catch (error) {
+        console.error('Error in handleRefreshInjuries:', error);
+        showAlert('❌ Failed to connect to injury data source', 'error');
+    } finally {
+        console.log('Restoring button state...');
+        btn.textContent = originalText;
+        btn.disabled = false;
+        console.log('Done');
+    }
+}
+
+// ============================================================================
+// Team Management Functions
+// ============================================================================
+
+function showTeamSetupModal() {
+    const modal = document.getElementById('team-setup-modal');
+    modal.classList.remove('hidden');
+
+    // Load saved teams if they exist
+    const savedTeams = localStorage.getItem('leagueTeams');
+    if (savedTeams) {
+        const teams = JSON.parse(savedTeams);
+        teams.forEach((team, index) => {
+            const input = document.getElementById(`team-${index + 1}`);
+            if (input) input.value = team;
+        });
+    }
+}
+
+function saveTeams() {
+    leagueTeams = [];
+    teamRosters = {};
+
+    for (let i = 1; i <= 12; i++) {
+        const input = document.getElementById(`team-${i}`);
+        const teamName = input.value.trim() || `Team ${i}`;
+        leagueTeams.push(teamName);
+        teamRosters[teamName] = [];
+    }
+
+    // Save to localStorage
+    localStorage.setItem('leagueTeams', JSON.stringify(leagueTeams));
+    localStorage.setItem('teamRosters', JSON.stringify(teamRosters));
+
+    // Close modal
+    document.getElementById('team-setup-modal').classList.add('hidden');
+
+    // Render team tabs
+    renderTeamTabs();
+
+    // Refresh recommendations to show new dropdowns
+    refreshRecommendations();
+
+    showAlert(`✅ Saved ${leagueTeams.length} teams!`, 'success');
+}
+
+function loadTeams() {
+    const savedTeams = localStorage.getItem('leagueTeams');
+    const savedRosters = localStorage.getItem('teamRosters');
+
+    if (savedTeams) {
+        leagueTeams = JSON.parse(savedTeams);
+        teamRosters = savedRosters ? JSON.parse(savedRosters) : {};
+        renderTeamTabs();
+    }
+}
+
+function renderTeamTabs() {
+    const container = document.getElementById('team-tabs');
+    if (!container) return;
+
+    if (leagueTeams.length === 0) {
+        container.innerHTML = '<p class="empty-state">Setup teams to view rosters</p>';
+        return;
+    }
+
+    container.innerHTML = leagueTeams.map(team => `
+        <button class="team-tab" data-team="${team}">
+            ${team} (${(teamRosters[team] || []).length})
+        </button>
+    `).join('');
+
+    // Add click handlers
+    document.querySelectorAll('.team-tab').forEach(btn => {
+        btn.addEventListener('click', () => showTeamRoster(btn.dataset.team));
+    });
+}
+
+function showTeamRoster(teamName) {
+    const container = document.getElementById('team-roster-display');
+    const roster = teamRosters[teamName] || [];
+
+    // Highlight active tab
+    document.querySelectorAll('.team-tab').forEach(tab => {
+        tab.classList.toggle('active', tab.dataset.team === teamName);
+    });
+
+    if (roster.length === 0) {
+        container.innerHTML = `<p class="empty-state">${teamName} hasn't drafted yet</p>`;
+        return;
+    }
+
+    container.innerHTML = `
+        <h4>${teamName} Roster (${roster.length})</h4>
+        <div class="roster-players">
+            ${roster.map(player => `
+                <div class="roster-player">
+                    <strong>${player.name}</strong>
+                    <span class="position-badge">${player.position}</span>
+                </div>
+            `).join('')}
+        </div>
+    `;
+}
+
+async function handleTeamDraft(playerName, teamName) {
+    try {
+        // Mark as drafted by other team
+        await markDrafted(playerName, teamName);
+
+        // Add to team roster locally
+        if (!teamRosters[teamName]) teamRosters[teamName] = [];
+
+        // Get player details
+        const player = currentRecommendations.find(p => p.name === playerName);
+        if (player) {
+            teamRosters[teamName].push(player);
+            localStorage.setItem('teamRosters', JSON.stringify(teamRosters));
+        }
+
+        // Refresh data
+        await refreshData();
+
+        // Update team tabs
+        renderTeamTabs();
+
+        // Show notification
+        showNotification(`${teamName} drafted ${playerName}`);
+
+    } catch (error) {
+        console.error('Error drafting player:', error);
+        showAlert(`Failed to draft ${playerName} for ${teamName}`, 'error');
+    }
+}
+
+function showNotification(message) {
+    const notification = document.createElement('div');
+    notification.className = 'notification';
+    notification.textContent = message;
+    document.body.appendChild(notification);
+
+    setTimeout(() => notification.classList.add('show'), 10);
+    setTimeout(() => {
+        notification.classList.remove('show');
+        setTimeout(() => notification.remove(), 300);
+    }, 3000);
+}
+
 // ============================================================================
 // Data Refresh
 // ============================================================================
@@ -356,6 +605,9 @@ async function refreshAlerts() {
 // ============================================================================
 
 document.addEventListener('DOMContentLoaded', () => {
+    // Load teams first
+    loadTeams();
+
     // Search input
     const searchInput = document.getElementById('search-input');
     let searchTimeout;
@@ -375,6 +627,50 @@ document.addEventListener('DOMContentLoaded', () => {
     // Reset button
     const resetBtn = document.getElementById('reset-btn');
     resetBtn.addEventListener('click', handleResetDraft);
+
+    // Refresh injuries button
+    const refreshInjuriesBtn = document.getElementById('refresh-injuries-btn');
+    refreshInjuriesBtn.addEventListener('click', handleRefreshInjuries);
+
+    // Setup teams button
+    const setupTeamsBtn = document.getElementById('setup-teams-btn');
+    if (setupTeamsBtn) {
+        setupTeamsBtn.addEventListener('click', showTeamSetupModal);
+    }
+
+    // Save teams button
+    const saveTeamsBtn = document.getElementById('save-teams-btn');
+    if (saveTeamsBtn) {
+        saveTeamsBtn.addEventListener('click', saveTeams);
+    }
+
+    // Close team setup modal on overlay click
+    const teamSetupModal = document.getElementById('team-setup-modal');
+    const modalOverlay = teamSetupModal?.querySelector('.modal-overlay');
+    if (modalOverlay) {
+        modalOverlay.addEventListener('click', () => {
+            teamSetupModal.classList.add('hidden');
+        });
+    }
+
+    // Event delegation for team draft dropdowns
+    document.addEventListener('change', async (e) => {
+        if (e.target.classList.contains('team-draft-select')) {
+            const playerName = e.target.dataset.player;
+            const teamName = e.target.value;
+
+            if (!teamName) return;
+
+            if (teamName === 'my-team') {
+                await draftPlayer(playerName);
+            } else {
+                await handleTeamDraft(playerName, teamName);
+            }
+
+            // Reset dropdown
+            e.target.value = '';
+        }
+    });
 
     // Modal close
     const modal = document.getElementById('player-modal');

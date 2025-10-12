@@ -4,6 +4,7 @@ import json
 from difflib import SequenceMatcher
 import team_manager
 from recommendation_engine import get_recommendations
+from injury_scraper import get_injuries, update_player_injuries
 
 app = Flask(__name__)
 CORS(app)
@@ -489,6 +490,49 @@ def reset_draft():
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 
+@app.route('/api/refresh-injuries', methods=['POST'])
+def refresh_injuries():
+    """
+    Scrape latest injuries from ESPN and update player database
+    """
+    try:
+        print("\n🏥 Refreshing injury data from ESPN...")
+
+        # Force fresh scrape
+        injuries = get_injuries()
+
+        # Update player database
+        updated_count = update_player_injuries()
+
+        # Reload players_db in memory
+        global players_db
+        players_db = load_json('players_database.json')
+
+        print(f"✅ Updated {updated_count} players with injury data")
+
+        # Count by status
+        status_counts = {}
+        for injury in injuries:
+            status = injury.get('status', 'Unknown')
+            status_counts[status] = status_counts.get(status, 0) + 1
+
+        return jsonify({
+            'success': True,
+            'injuries_found': len(injuries),
+            'players_updated': updated_count,
+            'status_counts': status_counts,
+            'message': f"Updated {updated_count} players with injury data"
+        })
+
+    except Exception as e:
+        print(f"❌ Error refreshing injuries: {str(e)}")
+        import traceback
+        traceback.print_exc()
+        return jsonify({
+            'success': False,
+            'error': str(e)
+        }), 500
+
 # ============================================================================
 # MAIN
 # ============================================================================
@@ -500,6 +544,14 @@ if __name__ == '__main__':
 
     # Load data
     load_all_data()
+
+    # Load initial injury data on startup
+    try:
+        print("🏥 Loading initial injury data...")
+        update_player_injuries()
+        print("✅ Injury data loaded")
+    except Exception as e:
+        print(f"⚠️ Could not load initial injuries: {e}")
 
     print("\n📡 Starting Flask server on http://localhost:5001")
     print("📋 Available endpoints:")

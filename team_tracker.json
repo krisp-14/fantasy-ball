@@ -1,10 +1,6 @@
 {
   "my_team": {
-    "players": [
-      "Nikola Jokic",
-      "Shai Gilgeous-Alexander",
-      "Anthony Edwards"
-    ],
+    "players": [],
     "roster_spots": {
       "PG": 0,
       "SG": 0,
@@ -15,41 +11,41 @@
       "BENCH": 0
     },
     "category_totals": {
-      "fg_pct_sum": 1.555,
-      "fg_pct_count": 3,
-      "ft_pct_sum": 2.5309999999999997,
-      "ft_pct_count": 3,
-      "three_pm": 640.1,
-      "pts": 6742.4,
-      "reb": 1798.9,
-      "ast": 1635.1,
-      "stl": 348.3,
-      "blk": 177.0,
-      "to": 665.4
+      "fg_pct_sum": 0,
+      "fg_pct_count": 0,
+      "ft_pct_sum": 0,
+      "ft_pct_count": 0,
+      "three_pm": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0
     },
     "category_z_scores": {
-      "fg_pct": 2.0999999999999996,
-      "ft_pct": 2.58,
-      "three_pm": 7.16,
-      "pts": 10.889999999999999,
-      "reb": 6.52,
-      "ast": 9.96,
-      "stl": 8.19,
-      "blk": 3.6099999999999994,
-      "to": -8.3
+      "fg_pct": 0,
+      "ft_pct": 0,
+      "three_pm": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0
     },
     "category_strength": {
       "fg_pct": 0,
       "ft_pct": 0,
-      "three_pm": 2,
-      "pts": 2,
-      "reb": 2,
-      "ast": 2,
-      "stl": 2,
-      "blk": 1,
-      "to": -2
+      "three_pm": 0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0
     }
   },
-  "picks_made": 3,
+  "picks_made": 0,
   "next_pick": 4
 }

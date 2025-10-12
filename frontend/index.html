@@ -14,6 +14,8 @@
             <div class="header-stats">
                 <span id="pick-number">Pick #4</span>
                 <span id="team-size">Team: 0/13</span>
+                <button id="setup-teams-btn" class="btn btn-info">⚙️ Setup Teams</button>
+                <button id="refresh-injuries-btn" class="btn btn-secondary">🏥 Update Injuries</button>
             </div>
         </header>
 
@@ -62,11 +64,19 @@
                 </div>
             </section>
 
-            <!-- Right: Draft Board -->
+            <!-- Right: Draft Board & Team Rosters -->
             <section class="draft-board">
                 <h2>Recent Picks</h2>
                 <div id="recent-picks" class="picks-list">
                     <p class="empty-state">No picks yet</p>
+                </div>
+
+                <h3>Team Rosters</h3>
+                <div class="team-tabs" id="team-tabs">
+                    <!-- Team tabs will be populated by JS -->
+                </div>
+                <div id="team-roster-display" class="team-roster-content">
+                    <p class="empty-state">Select a team to view roster</p>
                 </div>
 
                 <div class="draft-actions">
@@ -78,6 +88,72 @@
                     </button>
                 </div>
             </section>
+        </div>
+
+        <!-- Team Setup Modal -->
+        <div id="team-setup-modal" class="modal hidden">
+            <div class="modal-overlay"></div>
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h2>⚙️ League Setup</h2>
+                    <p class="modal-subtitle">Enter the 12 teams in your draft order</p>
+                </div>
+                <div class="modal-body">
+                    <div class="team-setup-grid">
+                        <div class="team-input-group">
+                            <label>Pick 1:</label>
+                            <input type="text" id="team-1" class="team-input" placeholder="Team 1 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 2:</label>
+                            <input type="text" id="team-2" class="team-input" placeholder="Team 2 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 3:</label>
+                            <input type="text" id="team-3" class="team-input" placeholder="Team 3 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 4:</label>
+                            <input type="text" id="team-4" class="team-input" placeholder="Your Team" value="My Team">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 5:</label>
+                            <input type="text" id="team-5" class="team-input" placeholder="Team 5 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 6:</label>
+                            <input type="text" id="team-6" class="team-input" placeholder="Team 6 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 7:</label>
+                            <input type="text" id="team-7" class="team-input" placeholder="Team 7 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 8:</label>
+                            <input type="text" id="team-8" class="team-input" placeholder="Team 8 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 9:</label>
+                            <input type="text" id="team-9" class="team-input" placeholder="Team 9 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 10:</label>
+                            <input type="text" id="team-10" class="team-input" placeholder="Team 10 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 11:</label>
+                            <input type="text" id="team-11" class="team-input" placeholder="Team 11 Name">
+                        </div>
+                        <div class="team-input-group">
+                            <label>Pick 12:</label>
+                            <input type="text" id="team-12" class="team-input" placeholder="Team 12 Name">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="save-teams-btn" class="btn btn-success btn-lg">✅ Save Teams & Start Draft</button>
+                </div>
+            </div>
         </div>
 
         <!-- Player Detail Modal -->

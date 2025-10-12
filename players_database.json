@@ -41,7 +41,10 @@
     "value_rank": 1,
     "position_multiplier": 1.1,
     "adjusted_value": 18.66,
-    "adjusted_rank": 1
+    "adjusted_rank": 1,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "victorwembanyama_sa",
@@ -85,7 +88,10 @@
     "value_rank": 2,
     "position_multiplier": 1.1,
     "adjusted_value": 16.1,
-    "adjusted_rank": 2
+    "adjusted_rank": 2,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "shaigilgeousalexander_okc",
@@ -129,7 +135,10 @@
     "value_rank": 3,
     "position_multiplier": 0.98,
     "adjusted_value": 13.82,
-    "adjusted_rank": 3
+    "adjusted_rank": 3,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Gilgeous-Alexander is not in the starting lineup for Saturday's preseason game against the Pacers due to rest-related reasons.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "lukadoncic_lal",
@@ -173,7 +182,10 @@
     "value_rank": 4,
     "position_multiplier": 0.98,
     "adjusted_value": 12.13,
-    "adjusted_rank": 4
+    "adjusted_rank": 4,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "anthonydavis_dal",
@@ -217,7 +229,10 @@
     "value_rank": 7,
     "position_multiplier": 1.1,
     "adjusted_value": 11.64,
-    "adjusted_rank": 5
+    "adjusted_rank": 5,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "anthonyedwards_min",
@@ -261,7 +276,10 @@
     "value_rank": 5,
     "position_multiplier": 0.98,
     "adjusted_value": 11.42,
-    "adjusted_rank": 6
+    "adjusted_rank": 6,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "derrickwhite_bos",
@@ -305,7 +323,10 @@
     "value_rank": 6,
     "position_multiplier": 0.98,
     "adjusted_value": 10.76,
-    "adjusted_rank": 7
+    "adjusted_rank": 7,
+    "injury_status": "DTD",
+    "injury_description": "Oct 10: White is not starting in Friday's preseason game against the Raptors, Jay King of The Athletic reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "domantassabonis_sac",
@@ -349,7 +370,10 @@
     "value_rank": 9,
     "position_multiplier": 1.1,
     "adjusted_value": 10.49,
-    "adjusted_rank": 8
+    "adjusted_rank": 8,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "giannisantetokounmpo_mil",
@@ -393,7 +417,10 @@
     "value_rank": 10,
     "position_multiplier": 1.1,
     "adjusted_value": 10.19,
-    "adjusted_rank": 9
+    "adjusted_rank": 9,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamesharden_lac",
@@ -437,7 +464,10 @@
     "value_rank": 8,
     "position_multiplier": 0.98,
     "adjusted_value": 9.63,
-    "adjusted_rank": 10
+    "adjusted_rank": 10,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "evanmobley_cle",
@@ -481,7 +511,10 @@
     "value_rank": 16,
     "position_multiplier": 1.1,
     "adjusted_value": 9.57,
-    "adjusted_rank": 11
+    "adjusted_rank": 11,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "karlanthonytowns_ny",
@@ -525,7 +558,10 @@
     "value_rank": 17,
     "position_multiplier": 1.1,
     "adjusted_value": 9.39,
-    "adjusted_rank": 12
+    "adjusted_rank": 12,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alperensengn_hou",
@@ -569,7 +605,10 @@
     "value_rank": 18,
     "position_multiplier": 1.1,
     "adjusted_value": 9.39,
-    "adjusted_rank": 13
+    "adjusted_rank": 13,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "pascalsiakam_ind",
@@ -613,7 +652,10 @@
     "value_rank": 20,
     "position_multiplier": 1.1,
     "adjusted_value": 9.01,
-    "adjusted_rank": 14
+    "adjusted_rank": 14,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "scottiebarnes_tor",
@@ -657,7 +699,10 @@
     "value_rank": 22,
     "position_multiplier": 1.1,
     "adjusted_value": 8.97,
-    "adjusted_rank": 15
+    "adjusted_rank": 15,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "amenthompson_hou",
@@ -701,7 +746,10 @@
     "value_rank": 11,
     "position_multiplier": 0.98,
     "adjusted_value": 8.94,
-    "adjusted_rank": 16
+    "adjusted_rank": 16,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "donovanmitchell_cle",
@@ -745,7 +793,10 @@
     "value_rank": 12,
     "position_multiplier": 0.98,
     "adjusted_value": 8.92,
-    "adjusted_rank": 17
+    "adjusted_rank": 17,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tyresemaxey_phi",
@@ -789,7 +840,10 @@
     "value_rank": 13,
     "position_multiplier": 0.98,
     "adjusted_value": 8.86,
-    "adjusted_rank": 18
+    "adjusted_rank": 18,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "stephencurry_gs",
@@ -833,7 +887,10 @@
     "value_rank": 14,
     "position_multiplier": 0.98,
     "adjusted_value": 8.71,
-    "adjusted_rank": 19
+    "adjusted_rank": 19,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "cadecunningham_det",
@@ -877,7 +934,10 @@
     "value_rank": 15,
     "position_multiplier": 0.98,
     "adjusted_value": 8.59,
-    "adjusted_rank": 20
+    "adjusted_rank": 20,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jarrettallen_cle",
@@ -921,7 +981,10 @@
     "value_rank": 27,
     "position_multiplier": 1.1,
     "adjusted_value": 8.44,
-    "adjusted_rank": 21
+    "adjusted_rank": 21,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "michaelporterjr_bkn",
@@ -965,7 +1028,10 @@
     "value_rank": 28,
     "position_multiplier": 1.1,
     "adjusted_value": 8.42,
-    "adjusted_rank": 22
+    "adjusted_rank": 22,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenwilliams_okc",
@@ -1009,7 +1075,10 @@
     "value_rank": 29,
     "position_multiplier": 1.1,
     "adjusted_value": 8.21,
-    "adjusted_rank": 23
+    "adjusted_rank": 23,
+    "injury_status": "DTD",
+    "injury_description": "Sep 29: Williams said Monday at Media Day that he still has a ways to go with his wrist recovery, Clemente Almanza of USA Today reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "rudygobert_min",
@@ -1053,7 +1122,10 @@
     "value_rank": 30,
     "position_multiplier": 1.1,
     "adjusted_value": 8.16,
-    "adjusted_rank": 24
+    "adjusted_rank": 24,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "devinbooker_pho",
@@ -1097,7 +1169,10 @@
     "value_rank": 19,
     "position_multiplier": 0.98,
     "adjusted_value": 8.12,
-    "adjusted_rank": 25
+    "adjusted_rank": 25,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mylesturner_mil",
@@ -1141,7 +1216,10 @@
     "value_rank": 32,
     "position_multiplier": 1.1,
     "adjusted_value": 8.04,
-    "adjusted_rank": 26
+    "adjusted_rank": 26,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "paytonpritchard_bos",
@@ -1185,7 +1263,10 @@
     "value_rank": 21,
     "position_multiplier": 0.98,
     "adjusted_value": 8.0,
-    "adjusted_rank": 27
+    "adjusted_rank": 27,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chetholmgren_okc",
@@ -1229,7 +1310,10 @@
     "value_rank": 33,
     "position_multiplier": 1.1,
     "adjusted_value": 7.94,
-    "adjusted_rank": 28
+    "adjusted_rank": 28,
+    "injury_status": "DTD",
+    "injury_description": "shoulder",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "dysondaniels_atl",
@@ -1273,7 +1357,10 @@
     "value_rank": 23,
     "position_multiplier": 0.98,
     "adjusted_value": 7.89,
-    "adjusted_rank": 29
+    "adjusted_rank": 29,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bamadebayo_mia",
@@ -1317,7 +1404,10 @@
     "value_rank": 34,
     "position_multiplier": 1.1,
     "adjusted_value": 7.85,
-    "adjusted_rank": 30
+    "adjusted_rank": 30,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nazreid_min",
@@ -1361,7 +1451,10 @@
     "value_rank": 35,
     "position_multiplier": 1.1,
     "adjusted_value": 7.82,
-    "adjusted_rank": 31
+    "adjusted_rank": 31,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kevindurant_hou",
@@ -1405,7 +1498,10 @@
     "value_rank": 36,
     "position_multiplier": 1.1,
     "adjusted_value": 7.81,
-    "adjusted_rank": 32
+    "adjusted_rank": 32,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "traeyoung_atl",
@@ -1449,7 +1545,10 @@
     "value_rank": 24,
     "position_multiplier": 0.98,
     "adjusted_value": 7.76,
-    "adjusted_rank": 33
+    "adjusted_rank": 33,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jarenjacksonjr_mem",
@@ -1493,7 +1592,10 @@
     "value_rank": 37,
     "position_multiplier": 1.1,
     "adjusted_value": 7.74,
-    "adjusted_rank": 34
+    "adjusted_rank": 34,
+    "injury_status": "DTD",
+    "injury_description": "toe",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jamalmurray_den",
@@ -1537,7 +1639,10 @@
     "value_rank": 25,
     "position_multiplier": 0.98,
     "adjusted_value": 7.63,
-    "adjusted_rank": 35
+    "adjusted_rank": 35,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylenbrown_bos",
@@ -1581,7 +1686,10 @@
     "value_rank": 38,
     "position_multiplier": 1.1,
     "adjusted_value": 7.62,
-    "adjusted_rank": 36
+    "adjusted_rank": 36,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "treymurphyiii_no",
@@ -1625,7 +1733,10 @@
     "value_rank": 39,
     "position_multiplier": 1.1,
     "adjusted_value": 7.61,
-    "adjusted_rank": 37
+    "adjusted_rank": 37,
+    "injury_status": "DTD",
+    "injury_description": "Oct 4: Murphy won't play in Saturday's exhibition game against Melbourne due to left foot soreness, Erin Summers of the Gulf Coast Sports &amp; Entertainment Network reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "joshgiddey_chi",
@@ -1669,7 +1780,10 @@
     "value_rank": 26,
     "position_multiplier": 0.98,
     "adjusted_value": 7.59,
-    "adjusted_rank": 38
+    "adjusted_rank": 38,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "keeganmurray_sac",
@@ -1713,7 +1827,10 @@
     "value_rank": 40,
     "position_multiplier": 1.1,
     "adjusted_value": 7.54,
-    "adjusted_rank": 39
+    "adjusted_rank": 39,
+    "injury_status": "DTD",
+    "injury_description": "Oct 10: Murray exited Friday's exhibition with a left thumb injury and he will not return, Marc J. Spears of ESPN.com reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "nikolavucevic_chi",
@@ -1757,7 +1874,10 @@
     "value_rank": 41,
     "position_multiplier": 1.1,
     "adjusted_value": 7.51,
-    "adjusted_rank": 40
+    "adjusted_rank": 40,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "ivicazubac_lac",
@@ -1801,7 +1921,10 @@
     "value_rank": 42,
     "position_multiplier": 1.1,
     "adjusted_value": 7.43,
-    "adjusted_rank": 41
+    "adjusted_rank": 41,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenjohnson_atl",
@@ -1845,7 +1968,10 @@
     "value_rank": 43,
     "position_multiplier": 1.1,
     "adjusted_value": 7.33,
-    "adjusted_rank": 42
+    "adjusted_rank": 42,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "christianbraun_den",
@@ -1889,7 +2015,10 @@
     "value_rank": 44,
     "position_multiplier": 1.1,
     "adjusted_value": 7.23,
-    "adjusted_rank": 43
+    "adjusted_rank": 43,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "deaaronfox_sa",
@@ -1933,7 +2062,10 @@
     "value_rank": 31,
     "position_multiplier": 0.98,
     "adjusted_value": 7.21,
-    "adjusted_rank": 44
+    "adjusted_rank": 44,
+    "injury_status": "Out",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "donovanclingan_por",
@@ -1977,7 +2109,10 @@
     "value_rank": 46,
     "position_multiplier": 1.1,
     "adjusted_value": 7.12,
-    "adjusted_rank": 45
+    "adjusted_rank": 45,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "matasbuzelis_chi",
@@ -2021,7 +2156,10 @@
     "value_rank": 47,
     "position_multiplier": 1.1,
     "adjusted_value": 7.07,
-    "adjusted_rank": 46
+    "adjusted_rank": 46,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mikalbridges_ny",
@@ -2065,7 +2203,10 @@
     "value_rank": 49,
     "position_multiplier": 1.1,
     "adjusted_value": 7.0,
-    "adjusted_rank": 47
+    "adjusted_rank": 47,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "franzwagner_orl",
@@ -2109,7 +2250,10 @@
     "value_rank": 50,
     "position_multiplier": 1.1,
     "adjusted_value": 6.95,
-    "adjusted_rank": 48
+    "adjusted_rank": 48,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenduren_det",
@@ -2153,7 +2297,10 @@
     "value_rank": 52,
     "position_multiplier": 1.1,
     "adjusted_value": 6.91,
-    "adjusted_rank": 49
+    "adjusted_rank": 49,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "oganunoby_ny",
@@ -2197,7 +2344,10 @@
     "value_rank": 53,
     "position_multiplier": 1.1,
     "adjusted_value": 6.91,
-    "adjusted_rank": 50
+    "adjusted_rank": 50,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "cooperflagg_dal",
@@ -2241,7 +2391,10 @@
     "value_rank": 56,
     "position_multiplier": 1.1,
     "adjusted_value": 6.86,
-    "adjusted_rank": 51
+    "adjusted_rank": 51,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "paolobanchero_orl",
@@ -2285,7 +2438,10 @@
     "value_rank": 57,
     "position_multiplier": 1.1,
     "adjusted_value": 6.85,
-    "adjusted_rank": 52
+    "adjusted_rank": 52,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "desmondbane_orl",
@@ -2329,7 +2485,10 @@
     "value_rank": 58,
     "position_multiplier": 1.1,
     "adjusted_value": 6.69,
-    "adjusted_rank": 53
+    "adjusted_rank": 53,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "toumanicamara_por",
@@ -2373,7 +2532,10 @@
     "value_rank": 59,
     "position_multiplier": 1.1,
     "adjusted_value": 6.64,
-    "adjusted_rank": 54
+    "adjusted_rank": 54,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joshhart_ny",
@@ -2417,7 +2579,10 @@
     "value_rank": 60,
     "position_multiplier": 1.1,
     "adjusted_value": 6.58,
-    "adjusted_rank": 55
+    "adjusted_rank": 55,
+    "injury_status": "DTD",
+    "injury_description": "illness",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "demarderozan_sac",
@@ -2461,7 +2626,10 @@
     "value_rank": 61,
     "position_multiplier": 1.1,
     "adjusted_value": 6.45,
-    "adjusted_rank": 56
+    "adjusted_rank": 56,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "deniavdija_por",
@@ -2505,7 +2673,10 @@
     "value_rank": 62,
     "position_multiplier": 1.1,
     "adjusted_value": 6.44,
-    "adjusted_rank": 57
+    "adjusted_rank": 57,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenbrunson_ny",
@@ -2549,7 +2720,10 @@
     "value_rank": 45,
     "position_multiplier": 0.98,
     "adjusted_value": 6.35,
-    "adjusted_rank": 58
+    "adjusted_rank": 58,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tobiasharris_det",
@@ -2593,7 +2767,10 @@
     "value_rank": 63,
     "position_multiplier": 1.1,
     "adjusted_value": 6.35,
-    "adjusted_rank": 59
+    "adjusted_rank": 59,
+    "injury_status": "DTD",
+    "injury_description": "Oct 9: Harris won't play in Thursday's preseason game against Milwaukee for rest purposes, Keith Langlois of the Pistons' official site reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "onyekaokongwu_atl",
@@ -2637,7 +2814,10 @@
     "value_rank": 64,
     "position_multiplier": 1.1,
     "adjusted_value": 6.34,
-    "adjusted_rank": 60
+    "adjusted_rank": 60,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "obitoppin_ind",
@@ -2681,7 +2861,10 @@
     "value_rank": 65,
     "position_multiplier": 1.1,
     "adjusted_value": 6.3,
-    "adjusted_rank": 61
+    "adjusted_rank": 61,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "cobywhite_chi",
@@ -2725,7 +2908,10 @@
     "value_rank": 48,
     "position_multiplier": 0.98,
     "adjusted_value": 6.24,
-    "adjusted_rank": 62
+    "adjusted_rank": 62,
+    "injury_status": "DTD",
+    "injury_description": "calf",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "cameronjohnson_den",
@@ -2769,7 +2955,10 @@
     "value_rank": 66,
     "position_multiplier": 1.1,
     "adjusted_value": 6.2,
-    "adjusted_rank": 63
+    "adjusted_rank": 63,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "samhauser_bos",
@@ -2813,7 +3002,10 @@
     "value_rank": 67,
     "position_multiplier": 1.1,
     "adjusted_value": 6.17,
-    "adjusted_rank": 64
+    "adjusted_rank": 64,
+    "injury_status": "DTD",
+    "injury_description": "Oct 10: Hauser is not in the starting lineup for Friday's preseason game against the Raptors, Jay King of The Athletic reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "austinreaves_lal",
@@ -2857,7 +3049,10 @@
     "value_rank": 51,
     "position_multiplier": 0.98,
     "adjusted_value": 6.15,
-    "adjusted_rank": 65
+    "adjusted_rank": 65,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalengreen_pho",
@@ -2901,7 +3096,10 @@
     "value_rank": 54,
     "position_multiplier": 0.98,
     "adjusted_value": 6.14,
-    "adjusted_rank": 66
+    "adjusted_rank": 66,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jadenmcdaniels_min",
@@ -2945,7 +3143,10 @@
     "value_rank": 68,
     "position_multiplier": 1.1,
     "adjusted_value": 6.14,
-    "adjusted_rank": 67
+    "adjusted_rank": 67,
+    "injury_status": "DTD",
+    "injury_description": "ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "keonellis_sac",
@@ -2989,7 +3190,10 @@
     "value_rank": 55,
     "position_multiplier": 0.98,
     "adjusted_value": 6.12,
-    "adjusted_rank": 68
+    "adjusted_rank": 68,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaiahhartenstein_okc",
@@ -3033,7 +3237,10 @@
     "value_rank": 70,
     "position_multiplier": 1.1,
     "adjusted_value": 6.02,
-    "adjusted_rank": 69
+    "adjusted_rank": 69,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "herbertjones_no",
@@ -3077,7 +3284,10 @@
     "value_rank": 71,
     "position_multiplier": 1.1,
     "adjusted_value": 5.9,
-    "adjusted_rank": 70
+    "adjusted_rank": 70,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "klaythompson_dal",
@@ -3121,7 +3331,10 @@
     "value_rank": 72,
     "position_multiplier": 1.1,
     "adjusted_value": 5.85,
-    "adjusted_rank": 71
+    "adjusted_rank": 71,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "derecklivelyii_dal",
@@ -3165,7 +3378,10 @@
     "value_rank": 73,
     "position_multiplier": 1.1,
     "adjusted_value": 5.81,
-    "adjusted_rank": 72
+    "adjusted_rank": 72,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "andrewwiggins_mia",
@@ -3209,7 +3425,10 @@
     "value_rank": 74,
     "position_multiplier": 1.1,
     "adjusted_value": 5.78,
-    "adjusted_rank": 73
+    "adjusted_rank": 73,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "aaronnesmith_ind",
@@ -3253,7 +3472,10 @@
     "value_rank": 75,
     "position_multiplier": 1.1,
     "adjusted_value": 5.7,
-    "adjusted_rank": 74
+    "adjusted_rank": 74,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johncollins_lac",
@@ -3297,7 +3519,10 @@
     "value_rank": 76,
     "position_multiplier": 1.1,
     "adjusted_value": 5.69,
-    "adjusted_rank": 75
+    "adjusted_rank": 75,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "milesbridges_cha",
@@ -3341,7 +3566,10 @@
     "value_rank": 80,
     "position_multiplier": 1.1,
     "adjusted_value": 5.47,
-    "adjusted_rank": 76
+    "adjusted_rank": 76,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanpoole_no",
@@ -3385,7 +3613,10 @@
     "value_rank": 69,
     "position_multiplier": 0.98,
     "adjusted_value": 5.46,
-    "adjusted_rank": 77
+    "adjusted_rank": 77,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "walkerkessler_uta",
@@ -3429,7 +3660,10 @@
     "value_rank": 81,
     "position_multiplier": 1.1,
     "adjusted_value": 5.46,
-    "adjusted_rank": 78
+    "adjusted_rank": 78,
+    "injury_status": "DTD",
+    "injury_description": "shoulder",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "deandreayton_lal",
@@ -3473,7 +3707,10 @@
     "value_rank": 82,
     "position_multiplier": 1.1,
     "adjusted_value": 5.43,
-    "adjusted_rank": 79
+    "adjusted_rank": 79,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kyshawngeorge_was",
@@ -3517,7 +3754,10 @@
     "value_rank": 83,
     "position_multiplier": 1.1,
     "adjusted_value": 5.4,
-    "adjusted_rank": 80
+    "adjusted_rank": 80,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "neemiasqueta_bos",
@@ -3561,7 +3801,10 @@
     "value_rank": 84,
     "position_multiplier": 1.1,
     "adjusted_value": 5.39,
-    "adjusted_rank": 81
+    "adjusted_rank": 81,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "casonwallace_okc",
@@ -3605,7 +3848,10 @@
     "value_rank": 77,
     "position_multiplier": 0.98,
     "adjusted_value": 5.05,
-    "adjusted_rank": 82
+    "adjusted_rank": 82,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ausarthompson_det",
@@ -3649,7 +3895,10 @@
     "value_rank": 89,
     "position_multiplier": 1.1,
     "adjusted_value": 5.05,
-    "adjusted_rank": 83
+    "adjusted_rank": 83,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jimmybutler_gs",
@@ -3693,7 +3942,10 @@
     "value_rank": 90,
     "position_multiplier": 1.1,
     "adjusted_value": 5.03,
-    "adjusted_rank": 84
+    "adjusted_rank": 84,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nicolasclaxton_bkn",
@@ -3737,7 +3989,10 @@
     "value_rank": 91,
     "position_multiplier": 1.1,
     "adjusted_value": 5.03,
-    "adjusted_rank": 85
+    "adjusted_rank": 85,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dontedivincenzo_min",
@@ -3781,7 +4036,10 @@
     "value_rank": 78,
     "position_multiplier": 0.98,
     "adjusted_value": 5.0,
-    "adjusted_rank": 86
+    "adjusted_rank": 86,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "devinvassell_sa",
@@ -3825,7 +4083,10 @@
     "value_rank": 92,
     "position_multiplier": 1.1,
     "adjusted_value": 5.0,
-    "adjusted_rank": 87
+    "adjusted_rank": 87,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kelelware_mia",
@@ -3869,7 +4130,10 @@
     "value_rank": 93,
     "position_multiplier": 1.1,
     "adjusted_value": 4.98,
-    "adjusted_rank": 88
+    "adjusted_rank": 88,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zachlavine_sac",
@@ -3913,7 +4177,10 @@
     "value_rank": 79,
     "position_multiplier": 0.98,
     "adjusted_value": 4.96,
-    "adjusted_rank": 89
+    "adjusted_rank": 89,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alexandresarr_was",
@@ -3957,7 +4224,10 @@
     "value_rank": 94,
     "position_multiplier": 1.1,
     "adjusted_value": 4.94,
-    "adjusted_rank": 90
+    "adjusted_rank": 90,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kawhileonard_lac",
@@ -4001,7 +4271,10 @@
     "value_rank": 96,
     "position_multiplier": 1.1,
     "adjusted_value": 4.85,
-    "adjusted_rank": 91
+    "adjusted_rank": 91,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lebronjames_lal",
@@ -4045,7 +4318,10 @@
     "value_rank": 98,
     "position_multiplier": 1.1,
     "adjusted_value": 4.82,
-    "adjusted_rank": 92
+    "adjusted_rank": 92,
+    "injury_status": "Out",
+    "injury_description": "sciatica",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "dariusgarland_cle",
@@ -4089,7 +4365,10 @@
     "value_rank": 85,
     "position_multiplier": 0.98,
     "adjusted_value": 4.75,
-    "adjusted_rank": 93
+    "adjusted_rank": 93,
+    "injury_status": "Out",
+    "injury_description": "toe",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "isaiahjackson_ind",
@@ -4133,7 +4412,10 @@
     "value_rank": 100,
     "position_multiplier": 1.1,
     "adjusted_value": 4.75,
-    "adjusted_rank": 94
+    "adjusted_rank": 94,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jakobpoeltl_tor",
@@ -4177,7 +4459,10 @@
     "value_rank": 101,
     "position_multiplier": 1.1,
     "adjusted_value": 4.72,
-    "adjusted_rank": 95
+    "adjusted_rank": 95,
+    "injury_status": "DTD",
+    "injury_description": "back, illness",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "santialdama_mem",
@@ -4221,7 +4506,10 @@
     "value_rank": 102,
     "position_multiplier": 1.1,
     "adjusted_value": 4.72,
-    "adjusted_rank": 96
+    "adjusted_rank": 96,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalensuggs_orl",
@@ -4265,7 +4553,10 @@
     "value_rank": 86,
     "position_multiplier": 0.98,
     "adjusted_value": 4.65,
-    "adjusted_rank": 97
+    "adjusted_rank": 97,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "dangelorussell_dal",
@@ -4309,7 +4600,10 @@
     "value_rank": 87,
     "position_multiplier": 0.98,
     "adjusted_value": 4.59,
-    "adjusted_rank": 98
+    "adjusted_rank": 98,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lameloball_cha",
@@ -4353,7 +4647,10 @@
     "value_rank": 88,
     "position_multiplier": 0.98,
     "adjusted_value": 4.57,
-    "adjusted_rank": 99
+    "adjusted_rank": 99,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "danielgafford_dal",
@@ -4397,7 +4694,10 @@
     "value_rank": 107,
     "position_multiplier": 1.1,
     "adjusted_value": 4.53,
-    "adjusted_rank": 100
+    "adjusted_rank": 100,
+    "injury_status": "DTD",
+    "injury_description": "Oct 2: Gafford sprained his ankle in Tuesday's practice and will be out 2-to-3 weeks, Kevin Gray Jr. of AllDLLS.com reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "kentaviouscaldwellpope_mem",
@@ -4441,7 +4741,10 @@
     "value_rank": 108,
     "position_multiplier": 1.1,
     "adjusted_value": 4.48,
-    "adjusted_rank": 101
+    "adjusted_rank": 101,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandonmiller_cha",
@@ -4485,7 +4788,10 @@
     "value_rank": 109,
     "position_multiplier": 1.1,
     "adjusted_value": 4.43,
-    "adjusted_rank": 102
+    "adjusted_rank": 102,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tylerherro_mia",
@@ -4529,7 +4835,10 @@
     "value_rank": 95,
     "position_multiplier": 0.98,
     "adjusted_value": 4.39,
-    "adjusted_rank": 103
+    "adjusted_rank": 103,
+    "injury_status": "Out",
+    "injury_description": "foot/ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "konknueppel_cha",
@@ -4573,7 +4882,10 @@
     "value_rank": 112,
     "position_multiplier": 1.1,
     "adjusted_value": 4.35,
-    "adjusted_rank": 104
+    "adjusted_rank": 104,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "carltoncarrington_was",
@@ -4617,7 +4929,10 @@
     "value_rank": 97,
     "position_multiplier": 0.98,
     "adjusted_value": 4.31,
-    "adjusted_rank": 105
+    "adjusted_rank": 105,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylenwells_mem",
@@ -4661,7 +4976,10 @@
     "value_rank": 114,
     "position_multiplier": 1.1,
     "adjusted_value": 4.29,
-    "adjusted_rank": 106
+    "adjusted_rank": 106,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "buddyhield_gs",
@@ -4705,7 +5023,10 @@
     "value_rank": 115,
     "position_multiplier": 1.1,
     "adjusted_value": 4.26,
-    "adjusted_rank": 107
+    "adjusted_rank": 107,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "davionmitchell_mia",
@@ -4749,7 +5070,10 @@
     "value_rank": 99,
     "position_multiplier": 0.98,
     "adjusted_value": 4.25,
-    "adjusted_rank": 108
+    "adjusted_rank": 108,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "draymondgreen_gs",
@@ -4793,7 +5117,10 @@
     "value_rank": 116,
     "position_multiplier": 1.1,
     "adjusted_value": 4.2,
-    "adjusted_rank": 109
+    "adjusted_rank": 109,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kristapsporzingis_atl",
@@ -4837,7 +5164,10 @@
     "value_rank": 117,
     "position_multiplier": 1.1,
     "adjusted_value": 4.2,
-    "adjusted_rank": 110
+    "adjusted_rank": 110,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "cjmccollum_was",
@@ -4881,7 +5211,10 @@
     "value_rank": 103,
     "position_multiplier": 0.98,
     "adjusted_value": 4.19,
-    "adjusted_rank": 111
+    "adjusted_rank": 111,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bobbyportis_mil",
@@ -4925,7 +5258,10 @@
     "value_rank": 118,
     "position_multiplier": 1.1,
     "adjusted_value": 4.19,
-    "adjusted_rank": 112
+    "adjusted_rank": 112,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "immanuelquickley_tor",
@@ -4969,7 +5305,10 @@
     "value_rank": 104,
     "position_multiplier": 0.98,
     "adjusted_value": 4.18,
-    "adjusted_rank": 113
+    "adjusted_rank": 113,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "malikmonk_sac",
@@ -5013,7 +5352,10 @@
     "value_rank": 119,
     "position_multiplier": 1.1,
     "adjusted_value": 4.18,
-    "adjusted_rank": 114
+    "adjusted_rank": 114,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "anferneesimons_bos",
@@ -5057,7 +5399,10 @@
     "value_rank": 105,
     "position_multiplier": 0.98,
     "adjusted_value": 4.13,
-    "adjusted_rank": 115
+    "adjusted_rank": 115,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "garytrentjr_mil",
@@ -5101,7 +5446,10 @@
     "value_rank": 120,
     "position_multiplier": 1.1,
     "adjusted_value": 4.12,
-    "adjusted_rank": 116
+    "adjusted_rank": 116,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brooklopez_lac",
@@ -5145,7 +5493,10 @@
     "value_rank": 121,
     "position_multiplier": 1.1,
     "adjusted_value": 4.11,
-    "adjusted_rank": 117
+    "adjusted_rank": 117,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chrispaul_lac",
@@ -5189,7 +5540,10 @@
     "value_rank": 106,
     "position_multiplier": 0.98,
     "adjusted_value": 4.1,
-    "adjusted_rank": 118
+    "adjusted_rank": 118,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jayhuff_ind",
@@ -5233,7 +5587,10 @@
     "value_rank": 122,
     "position_multiplier": 1.1,
     "adjusted_value": 4.08,
-    "adjusted_rank": 119
+    "adjusted_rank": 119,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lukekornet_sa",
@@ -5277,7 +5634,10 @@
     "value_rank": 123,
     "position_multiplier": 1.1,
     "adjusted_value": 4.07,
-    "adjusted_rank": 120
+    "adjusted_rank": 120,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jabarismithjr_hou",
@@ -5321,7 +5681,10 @@
     "value_rank": 124,
     "position_multiplier": 1.1,
     "adjusted_value": 4.05,
-    "adjusted_rank": 121
+    "adjusted_rank": 121,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "normanpowell_mia",
@@ -5365,7 +5728,10 @@
     "value_rank": 125,
     "position_multiplier": 1.1,
     "adjusted_value": 3.95,
-    "adjusted_rank": 122
+    "adjusted_rank": 122,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "juliusrandle_min",
@@ -5409,7 +5775,10 @@
     "value_rank": 126,
     "position_multiplier": 1.1,
     "adjusted_value": 3.94,
-    "adjusted_rank": 123
+    "adjusted_rank": 123,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jrueholiday_por",
@@ -5453,7 +5822,10 @@
     "value_rank": 110,
     "position_multiplier": 0.98,
     "adjusted_value": 3.91,
-    "adjusted_rank": 124
+    "adjusted_rank": 124,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alhorford_gs",
@@ -5497,7 +5869,10 @@
     "value_rank": 128,
     "position_multiplier": 1.1,
     "adjusted_value": 3.89,
-    "adjusted_rank": 125
+    "adjusted_rank": 125,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "kevinporterjr_mil",
@@ -5541,7 +5916,10 @@
     "value_rank": 111,
     "position_multiplier": 0.98,
     "adjusted_value": 3.88,
-    "adjusted_rank": 126
+    "adjusted_rank": 126,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "markwilliams_pho",
@@ -5585,7 +5963,10 @@
     "value_rank": 129,
     "position_multiplier": 1.1,
     "adjusted_value": 3.87,
-    "adjusted_rank": 127
+    "adjusted_rank": 127,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "brandinpodziemski_gs",
@@ -5629,7 +6010,10 @@
     "value_rank": 113,
     "position_multiplier": 0.98,
     "adjusted_value": 3.86,
-    "adjusted_rank": 128
+    "adjusted_rank": 128,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "shaedonsharpe_por",
@@ -5673,7 +6057,10 @@
     "value_rank": 130,
     "position_multiplier": 1.1,
     "adjusted_value": 3.86,
-    "adjusted_rank": 129
+    "adjusted_rank": 129,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "sammerrill_cle",
@@ -5717,7 +6104,10 @@
     "value_rank": 131,
     "position_multiplier": 1.1,
     "adjusted_value": 3.84,
-    "adjusted_rank": 130
+    "adjusted_rank": 130,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "vjedgecombe_phi",
@@ -5761,7 +6151,10 @@
     "value_rank": 133,
     "position_multiplier": 1.1,
     "adjusted_value": 3.77,
-    "adjusted_rank": 131
+    "adjusted_rank": 131,
+    "injury_status": "DTD",
+    "injury_description": "hip",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "kellyoubrejr_phi",
@@ -5805,7 +6198,10 @@
     "value_rank": 134,
     "position_multiplier": 1.1,
     "adjusted_value": 3.75,
-    "adjusted_rank": 132
+    "adjusted_rank": 132,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "adembona_phi",
@@ -5849,7 +6245,10 @@
     "value_rank": 135,
     "position_multiplier": 1.1,
     "adjusted_value": 3.7,
-    "adjusted_rank": 133
+    "adjusted_rank": 133,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "taylorhendricks_uta",
@@ -5893,7 +6292,10 @@
     "value_rank": 136,
     "position_multiplier": 1.1,
     "adjusted_value": 3.67,
-    "adjusted_rank": 134
+    "adjusted_rank": 134,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "luguentzdort_okc",
@@ -5937,7 +6339,10 @@
     "value_rank": 137,
     "position_multiplier": 1.1,
     "adjusted_value": 3.64,
-    "adjusted_rank": 135
+    "adjusted_rank": 135,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "ayodosunmu_chi",
@@ -5981,7 +6386,10 @@
     "value_rank": 138,
     "position_multiplier": 1.1,
     "adjusted_value": 3.59,
-    "adjusted_rank": 136
+    "adjusted_rank": 136,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "andrewnembhard_ind",
@@ -6025,7 +6433,10 @@
     "value_rank": 127,
     "position_multiplier": 0.98,
     "adjusted_value": 3.5,
-    "adjusted_rank": 137
+    "adjusted_rank": 137,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "yvesmissi_no",
@@ -6069,7 +6480,10 @@
     "value_rank": 139,
     "position_multiplier": 1.1,
     "adjusted_value": 3.44,
-    "adjusted_rank": 138
+    "adjusted_rank": 138,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "duncanrobinson_det",
@@ -6113,7 +6527,10 @@
     "value_rank": 140,
     "position_multiplier": 1.1,
     "adjusted_value": 3.41,
-    "adjusted_rank": 139
+    "adjusted_rank": 139,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zachedey_mem",
@@ -6157,7 +6574,10 @@
     "value_rank": 141,
     "position_multiplier": 1.1,
     "adjusted_value": 3.4,
-    "adjusted_rank": 140
+    "adjusted_rank": 140,
+    "injury_status": "Out",
+    "injury_description": "Sep 26: Edey has been cleared to begin ramping up basketball activities and is expected to return to play in six to nine weeks.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "mikeconley_min",
@@ -6201,7 +6621,10 @@
     "value_rank": 132,
     "position_multiplier": 0.98,
     "adjusted_value": 3.39,
-    "adjusted_rank": 141
+    "adjusted_rank": 141,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "laurimarkkanen_uta",
@@ -6245,7 +6668,10 @@
     "value_rank": 142,
     "position_multiplier": 1.1,
     "adjusted_value": 3.39,
-    "adjusted_rank": 142
+    "adjusted_rank": 142,
+    "injury_status": "DTD",
+    "injury_description": "wrist",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "tarieason_hou",
@@ -6289,7 +6715,10 @@
     "value_rank": 144,
     "position_multiplier": 1.1,
     "adjusted_value": 3.31,
-    "adjusted_rank": 143
+    "adjusted_rank": 143,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bradleybeal_lac",
@@ -6333,7 +6762,10 @@
     "value_rank": 146,
     "position_multiplier": 1.1,
     "adjusted_value": 3.28,
-    "adjusted_rank": 144
+    "adjusted_rank": 144,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "dillonbrooks_pho",
@@ -6377,7 +6809,10 @@
     "value_rank": 147,
     "position_multiplier": 1.1,
     "adjusted_value": 3.22,
-    "adjusted_rank": 145
+    "adjusted_rank": 145,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "moussadiabat_cha",
@@ -6421,7 +6856,10 @@
     "value_rank": 148,
     "position_multiplier": 1.1,
     "adjusted_value": 3.18,
-    "adjusted_rank": 146
+    "adjusted_rank": 146,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "carislevert_det",
@@ -6465,7 +6903,10 @@
     "value_rank": 149,
     "position_multiplier": 1.1,
     "adjusted_value": 3.0,
-    "adjusted_rank": 147
+    "adjusted_rank": 147,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ruihachimura_lal",
@@ -6509,7 +6950,10 @@
     "value_rank": 150,
     "position_multiplier": 1.1,
     "adjusted_value": 2.99,
-    "adjusted_rank": 148
+    "adjusted_rank": 148,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jadenivey_det",
@@ -6553,7 +6997,10 @@
     "value_rank": 143,
     "position_multiplier": 0.98,
     "adjusted_value": 2.98,
-    "adjusted_rank": 149
+    "adjusted_rank": 149,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "bennedictmathurin_ind",
@@ -6597,7 +7044,10 @@
     "value_rank": 151,
     "position_multiplier": 1.1,
     "adjusted_value": 2.98,
-    "adjusted_rank": 150
+    "adjusted_rank": 150,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "aaronwiggins_okc",
@@ -6641,7 +7091,10 @@
     "value_rank": 152,
     "position_multiplier": 1.1,
     "adjusted_value": 2.98,
-    "adjusted_rank": 151
+    "adjusted_rank": 151,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamorant_mem",
@@ -6685,7 +7138,10 @@
     "value_rank": 145,
     "position_multiplier": 0.98,
     "adjusted_value": 2.92,
-    "adjusted_rank": 152
+    "adjusted_rank": 152,
+    "injury_status": "DTD",
+    "injury_description": "ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "camthomas_bkn",
@@ -6729,7 +7185,10 @@
     "value_rank": 154,
     "position_multiplier": 1.1,
     "adjusted_value": 2.87,
-    "adjusted_rank": 153
+    "adjusted_rank": 153,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "royceoneale_pho",
@@ -6773,7 +7232,10 @@
     "value_rank": 156,
     "position_multiplier": 1.1,
     "adjusted_value": 2.84,
-    "adjusted_rank": 154
+    "adjusted_rank": 154,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "deandrehunter_cle",
@@ -6817,7 +7279,10 @@
     "value_rank": 158,
     "position_multiplier": 1.1,
     "adjusted_value": 2.79,
-    "adjusted_rank": 155
+    "adjusted_rank": 155,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bilalcoulibaly_was",
@@ -6861,7 +7326,10 @@
     "value_rank": 159,
     "position_multiplier": 1.1,
     "adjusted_value": 2.79,
-    "adjusted_rank": 156
+    "adjusted_rank": 156,
+    "injury_status": "Out",
+    "injury_description": "thumb",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "dylanharper_sa",
@@ -6905,7 +7373,10 @@
     "value_rank": 160,
     "position_multiplier": 1.1,
     "adjusted_value": 2.77,
-    "adjusted_rank": 157
+    "adjusted_rank": 157,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "harrisonbarnes_sa",
@@ -6949,7 +7420,10 @@
     "value_rank": 163,
     "position_multiplier": 1.1,
     "adjusted_value": 2.67,
-    "adjusted_rank": 158
+    "adjusted_rank": 158,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kylefilipowski_uta",
@@ -6993,7 +7467,10 @@
     "value_rank": 164,
     "position_multiplier": 1.1,
     "adjusted_value": 2.65,
-    "adjusted_rank": 159
+    "adjusted_rank": 159,
+    "injury_status": "DTD",
+    "injury_description": "back",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "nickeilalexanderwalker_atl",
@@ -7037,7 +7514,10 @@
     "value_rank": 166,
     "position_multiplier": 1.1,
     "adjusted_value": 2.64,
-    "adjusted_rank": 160
+    "adjusted_rank": 160,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "aarongordon_den",
@@ -7081,7 +7561,10 @@
     "value_rank": 167,
     "position_multiplier": 1.1,
     "adjusted_value": 2.61,
-    "adjusted_rank": 161
+    "adjusted_rank": 161,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bricesensabaugh_uta",
@@ -7125,7 +7608,10 @@
     "value_rank": 168,
     "position_multiplier": 1.1,
     "adjusted_value": 2.6,
-    "adjusted_rank": 162
+    "adjusted_rank": 162,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "stephoncastle_sa",
@@ -7169,7 +7655,10 @@
     "value_rank": 153,
     "position_multiplier": 0.98,
     "adjusted_value": 2.58,
-    "adjusted_rank": 163
+    "adjusted_rank": 163,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "milesmcbride_ny",
@@ -7213,7 +7702,10 @@
     "value_rank": 155,
     "position_multiplier": 0.98,
     "adjusted_value": 2.54,
-    "adjusted_rank": 164
+    "adjusted_rank": 164,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tyusjones_orl",
@@ -7257,7 +7749,10 @@
     "value_rank": 157,
     "position_multiplier": 0.98,
     "adjusted_value": 2.5,
-    "adjusted_rank": 165
+    "adjusted_rank": 165,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "krisdunn_lac",
@@ -7301,7 +7796,10 @@
     "value_rank": 161,
     "position_multiplier": 0.98,
     "adjusted_value": 2.45,
-    "adjusted_rank": 166
+    "adjusted_rank": 166,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "pjwashington_dal",
@@ -7345,7 +7843,10 @@
     "value_rank": 169,
     "position_multiplier": 1.1,
     "adjusted_value": 2.45,
-    "adjusted_rank": 167
+    "adjusted_rank": 167,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "graysonallen_pho",
@@ -7389,7 +7890,10 @@
     "value_rank": 170,
     "position_multiplier": 1.1,
     "adjusted_value": 2.45,
-    "adjusted_rank": 168
+    "adjusted_rank": 168,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "collinsexton_cha",
@@ -7433,7 +7937,10 @@
     "value_rank": 162,
     "position_multiplier": 0.98,
     "adjusted_value": 2.44,
-    "adjusted_rank": 169
+    "adjusted_rank": 169,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "coleanthony_mil",
@@ -7477,7 +7984,10 @@
     "value_rank": 165,
     "position_multiplier": 0.98,
     "adjusted_value": 2.36,
-    "adjusted_rank": 170
+    "adjusted_rank": 170,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mitchellrobinson_ny",
@@ -7521,7 +8031,10 @@
     "value_rank": 172,
     "position_multiplier": 1.1,
     "adjusted_value": 2.29,
-    "adjusted_rank": 171
+    "adjusted_rank": 171,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "taureanprince_mil",
@@ -7565,7 +8078,10 @@
     "value_rank": 173,
     "position_multiplier": 1.1,
     "adjusted_value": 2.18,
-    "adjusted_rank": 172
+    "adjusted_rank": 172,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "quentingrimes_phi",
@@ -7609,7 +8125,10 @@
     "value_rank": 174,
     "position_multiplier": 1.1,
     "adjusted_value": 2.13,
-    "adjusted_rank": 173
+    "adjusted_rank": 173,
+    "injury_status": "DTD",
+    "injury_description": "personal",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jonasvalanciunas_den",
@@ -7653,7 +8172,10 @@
     "value_rank": 175,
     "position_multiplier": 1.1,
     "adjusted_value": 2.08,
-    "adjusted_rank": 174
+    "adjusted_rank": 174,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "derrickjonesjr_lac",
@@ -7697,7 +8219,10 @@
     "value_rank": 176,
     "position_multiplier": 1.1,
     "adjusted_value": 2.06,
-    "adjusted_rank": 175
+    "adjusted_rank": 175,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "russellwestbrook_fa",
@@ -7741,7 +8266,10 @@
     "value_rank": 171,
     "position_multiplier": 0.98,
     "adjusted_value": 2.04,
-    "adjusted_rank": 176
+    "adjusted_rank": 176,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "timhardawayjr_den",
@@ -7785,7 +8313,10 @@
     "value_rank": 177,
     "position_multiplier": 1.1,
     "adjusted_value": 2.04,
-    "adjusted_rank": 177
+    "adjusted_rank": 177,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zaccharierisacher_atl",
@@ -7829,7 +8360,10 @@
     "value_rank": 178,
     "position_multiplier": 1.1,
     "adjusted_value": 1.98,
-    "adjusted_rank": 178
+    "adjusted_rank": 178,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mosesmoody_gs",
@@ -7873,7 +8407,10 @@
     "value_rank": 179,
     "position_multiplier": 1.1,
     "adjusted_value": 1.95,
-    "adjusted_rank": 179
+    "adjusted_rank": 179,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Moody will miss Sunday's preseason game against the Lakers with a calf issue, Anthony Slater of The Athletic reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "tyjerome_mem",
@@ -7917,7 +8454,10 @@
     "value_rank": 180,
     "position_multiplier": 1.1,
     "adjusted_value": 1.93,
-    "adjusted_rank": 180
+    "adjusted_rank": 180,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "paulgeorge_phi",
@@ -7961,7 +8501,10 @@
     "value_rank": 182,
     "position_multiplier": 1.1,
     "adjusted_value": 1.9,
-    "adjusted_rank": 181
+    "adjusted_rank": 181,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "gogabitadze_orl",
@@ -8005,7 +8548,10 @@
     "value_rank": 183,
     "position_multiplier": 1.1,
     "adjusted_value": 1.87,
-    "adjusted_rank": 182
+    "adjusted_rank": 182,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "acebailey_uta",
@@ -8049,7 +8595,10 @@
     "value_rank": 184,
     "position_multiplier": 1.1,
     "adjusted_value": 1.85,
-    "adjusted_rank": 183
+    "adjusted_rank": 183,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ryandunn_pho",
@@ -8093,7 +8642,10 @@
     "value_rank": 186,
     "position_multiplier": 1.1,
     "adjusted_value": 1.79,
-    "adjusted_rank": 184
+    "adjusted_rank": 184,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "wendellcarterjr_orl",
@@ -8137,7 +8689,10 @@
     "value_rank": 187,
     "position_multiplier": 1.1,
     "adjusted_value": 1.78,
-    "adjusted_rank": 185
+    "adjusted_rank": 185,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ziairewilliams_bkn",
@@ -8181,7 +8736,10 @@
     "value_rank": 188,
     "position_multiplier": 1.1,
     "adjusted_value": 1.74,
-    "adjusted_rank": 186
+    "adjusted_rank": 186,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "keyontegeorge_uta",
@@ -8225,7 +8783,10 @@
     "value_rank": 181,
     "position_multiplier": 0.98,
     "adjusted_value": 1.71,
-    "adjusted_rank": 187
+    "adjusted_rank": 187,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandoningram_tor",
@@ -8269,7 +8830,10 @@
     "value_rank": 190,
     "position_multiplier": 1.1,
     "adjusted_value": 1.69,
-    "adjusted_rank": 188
+    "adjusted_rank": 188,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tjmcconnell_ind",
@@ -8313,7 +8877,10 @@
     "value_rank": 185,
     "position_multiplier": 0.98,
     "adjusted_value": 1.64,
-    "adjusted_rank": 189
+    "adjusted_rank": 189,
+    "injury_status": "Out",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "najimarshall_dal",
@@ -8357,7 +8924,10 @@
     "value_rank": 191,
     "position_multiplier": 1.1,
     "adjusted_value": 1.59,
-    "adjusted_rank": 190
+    "adjusted_rank": 190,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "keldonjohnson_sa",
@@ -8401,7 +8971,10 @@
     "value_rank": 193,
     "position_multiplier": 1.1,
     "adjusted_value": 1.59,
-    "adjusted_rank": 191
+    "adjusted_rank": 191,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zionwilliamson_no",
@@ -8445,7 +9018,10 @@
     "value_rank": 196,
     "position_multiplier": 1.1,
     "adjusted_value": 1.55,
-    "adjusted_rank": 192
+    "adjusted_rank": 192,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kevinhuerter_fa",
@@ -8489,7 +9065,10 @@
     "value_rank": 197,
     "position_multiplier": 1.1,
     "adjusted_value": 1.55,
-    "adjusted_rank": 193
+    "adjusted_rank": 193,
+    "injury_status": "DTD",
+    "injury_description": "groin",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "ajgreen_mil",
@@ -8533,7 +9112,10 @@
     "value_rank": 189,
     "position_multiplier": 0.98,
     "adjusted_value": 1.54,
-    "adjusted_rank": 194
+    "adjusted_rank": 194,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaiahstewart_det",
@@ -8577,7 +9159,10 @@
     "value_rank": 200,
     "position_multiplier": 1.1,
     "adjusted_value": 1.43,
-    "adjusted_rank": 195
+    "adjusted_rank": 195,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dennisschrder_sac",
@@ -8621,7 +9206,10 @@
     "value_rank": 192,
     "position_multiplier": 0.98,
     "adjusted_value": 1.42,
-    "adjusted_rank": 196
+    "adjusted_rank": 196,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lonzoball_cle",
@@ -8665,7 +9253,10 @@
     "value_rank": 194,
     "position_multiplier": 0.98,
     "adjusted_value": 1.4,
-    "adjusted_rank": 197
+    "adjusted_rank": 197,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "reedsheppard_hou",
@@ -8709,7 +9300,10 @@
     "value_rank": 195,
     "position_multiplier": 0.98,
     "adjusted_value": 1.4,
-    "adjusted_rank": 198
+    "adjusted_rank": 198,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaiahjoe_okc",
@@ -8753,7 +9347,10 @@
     "value_rank": 201,
     "position_multiplier": 1.1,
     "adjusted_value": 1.4,
-    "adjusted_rank": 199
+    "adjusted_rank": 199,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Joe suffered a knee injury during Saturday's preseason game against the Thunder and didn't return.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "robertwilliamsiii_por",
@@ -8797,7 +9394,10 @@
     "value_rank": 202,
     "position_multiplier": 1.1,
     "adjusted_value": 1.4,
-    "adjusted_rank": 200
+    "adjusted_rank": 200,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "chrisboucher_bos",
@@ -8841,7 +9441,10 @@
     "value_rank": 203,
     "position_multiplier": 1.1,
     "adjusted_value": 1.39,
-    "adjusted_rank": 201
+    "adjusted_rank": 201,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nickrichards_pho",
@@ -8885,7 +9488,10 @@
     "value_rank": 204,
     "position_multiplier": 1.1,
     "adjusted_value": 1.39,
-    "adjusted_rank": 202
+    "adjusted_rank": 202,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "anthonyblack_orl",
@@ -8929,7 +9535,10 @@
     "value_rank": 198,
     "position_multiplier": 0.98,
     "adjusted_value": 1.32,
-    "adjusted_rank": 203
+    "adjusted_rank": 203,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "peytonwatson_den",
@@ -8973,7 +9582,10 @@
     "value_rank": 205,
     "position_multiplier": 1.1,
     "adjusted_value": 1.31,
-    "adjusted_rank": 204
+    "adjusted_rank": 204,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "walterclaytonjr_uta",
@@ -9017,7 +9629,10 @@
     "value_rank": 199,
     "position_multiplier": 0.98,
     "adjusted_value": 1.29,
-    "adjusted_rank": 205
+    "adjusted_rank": 205,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "collinmurrayboyles_tor",
@@ -9061,7 +9676,10 @@
     "value_rank": 206,
     "position_multiplier": 1.1,
     "adjusted_value": 1.28,
-    "adjusted_rank": 206
+    "adjusted_rank": 206,
+    "injury_status": "DTD",
+    "injury_description": "elbow",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jonathanisaac_orl",
@@ -9105,7 +9723,10 @@
     "value_rank": 207,
     "position_multiplier": 1.1,
     "adjusted_value": 1.26,
-    "adjusted_rank": 207
+    "adjusted_rank": 207,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alexcaruso_okc",
@@ -9149,7 +9770,10 @@
     "value_rank": 208,
     "position_multiplier": 1.1,
     "adjusted_value": 1.25,
-    "adjusted_rank": 208
+    "adjusted_rank": 208,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Caruso is not in the starting lineup for Saturday's preseason game against the Pacers due to rest-related reasons.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "guerschonyabusele_ny",
@@ -9193,7 +9817,10 @@
     "value_rank": 209,
     "position_multiplier": 1.1,
     "adjusted_value": 1.23,
-    "adjusted_rank": 209
+    "adjusted_rank": 209,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nikolajovic_mia",
@@ -9237,7 +9864,10 @@
     "value_rank": 210,
     "position_multiplier": 1.1,
     "adjusted_value": 1.23,
-    "adjusted_rank": 210
+    "adjusted_rank": 210,
+    "injury_status": "DTD",
+    "injury_description": "back",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "masonplumlee_cha",
@@ -9281,7 +9911,10 @@
     "value_rank": 211,
     "position_multiplier": 1.1,
     "adjusted_value": 1.13,
-    "adjusted_rank": 211
+    "adjusted_rank": 211,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "scottypippenjr_mem",
@@ -9325,7 +9958,10 @@
     "value_rank": 212,
     "position_multiplier": 0.98,
     "adjusted_value": 1.0,
-    "adjusted_rank": 212
+    "adjusted_rank": 212,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Pippen is out for Saturday's preseason game against the Hawks due to toe soreness, Damichael Cole of The Memphis Commercial Appeal reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "amircoffey_fa",
@@ -9369,7 +10005,10 @@
     "value_rank": 213,
     "position_multiplier": 1.1,
     "adjusted_value": 1.0,
-    "adjusted_rank": 213
+    "adjusted_rank": 213,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeramigrant_por",
@@ -9413,7 +10052,10 @@
     "value_rank": 214,
     "position_multiplier": 1.1,
     "adjusted_value": 0.99,
-    "adjusted_rank": 214
+    "adjusted_rank": 214,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brucebrown_den",
@@ -9457,7 +10099,10 @@
     "value_rank": 215,
     "position_multiplier": 1.1,
     "adjusted_value": 0.97,
-    "adjusted_rank": 215
+    "adjusted_rank": 215,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kaijones_fa",
@@ -9501,7 +10146,10 @@
     "value_rank": 216,
     "position_multiplier": 1.1,
     "adjusted_value": 0.95,
-    "adjusted_rank": 216
+    "adjusted_rank": 216,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "julianchampagnie_sa",
@@ -9545,7 +10193,10 @@
     "value_rank": 217,
     "position_multiplier": 1.1,
     "adjusted_value": 0.9,
-    "adjusted_rank": 217
+    "adjusted_rank": 217,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dorianfinneysmith_hou",
@@ -9589,7 +10240,10 @@
     "value_rank": 218,
     "position_multiplier": 1.1,
     "adjusted_value": 0.89,
-    "adjusted_rank": 218
+    "adjusted_rank": 218,
+    "injury_status": "DTD",
+    "injury_description": "ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jonathankuminga_gs",
@@ -9633,7 +10287,10 @@
     "value_rank": 221,
     "position_multiplier": 1.1,
     "adjusted_value": 0.8,
-    "adjusted_rank": 219
+    "adjusted_rank": 219,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "marcussmart_lal",
@@ -9677,7 +10334,10 @@
     "value_rank": 219,
     "position_multiplier": 0.98,
     "adjusted_value": 0.75,
-    "adjusted_rank": 220
+    "adjusted_rank": 220,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ryanrollins_mil",
@@ -9721,7 +10381,10 @@
     "value_rank": 220,
     "position_multiplier": 0.98,
     "adjusted_value": 0.74,
-    "adjusted_rank": 221
+    "adjusted_rank": 221,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bensheppard_ind",
@@ -9765,7 +10428,10 @@
     "value_rank": 223,
     "position_multiplier": 1.1,
     "adjusted_value": 0.72,
-    "adjusted_rank": 222
+    "adjusted_rank": 222,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "trejones_chi",
@@ -9809,7 +10475,10 @@
     "value_rank": 222,
     "position_multiplier": 0.98,
     "adjusted_value": 0.69,
-    "adjusted_rank": 223
+    "adjusted_rank": 223,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "moritzwagner_orl",
@@ -9853,7 +10522,10 @@
     "value_rank": 224,
     "position_multiplier": 1.1,
     "adjusted_value": 0.67,
-    "adjusted_rank": 224
+    "adjusted_rank": 224,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "terancemann_bkn",
@@ -9897,7 +10569,10 @@
     "value_rank": 225,
     "position_multiplier": 1.1,
     "adjusted_value": 0.63,
-    "adjusted_rank": 225
+    "adjusted_rank": 225,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanhawkins_no",
@@ -9941,7 +10616,10 @@
     "value_rank": 226,
     "position_multiplier": 1.1,
     "adjusted_value": 0.54,
-    "adjusted_rank": 226
+    "adjusted_rank": 226,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bogdanbogdanovic_lac",
@@ -9985,7 +10663,10 @@
     "value_rank": 227,
     "position_multiplier": 1.1,
     "adjusted_value": 0.54,
-    "adjusted_rank": 227
+    "adjusted_rank": 227,
+    "injury_status": "DTD",
+    "injury_description": "Oct 9: Bogdanovic has been ruled out for the remainder of Thursday's preseason game against the Guangzhou Loong Lions due to lower back soreness, Law Murray of The Athletic reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "zachcollins_chi",
@@ -10029,7 +10710,10 @@
     "value_rank": 229,
     "position_multiplier": 1.1,
     "adjusted_value": 0.47,
-    "adjusted_rank": 228
+    "adjusted_rank": 228,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "trejohnson_was",
@@ -10073,7 +10757,10 @@
     "value_rank": 230,
     "position_multiplier": 1.1,
     "adjusted_value": 0.47,
-    "adjusted_rank": 229
+    "adjusted_rank": 229,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lukekennard_atl",
@@ -10117,7 +10804,10 @@
     "value_rank": 228,
     "position_multiplier": 0.98,
     "adjusted_value": 0.46,
-    "adjusted_rank": 230
+    "adjusted_rank": 230,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "karlomatkovic_no",
@@ -10161,7 +10851,10 @@
     "value_rank": 231,
     "position_multiplier": 1.1,
     "adjusted_value": 0.35,
-    "adjusted_rank": 231
+    "adjusted_rank": 231,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeremysochan_sa",
@@ -10205,7 +10898,10 @@
     "value_rank": 232,
     "position_multiplier": 1.1,
     "adjusted_value": 0.32,
-    "adjusted_rank": 232
+    "adjusted_rank": 232,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "gradeydick_tor",
@@ -10249,7 +10945,10 @@
     "value_rank": 233,
     "position_multiplier": 1.1,
     "adjusted_value": 0.31,
-    "adjusted_rank": 233
+    "adjusted_rank": 233,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "camwhitmore_was",
@@ -10293,7 +10992,10 @@
     "value_rank": 234,
     "position_multiplier": 1.1,
     "adjusted_value": 0.28,
-    "adjusted_rank": 234
+    "adjusted_rank": 234,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chimeziemetu_fa",
@@ -10337,7 +11039,10 @@
     "value_rank": 235,
     "position_multiplier": 1.1,
     "adjusted_value": 0.26,
-    "adjusted_rank": 235
+    "adjusted_rank": 235,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "andredrummond_phi",
@@ -10381,7 +11086,10 @@
     "value_rank": 236,
     "position_multiplier": 1.1,
     "adjusted_value": 0.25,
-    "adjusted_rank": 236
+    "adjusted_rank": 236,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "rjbarrett_tor",
@@ -10425,7 +11133,10 @@
     "value_rank": 238,
     "position_multiplier": 1.1,
     "adjusted_value": 0.24,
-    "adjusted_rank": 237
+    "adjusted_rank": 237,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "egordemin_bkn",
@@ -10469,7 +11180,10 @@
     "value_rank": 237,
     "position_multiplier": 0.98,
     "adjusted_value": 0.22,
-    "adjusted_rank": 238
+    "adjusted_rank": 238,
+    "injury_status": "DTD",
+    "injury_description": "foot",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "marcussasser_det",
@@ -10513,7 +11227,10 @@
     "value_rank": 239,
     "position_multiplier": 0.98,
     "adjusted_value": 0.22,
-    "adjusted_rank": 239
+    "adjusted_rank": 239,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaredmccain_phi",
@@ -10557,7 +11274,10 @@
     "value_rank": 240,
     "position_multiplier": 0.98,
     "adjusted_value": 0.21,
-    "adjusted_rank": 240
+    "adjusted_rank": 240,
+    "injury_status": "Out",
+    "injury_description": "Sep 30: McCain underwent thumb surgery Tuesday, Ky Carlin of USA Today reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "kylekuzma_mil",
@@ -10601,7 +11321,10 @@
     "value_rank": 241,
     "position_multiplier": 1.1,
     "adjusted_value": 0.19,
-    "adjusted_rank": 241
+    "adjusted_rank": 241,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "haywoodhighsmith_mia",
@@ -10645,7 +11368,10 @@
     "value_rank": 242,
     "position_multiplier": 1.1,
     "adjusted_value": 0.18,
-    "adjusted_rank": 242
+    "adjusted_rank": 242,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "cedriccoward_mem",
@@ -10689,7 +11415,10 @@
     "value_rank": 243,
     "position_multiplier": 1.1,
     "adjusted_value": 0.18,
-    "adjusted_rank": 243
+    "adjusted_rank": 243,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dreweubanks_sac",
@@ -10733,7 +11462,10 @@
     "value_rank": 244,
     "position_multiplier": 1.1,
     "adjusted_value": 0.11,
-    "adjusted_rank": 244
+    "adjusted_rank": 244,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaxsonhayes_lal",
@@ -10777,7 +11509,10 @@
     "value_rank": 245,
     "position_multiplier": 1.1,
     "adjusted_value": 0.09,
-    "adjusted_rank": 245
+    "adjusted_rank": 245,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kellyolynyk_sa",
@@ -10821,7 +11556,10 @@
     "value_rank": 246,
     "position_multiplier": 1.1,
     "adjusted_value": 0.07,
-    "adjusted_rank": 246
+    "adjusted_rank": 246,
+    "injury_status": "DTD",
+    "injury_description": "heel",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "maxchristie_dal",
@@ -10865,7 +11603,10 @@
     "value_rank": 247,
     "position_multiplier": 1.1,
     "adjusted_value": 0.06,
-    "adjusted_rank": 247
+    "adjusted_rank": 247,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joelembiid_phi",
@@ -10909,7 +11650,10 @@
     "value_rank": 248,
     "position_multiplier": 1.1,
     "adjusted_value": 0.04,
-    "adjusted_rank": 248
+    "adjusted_rank": 248,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "khamanmaluach_pho",
@@ -10953,7 +11697,10 @@
     "value_rank": 249,
     "position_multiplier": 1.1,
     "adjusted_value": 0.03,
-    "adjusted_rank": 249
+    "adjusted_rank": 249,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tristandasilva_orl",
@@ -10997,7 +11744,10 @@
     "value_rank": 250,
     "position_multiplier": 1.1,
     "adjusted_value": -0.0,
-    "adjusted_rank": 250
+    "adjusted_rank": 250,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "hansenyang_por",
@@ -11041,7 +11791,10 @@
     "value_rank": 251,
     "position_multiplier": 1.1,
     "adjusted_value": -0.13,
-    "adjusted_rank": 251
+    "adjusted_rank": 251,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joshminott_bos",
@@ -11085,7 +11838,10 @@
     "value_rank": 252,
     "position_multiplier": 1.1,
     "adjusted_value": -0.14,
-    "adjusted_rank": 252
+    "adjusted_rank": 252,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "preciousachiuwa_fa",
@@ -11129,7 +11885,10 @@
     "value_rank": 253,
     "position_multiplier": 1.1,
     "adjusted_value": -0.18,
-    "adjusted_rank": 253
+    "adjusted_rank": 253,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ryankalkbrenner_cha",
@@ -11173,7 +11932,10 @@
     "value_rank": 254,
     "position_multiplier": 1.1,
     "adjusted_value": -0.2,
-    "adjusted_rank": 254
+    "adjusted_rank": 254,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "garypaytonii_gs",
@@ -11217,7 +11979,10 @@
     "value_rank": 255,
     "position_multiplier": 1.1,
     "adjusted_value": -0.22,
-    "adjusted_rank": 255
+    "adjusted_rank": 255,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeremiahfears_no",
@@ -11261,7 +12026,10 @@
     "value_rank": 256,
     "position_multiplier": 0.98,
     "adjusted_value": -0.25,
-    "adjusted_rank": 256
+    "adjusted_rank": 256,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "cameronpayne_ny",
@@ -11305,7 +12073,10 @@
     "value_rank": 258,
     "position_multiplier": 0.98,
     "adjusted_value": -0.3,
-    "adjusted_rank": 257
+    "adjusted_rank": 257,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dayronsharpe_bkn",
@@ -11349,7 +12120,10 @@
     "value_rank": 257,
     "position_multiplier": 1.1,
     "adjusted_value": -0.31,
-    "adjusted_rank": 258
+    "adjusted_rank": 258,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaiahcollier_uta",
@@ -11393,7 +12167,10 @@
     "value_rank": 259,
     "position_multiplier": 0.98,
     "adjusted_value": -0.31,
-    "adjusted_rank": 259
+    "adjusted_rank": 259,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "georgesniang_uta",
@@ -11437,7 +12214,10 @@
     "value_rank": 260,
     "position_multiplier": 1.1,
     "adjusted_value": -0.36,
-    "adjusted_rank": 260
+    "adjusted_rank": 260,
+    "injury_status": "DTD",
+    "injury_description": "Sep 28: The Jazz announced Niang suffered a fourth metatarsal stress reaction in his left foot during offseason training and conditioning.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "nicolasbatum_lac",
@@ -11481,7 +12261,10 @@
     "value_rank": 261,
     "position_multiplier": 1.1,
     "adjusted_value": -0.37,
-    "adjusted_rank": 261
+    "adjusted_rank": 261,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "scoothenderson_por",
@@ -11525,7 +12308,10 @@
     "value_rank": 263,
     "position_multiplier": 0.98,
     "adjusted_value": -0.46,
-    "adjusted_rank": 262
+    "adjusted_rank": 262,
+    "injury_status": "Out",
+    "injury_description": "Sep 26: The Trail Blazers announced Friday that Henderson will resume basketball activities in four-to-eight weeks after suffering a torn left hamstring, Marc J. Spears of ESPN.com reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "josealvarado_no",
@@ -11569,7 +12355,10 @@
     "value_rank": 264,
     "position_multiplier": 0.98,
     "adjusted_value": -0.46,
-    "adjusted_rank": 263
+    "adjusted_rank": 263,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanclarkson_ny",
@@ -11613,7 +12402,10 @@
     "value_rank": 265,
     "position_multiplier": 0.98,
     "adjusted_value": -0.47,
-    "adjusted_rank": 264
+    "adjusted_rank": 264,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "paulreed_det",
@@ -11657,7 +12449,10 @@
     "value_rank": 262,
     "position_multiplier": 1.1,
     "adjusted_value": -0.51,
-    "adjusted_rank": 265
+    "adjusted_rank": 265,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "khrismiddleton_was",
@@ -11701,7 +12496,10 @@
     "value_rank": 266,
     "position_multiplier": 1.1,
     "adjusted_value": -0.53,
-    "adjusted_rank": 266
+    "adjusted_rank": 266,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kevonlooney_no",
@@ -11745,7 +12543,10 @@
     "value_rank": 267,
     "position_multiplier": 1.1,
     "adjusted_value": -0.57,
-    "adjusted_rank": 267
+    "adjusted_rank": 267,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mouhamedgueye_atl",
@@ -11789,7 +12590,10 @@
     "value_rank": 268,
     "position_multiplier": 1.1,
     "adjusted_value": -0.62,
-    "adjusted_rank": 268
+    "adjusted_rank": 268,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaacokoro_chi",
@@ -11833,7 +12637,10 @@
     "value_rank": 269,
     "position_multiplier": 1.1,
     "adjusted_value": -0.65,
-    "adjusted_rank": 269
+    "adjusted_rank": 269,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "derikqueen_no",
@@ -11877,7 +12684,10 @@
     "value_rank": 270,
     "position_multiplier": 1.1,
     "adjusted_value": -0.66,
-    "adjusted_rank": 270
+    "adjusted_rank": 270,
+    "injury_status": "DTD",
+    "injury_description": "wrist",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jaimejaquezjr_mia",
@@ -11921,7 +12731,10 @@
     "value_rank": 271,
     "position_multiplier": 1.1,
     "adjusted_value": -0.67,
-    "adjusted_rank": 271
+    "adjusted_rank": 271,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dennissmithjr_fa",
@@ -11965,7 +12778,10 @@
     "value_rank": 275,
     "position_multiplier": 0.98,
     "adjusted_value": -0.77,
-    "adjusted_rank": 272
+    "adjusted_rank": 272,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "daeqwonplowden_atl",
@@ -12009,7 +12825,10 @@
     "value_rank": 272,
     "position_multiplier": 1.1,
     "adjusted_value": -0.78,
-    "adjusted_rank": 273
+    "adjusted_rank": 273,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "danieltheis_fa",
@@ -12053,7 +12872,10 @@
     "value_rank": 273,
     "position_multiplier": 1.1,
     "adjusted_value": -0.81,
-    "adjusted_rank": 274
+    "adjusted_rank": 274,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "coreykispert_was",
@@ -12097,7 +12919,10 @@
     "value_rank": 274,
     "position_multiplier": 1.1,
     "adjusted_value": -0.86,
-    "adjusted_rank": 275
+    "adjusted_rank": 275,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "thomasbryant_fa",
@@ -12141,7 +12966,10 @@
     "value_rank": 276,
     "position_multiplier": 1.1,
     "adjusted_value": -0.88,
-    "adjusted_rank": 276
+    "adjusted_rank": 276,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "traycejacksondavis_gs",
@@ -12185,7 +13013,10 @@
     "value_rank": 277,
     "position_multiplier": 1.1,
     "adjusted_value": -0.9,
-    "adjusted_rank": 277
+    "adjusted_rank": 277,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "julianstrawther_den",
@@ -12229,7 +13060,10 @@
     "value_rank": 278,
     "position_multiplier": 1.1,
     "adjusted_value": -0.97,
-    "adjusted_rank": 278
+    "adjusted_rank": 278,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "patrickwilliams_chi",
@@ -12273,7 +13107,10 @@
     "value_rank": 279,
     "position_multiplier": 1.1,
     "adjusted_value": -0.99,
-    "adjusted_rank": 279
+    "adjusted_rank": 279,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordangoodwin_pho",
@@ -12317,7 +13154,10 @@
     "value_rank": 283,
     "position_multiplier": 0.98,
     "adjusted_value": -0.99,
-    "adjusted_rank": 280
+    "adjusted_rank": 280,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tristanvukcevic_was",
@@ -12361,7 +13201,10 @@
     "value_rank": 280,
     "position_multiplier": 1.1,
     "adjusted_value": -1.02,
-    "adjusted_rank": 281
+    "adjusted_rank": 281,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ronhollandii_det",
@@ -12405,7 +13248,10 @@
     "value_rank": 281,
     "position_multiplier": 1.1,
     "adjusted_value": -1.08,
-    "adjusted_rank": 282
+    "adjusted_rank": 282,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "vincewilliamsjr_mem",
@@ -12449,7 +13295,10 @@
     "value_rank": 282,
     "position_multiplier": 1.1,
     "adjusted_value": -1.09,
-    "adjusted_rank": 283
+    "adjusted_rank": 283,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alecburks_fa",
@@ -12493,7 +13342,10 @@
     "value_rank": 284,
     "position_multiplier": 1.1,
     "adjusted_value": -1.16,
-    "adjusted_rank": 284
+    "adjusted_rank": 284,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lukagarza_bos",
@@ -12537,7 +13389,10 @@
     "value_rank": 285,
     "position_multiplier": 1.1,
     "adjusted_value": -1.17,
-    "adjusted_rank": 285
+    "adjusted_rank": 285,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandonclarke_mem",
@@ -12581,7 +13436,10 @@
     "value_rank": 286,
     "position_multiplier": 1.1,
     "adjusted_value": -1.18,
-    "adjusted_rank": 286
+    "adjusted_rank": 286,
+    "injury_status": "Out",
+    "injury_description": "Sep 28: Clarke will undergo a procedure to address knee synovitis and will be re-evaluated in six weeks, Shams Charania of ESPNreports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "richaunholmes_fa",
@@ -12625,7 +13483,10 @@
     "value_rank": 287,
     "position_multiplier": 1.1,
     "adjusted_value": -1.19,
-    "adjusted_rank": 287
+    "adjusted_rank": 287,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "cediosman_fa",
@@ -12669,7 +13530,10 @@
     "value_rank": 288,
     "position_multiplier": 1.1,
     "adjusted_value": -1.25,
-    "adjusted_rank": 288
+    "adjusted_rank": 288,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dejountemurray_no",
@@ -12713,7 +13577,10 @@
     "value_rank": 295,
     "position_multiplier": 0.98,
     "adjusted_value": -1.27,
-    "adjusted_rank": 289
+    "adjusted_rank": 289,
+    "injury_status": "Out",
+    "injury_description": "Achilles",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "aaronholiday_hou",
@@ -12757,7 +13624,10 @@
     "value_rank": 297,
     "position_multiplier": 0.98,
     "adjusted_value": -1.28,
-    "adjusted_rank": 290
+    "adjusted_rank": 290,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "treylyles_fa",
@@ -12801,7 +13671,10 @@
     "value_rank": 289,
     "position_multiplier": 1.1,
     "adjusted_value": -1.29,
-    "adjusted_rank": 291
+    "adjusted_rank": 291,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalensmith_chi",
@@ -12845,7 +13718,10 @@
     "value_rank": 290,
     "position_multiplier": 1.1,
     "adjusted_value": -1.29,
-    "adjusted_rank": 292
+    "adjusted_rank": 292,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "maxstrus_cle",
@@ -12889,7 +13765,10 @@
     "value_rank": 291,
     "position_multiplier": 1.1,
     "adjusted_value": -1.3,
-    "adjusted_rank": 293
+    "adjusted_rank": 293,
+    "injury_status": "Out",
+    "injury_description": "foot",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jamisonbattle_tor",
@@ -12933,7 +13812,10 @@
     "value_rank": 296,
     "adjusted_value": -1.3,
     "position_multiplier": 1.0,
-    "adjusted_rank": 294
+    "adjusted_rank": 294,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jonathanmogbo_tor",
@@ -12977,7 +13859,10 @@
     "value_rank": 292,
     "position_multiplier": 1.1,
     "adjusted_value": -1.39,
-    "adjusted_rank": 295
+    "adjusted_rank": 295,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jakelaravia_lal",
@@ -13021,7 +13906,10 @@
     "value_rank": 293,
     "position_multiplier": 1.1,
     "adjusted_value": -1.42,
-    "adjusted_rank": 296
+    "adjusted_rank": 296,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaracewalker_ind",
@@ -13065,7 +13953,10 @@
     "value_rank": 294,
     "position_multiplier": 1.1,
     "adjusted_value": -1.43,
-    "adjusted_rank": 297
+    "adjusted_rank": 297,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ochaiagbaji_tor",
@@ -13109,7 +14000,10 @@
     "value_rank": 298,
     "position_multiplier": 1.1,
     "adjusted_value": -1.5,
-    "adjusted_rank": 298
+    "adjusted_rank": 298,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamalshead_tor",
@@ -13153,7 +14047,10 @@
     "value_rank": 302,
     "position_multiplier": 0.98,
     "adjusted_value": -1.51,
-    "adjusted_rank": 299
+    "adjusted_rank": 299,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kenrichwilliams_okc",
@@ -13197,7 +14094,10 @@
     "value_rank": 299,
     "position_multiplier": 1.1,
     "adjusted_value": -1.54,
-    "adjusted_rank": 300
+    "adjusted_rank": 300,
+    "injury_status": "Out",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "bolbol_fa",
@@ -13241,7 +14141,10 @@
     "value_rank": 300,
     "position_multiplier": 1.1,
     "adjusted_value": -1.58,
-    "adjusted_rank": 301
+    "adjusted_rank": 301,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kyrieirving_dal",
@@ -13285,7 +14188,10 @@
     "value_rank": 306,
     "position_multiplier": 0.98,
     "adjusted_value": -1.6,
-    "adjusted_rank": 302
+    "adjusted_rank": 302,
+    "injury_status": "Out",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "keatonwallace_atl",
@@ -13329,7 +14235,10 @@
     "value_rank": 308,
     "position_multiplier": 0.98,
     "adjusted_value": -1.62,
-    "adjusted_rank": 303
+    "adjusted_rank": 303,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dalanobanton_fa",
@@ -13373,7 +14282,10 @@
     "value_rank": 301,
     "position_multiplier": 1.1,
     "adjusted_value": -1.64,
-    "adjusted_rank": 304
+    "adjusted_rank": 304,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "trendonwatford_phi",
@@ -13417,7 +14329,10 @@
     "value_rank": 303,
     "position_multiplier": 1.1,
     "adjusted_value": -1.76,
-    "adjusted_rank": 305
+    "adjusted_rank": 305,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "deanwade_cle",
@@ -13461,7 +14376,10 @@
     "value_rank": 304,
     "position_multiplier": 1.1,
     "adjusted_value": -1.79,
-    "adjusted_rank": 306
+    "adjusted_rank": 306,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "clintcapela_hou",
@@ -13505,7 +14423,10 @@
     "value_rank": 305,
     "position_multiplier": 1.1,
     "adjusted_value": -1.79,
-    "adjusted_rank": 307
+    "adjusted_rank": 307,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johnkonchar_mem",
@@ -13549,7 +14470,10 @@
     "value_rank": 307,
     "position_multiplier": 1.1,
     "adjusted_value": -1.8,
-    "adjusted_rank": 308
+    "adjusted_rank": 308,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "noahclowney_bkn",
@@ -13593,7 +14517,10 @@
     "value_rank": 309,
     "position_multiplier": 1.1,
     "adjusted_value": -1.83,
-    "adjusted_rank": 309
+    "adjusted_rank": 309,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "sethcurry_fa",
@@ -13637,7 +14564,10 @@
     "value_rank": 310,
     "position_multiplier": 1.1,
     "adjusted_value": -1.83,
-    "adjusted_rank": 310
+    "adjusted_rank": 310,
+    "injury_status": "DTD",
+    "injury_description": "Oct 8: Steve Kerr said that Seth Curry is \"still ramping up,\" so he won't be available for Wednesday's preseason game against Portland, Dalton Johnson of NBC Sports Bay Area reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jordannwora_fa",
@@ -13681,7 +14611,10 @@
     "value_rank": 311,
     "position_multiplier": 1.1,
     "adjusted_value": -1.85,
-    "adjusted_rank": 311
+    "adjusted_rank": 311,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "osoighodaro_pho",
@@ -13725,7 +14658,10 @@
     "value_rank": 312,
     "position_multiplier": 1.1,
     "adjusted_value": -1.9,
-    "adjusted_rank": 312
+    "adjusted_rank": 312,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johnnyfurphy_ind",
@@ -13769,7 +14705,10 @@
     "value_rank": 313,
     "position_multiplier": 1.1,
     "adjusted_value": -1.96,
-    "adjusted_rank": 313
+    "adjusted_rank": 313,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Furphy suffered a left ankle sprain during Saturday's preseason game against the Thunder and won't return.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "terryrozier_mia",
@@ -13813,7 +14752,10 @@
     "value_rank": 323,
     "position_multiplier": 0.98,
     "adjusted_value": -1.96,
-    "adjusted_rank": 314
+    "adjusted_rank": 314,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "vtkrejc_atl",
@@ -13857,7 +14799,10 @@
     "value_rank": 314,
     "position_multiplier": 1.1,
     "adjusted_value": -1.97,
-    "adjusted_rank": 315
+    "adjusted_rank": 315,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "garrisonmathews_atl",
@@ -13901,7 +14846,10 @@
     "value_rank": 315,
     "position_multiplier": 1.1,
     "adjusted_value": -1.97,
-    "adjusted_rank": 316
+    "adjusted_rank": 316,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jarredvanderbilt_lal",
@@ -13945,7 +14893,10 @@
     "value_rank": 316,
     "position_multiplier": 1.1,
     "adjusted_value": -1.98,
-    "adjusted_rank": 317
+    "adjusted_rank": 317,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "justinchampagnie_was",
@@ -13989,7 +14940,10 @@
     "value_rank": 317,
     "position_multiplier": 1.1,
     "adjusted_value": -1.99,
-    "adjusted_rank": 318
+    "adjusted_rank": 318,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kasparasjakucionis_mia",
@@ -14033,7 +14987,10 @@
     "value_rank": 327,
     "position_multiplier": 0.98,
     "adjusted_value": -2.0,
-    "adjusted_rank": 319
+    "adjusted_rank": 319,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "reggiejackson_fa",
@@ -14077,7 +15034,10 @@
     "value_rank": 329,
     "position_multiplier": 0.98,
     "adjusted_value": -2.0,
-    "adjusted_rank": 320
+    "adjusted_rank": 320,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ajaymitchell_okc",
@@ -14121,7 +15081,10 @@
     "value_rank": 330,
     "position_multiplier": 0.98,
     "adjusted_value": -2.0,
-    "adjusted_rank": 321
+    "adjusted_rank": 321,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Mitchell suffered a left leg injury during the first half of Saturday's preseason game against the Pacers and didn't return.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "marvinbagleyiii_was",
@@ -14165,7 +15128,10 @@
     "value_rank": 318,
     "position_multiplier": 1.1,
     "adjusted_value": -2.02,
-    "adjusted_rank": 322
+    "adjusted_rank": 322,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenwilson_bkn",
@@ -14209,7 +15175,10 @@
     "value_rank": 319,
     "position_multiplier": 1.1,
     "adjusted_value": -2.06,
-    "adjusted_rank": 323
+    "adjusted_rank": 323,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "terrenceshannonjr_min",
@@ -14253,7 +15222,10 @@
     "value_rank": 320,
     "position_multiplier": 1.1,
     "adjusted_value": -2.11,
-    "adjusted_rank": 324
+    "adjusted_rank": 324,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "talenhortontucker_fa",
@@ -14297,7 +15269,10 @@
     "value_rank": 321,
     "position_multiplier": 1.1,
     "adjusted_value": -2.16,
-    "adjusted_rank": 325
+    "adjusted_rank": 325,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "simonefontecchio_mia",
@@ -14341,7 +15316,10 @@
     "value_rank": 322,
     "position_multiplier": 1.1,
     "adjusted_value": -2.19,
-    "adjusted_rank": 326
+    "adjusted_rank": 326,
+    "injury_status": "DTD",
+    "injury_description": "leg",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "joshrichardson_fa",
@@ -14385,7 +15363,10 @@
     "value_rank": 342,
     "position_multiplier": 0.98,
     "adjusted_value": -2.2,
-    "adjusted_rank": 327
+    "adjusted_rank": 327,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "quintenpost_gs",
@@ -14429,7 +15410,10 @@
     "value_rank": 324,
     "position_multiplier": 1.1,
     "adjusted_value": -2.21,
-    "adjusted_rank": 328
+    "adjusted_rank": 328,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johnnyjuzang_fa",
@@ -14473,7 +15457,10 @@
     "value_rank": 325,
     "position_multiplier": 1.1,
     "adjusted_value": -2.21,
-    "adjusted_rank": 329
+    "adjusted_rank": 329,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jameswiseman_ind",
@@ -14517,7 +15504,10 @@
     "value_rank": 326,
     "position_multiplier": 1.1,
     "adjusted_value": -2.22,
-    "adjusted_rank": 330
+    "adjusted_rank": 330,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "carterbryant_sa",
@@ -14561,7 +15551,10 @@
     "value_rank": 328,
     "position_multiplier": 1.1,
     "adjusted_value": -2.24,
-    "adjusted_rank": 331
+    "adjusted_rank": 331,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "larrynancejr_cle",
@@ -14605,7 +15598,10 @@
     "value_rank": 331,
     "position_multiplier": 1.1,
     "adjusted_value": -2.25,
-    "adjusted_rank": 332
+    "adjusted_rank": 332,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dwightpowell_dal",
@@ -14649,7 +15645,10 @@
     "value_rank": 332,
     "position_multiplier": 1.1,
     "adjusted_value": -2.27,
-    "adjusted_rank": 333
+    "adjusted_rank": 333,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "spencerdinwiddie_cha",
@@ -14693,7 +15692,10 @@
     "value_rank": 346,
     "position_multiplier": 0.98,
     "adjusted_value": -2.27,
-    "adjusted_rank": 334
+    "adjusted_rank": 334,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jerichosims_fa",
@@ -14737,7 +15739,10 @@
     "value_rank": 333,
     "position_multiplier": 1.1,
     "adjusted_value": -2.31,
-    "adjusted_rank": 335
+    "adjusted_rank": 335,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joshgreen_cha",
@@ -14781,7 +15786,10 @@
     "value_rank": 334,
     "position_multiplier": 1.1,
     "adjusted_value": -2.32,
-    "adjusted_rank": 336
+    "adjusted_rank": 336,
+    "injury_status": "DTD",
+    "injury_description": "shoulder",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jusufnurkic_uta",
@@ -14825,7 +15833,10 @@
     "value_rank": 335,
     "position_multiplier": 1.1,
     "adjusted_value": -2.34,
-    "adjusted_rank": 337
+    "adjusted_rank": 337,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "daronholmesii_den",
@@ -14869,7 +15880,10 @@
     "value_rank": 336,
     "position_multiplier": 1.1,
     "adjusted_value": -2.34,
-    "adjusted_rank": 338
+    "adjusted_rank": 338,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "danteexum_dal",
@@ -14913,7 +15927,10 @@
     "value_rank": 347,
     "position_multiplier": 0.98,
     "adjusted_value": -2.35,
-    "adjusted_rank": 339
+    "adjusted_rank": 339,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "sandromamukelashvili_tor",
@@ -14957,7 +15974,10 @@
     "value_rank": 337,
     "position_multiplier": 1.1,
     "adjusted_value": -2.4,
-    "adjusted_rank": 340
+    "adjusted_rank": 340,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tremann_cha",
@@ -15001,7 +16021,10 @@
     "value_rank": 349,
     "position_multiplier": 0.98,
     "adjusted_value": -2.41,
-    "adjusted_rank": 341
+    "adjusted_rank": 341,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jocklandale_mem",
@@ -15045,7 +16068,10 @@
     "value_rank": 338,
     "position_multiplier": 1.1,
     "adjusted_value": -2.43,
-    "adjusted_rank": 342
+    "adjusted_rank": 342,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "christianwood_fa",
@@ -15089,7 +16115,10 @@
     "value_rank": 339,
     "position_multiplier": 1.1,
     "adjusted_value": -2.44,
-    "adjusted_rank": 343
+    "adjusted_rank": 343,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lonniewalkeriv_fa",
@@ -15133,7 +16162,10 @@
     "value_rank": 340,
     "position_multiplier": 1.1,
     "adjusted_value": -2.44,
-    "adjusted_rank": 344
+    "adjusted_rank": 344,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylinwilliams_okc",
@@ -15177,7 +16209,10 @@
     "value_rank": 341,
     "position_multiplier": 1.1,
     "adjusted_value": -2.46,
-    "adjusted_rank": 345
+    "adjusted_rank": 345,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "daltonknecht_lal",
@@ -15221,7 +16256,10 @@
     "value_rank": 343,
     "position_multiplier": 1.1,
     "adjusted_value": -2.48,
-    "adjusted_rank": 346
+    "adjusted_rank": 346,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeremiahrobinsonearl_fa",
@@ -15265,7 +16303,10 @@
     "value_rank": 344,
     "position_multiplier": 1.1,
     "adjusted_value": -2.49,
-    "adjusted_rank": 347
+    "adjusted_rank": 347,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "matissethybulle_por",
@@ -15309,7 +16350,10 @@
     "value_rank": 345,
     "position_multiplier": 1.1,
     "adjusted_value": -2.51,
-    "adjusted_rank": 348
+    "adjusted_rank": 348,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "malcolmbrogdon_fa",
@@ -15353,7 +16397,10 @@
     "value_rank": 358,
     "position_multiplier": 0.98,
     "adjusted_value": -2.61,
-    "adjusted_rank": 349
+    "adjusted_rank": 349,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "saddiqbey_no",
@@ -15397,7 +16444,10 @@
     "value_rank": 348,
     "position_multiplier": 1.1,
     "adjusted_value": -2.68,
-    "adjusted_rank": 350
+    "adjusted_rank": 350,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "marcusmorrissr_fa",
@@ -15441,7 +16491,10 @@
     "value_rank": 350,
     "position_multiplier": 1.1,
     "adjusted_value": -2.77,
-    "adjusted_rank": 351
+    "adjusted_rank": 351,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "noaessengue_chi",
@@ -15485,7 +16538,10 @@
     "value_rank": 351,
     "position_multiplier": 1.1,
     "adjusted_value": -2.78,
-    "adjusted_rank": 352
+    "adjusted_rank": 352,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "mobamba_fa",
@@ -15529,7 +16585,10 @@
     "value_rank": 352,
     "position_multiplier": 1.1,
     "adjusted_value": -2.79,
-    "adjusted_rank": 353
+    "adjusted_rank": 353,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "leonardmiller_min",
@@ -15573,7 +16632,10 @@
     "value_rank": 353,
     "position_multiplier": 1.1,
     "adjusted_value": -2.79,
-    "adjusted_rank": 354
+    "adjusted_rank": 354,
+    "injury_status": "DTD",
+    "injury_description": "Oct 1: The Timberwolves announced Wednesday that Miller was diagnosed with a right fifth finger laceration.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "gabevincent_lal",
@@ -15617,7 +16679,10 @@
     "value_rank": 364,
     "position_multiplier": 0.98,
     "adjusted_value": -2.82,
-    "adjusted_rank": 355
+    "adjusted_rank": 355,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaredbutler_pho",
@@ -15661,7 +16726,10 @@
     "value_rank": 365,
     "position_multiplier": 0.98,
     "adjusted_value": -2.85,
-    "adjusted_rank": 356
+    "adjusted_rank": 356,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "charlesbassey_fa",
@@ -15705,7 +16773,10 @@
     "value_rank": 354,
     "position_multiplier": 1.1,
     "adjusted_value": -2.86,
-    "adjusted_rank": 357
+    "adjusted_rank": 357,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "craigporterjr_cle",
@@ -15749,7 +16820,10 @@
     "value_rank": 367,
     "position_multiplier": 0.98,
     "adjusted_value": -2.87,
-    "adjusted_rank": 358
+    "adjusted_rank": 358,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kyleanderson_uta",
@@ -15793,7 +16867,10 @@
     "value_rank": 355,
     "position_multiplier": 1.1,
     "adjusted_value": -2.92,
-    "adjusted_rank": 359
+    "adjusted_rank": 359,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "rasheerfleming_pho",
@@ -15837,7 +16914,10 @@
     "value_rank": 356,
     "position_multiplier": 1.1,
     "adjusted_value": -2.92,
-    "adjusted_rank": 360
+    "adjusted_rank": 360,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "grantwilliams_cha",
@@ -15881,7 +16961,10 @@
     "value_rank": 357,
     "position_multiplier": 1.1,
     "adjusted_value": -2.93,
-    "adjusted_rank": 361
+    "adjusted_rank": 361,
+    "injury_status": "DTD",
+    "injury_description": "Oct 1: Hornets president of basketball operations Jeff Peterson said Monday that Williams has no timetable for a return, Sam Perley of the Hornets' official site reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "nikolatopic_okc",
@@ -15925,7 +17008,10 @@
     "value_rank": 369,
     "position_multiplier": 0.98,
     "adjusted_value": -2.93,
-    "adjusted_rank": 362
+    "adjusted_rank": 362,
+    "injury_status": "Out",
+    "injury_description": "Oct 6: Topic will be re-evaluated in 4-to-6 weeks after undergoing testicular surgery Monday, Brandon Rahbar of DailyThunder.com reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "derrickrose_fa",
@@ -15969,7 +17055,10 @@
     "value_rank": 374,
     "position_multiplier": 0.98,
     "adjusted_value": -3.01,
-    "adjusted_rank": 363
+    "adjusted_rank": 363,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "christiankoloko_fa",
@@ -16013,7 +17102,10 @@
     "value_rank": 359,
     "position_multiplier": 1.1,
     "adjusted_value": -3.03,
-    "adjusted_rank": 364
+    "adjusted_rank": 364,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "fredvanvleet_hou",
@@ -16057,7 +17149,10 @@
     "value_rank": 375,
     "position_multiplier": 0.98,
     "adjusted_value": -3.03,
-    "adjusted_rank": 365
+    "adjusted_rank": 365,
+    "injury_status": "Out",
+    "injury_description": "Sep 22: VanVleet suffered a torn ACL and may be out for the entire 2025-26 campaign, Shams Charania of ESPN reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "niqueclifford_sac",
@@ -16101,7 +17196,10 @@
     "value_rank": 360,
     "position_multiplier": 1.1,
     "adjusted_value": -3.04,
-    "adjusted_rank": 366
+    "adjusted_rank": 366,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "javontegreen_fa",
@@ -16145,7 +17243,10 @@
     "value_rank": 361,
     "position_multiplier": 1.1,
     "adjusted_value": -3.05,
-    "adjusted_rank": 367
+    "adjusted_rank": 367,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "codymartin_fa",
@@ -16189,7 +17290,10 @@
     "value_rank": 362,
     "position_multiplier": 1.1,
     "adjusted_value": -3.08,
-    "adjusted_rank": 368
+    "adjusted_rank": 368,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "xaviertillmansr_bos",
@@ -16233,7 +17337,10 @@
     "value_rank": 363,
     "position_multiplier": 1.1,
     "adjusted_value": -3.08,
-    "adjusted_rank": 369
+    "adjusted_rank": 369,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "vasilijemicic_fa",
@@ -16277,7 +17384,10 @@
     "value_rank": 377,
     "position_multiplier": 0.98,
     "adjusted_value": -3.13,
-    "adjusted_rank": 370
+    "adjusted_rank": 370,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tyresemartin_bkn",
@@ -16321,7 +17431,10 @@
     "value_rank": 378,
     "position_multiplier": 0.98,
     "adjusted_value": -3.14,
-    "adjusted_rank": 371
+    "adjusted_rank": 371,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "shakemilton_fa",
@@ -16365,7 +17478,10 @@
     "value_rank": 380,
     "position_multiplier": 0.98,
     "adjusted_value": -3.17,
-    "adjusted_rank": 372
+    "adjusted_rank": 372,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jacobtoppin_atl",
@@ -16409,7 +17525,10 @@
     "value_rank": 379,
     "adjusted_value": -3.2,
     "position_multiplier": 1.0,
-    "adjusted_rank": 373
+    "adjusted_rank": 373,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "stevenadams_hou",
@@ -16453,7 +17572,10 @@
     "value_rank": 366,
     "position_multiplier": 1.1,
     "adjusted_value": -3.22,
-    "adjusted_rank": 374
+    "adjusted_rank": 374,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "keonjohnson_bkn",
@@ -16497,7 +17619,10 @@
     "value_rank": 384,
     "position_multiplier": 0.98,
     "adjusted_value": -3.22,
-    "adjusted_rank": 375
+    "adjusted_rank": 375,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylenclark_min",
@@ -16541,7 +17666,10 @@
     "value_rank": 368,
     "position_multiplier": 1.1,
     "adjusted_value": -3.23,
-    "adjusted_rank": 376
+    "adjusted_rank": 376,
+    "injury_status": "DTD",
+    "injury_description": "neck",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "bensimmons_fa",
@@ -16585,7 +17713,10 @@
     "value_rank": 385,
     "position_multiplier": 0.98,
     "adjusted_value": -3.25,
-    "adjusted_rank": 377
+    "adjusted_rank": 377,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nicksmithjr_cha",
@@ -16629,7 +17760,10 @@
     "value_rank": 389,
     "position_multiplier": 0.98,
     "adjusted_value": -3.28,
-    "adjusted_rank": 378
+    "adjusted_rank": 378,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "pjhall_mem",
@@ -16673,7 +17807,10 @@
     "value_rank": 370,
     "position_multiplier": 1.1,
     "adjusted_value": -3.29,
-    "adjusted_rank": 379
+    "adjusted_rank": 379,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "montemorris_pho",
@@ -16717,7 +17854,10 @@
     "value_rank": 390,
     "position_multiplier": 0.98,
     "adjusted_value": -3.32,
-    "adjusted_rank": 380
+    "adjusted_rank": 380,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kessleredwards_fa",
@@ -16761,7 +17901,10 @@
     "value_rank": 371,
     "position_multiplier": 1.1,
     "adjusted_value": -3.33,
-    "adjusted_rank": 381
+    "adjusted_rank": 381,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dalenterry_chi",
@@ -16805,7 +17948,10 @@
     "value_rank": 372,
     "position_multiplier": 1.1,
     "adjusted_value": -3.37,
-    "adjusted_rank": 382
+    "adjusted_rank": 382,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "garyharris_mil",
@@ -16849,7 +17995,10 @@
     "value_rank": 373,
     "position_multiplier": 1.1,
     "adjusted_value": -3.37,
-    "adjusted_rank": 383
+    "adjusted_rank": 383,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jadenhardy_dal",
@@ -16893,7 +18042,10 @@
     "value_rank": 392,
     "position_multiplier": 0.98,
     "adjusted_value": -3.37,
-    "adjusted_rank": 384
+    "adjusted_rank": 384,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ggjacksonii_mem",
@@ -16937,7 +18089,10 @@
     "value_rank": 376,
     "position_multiplier": 1.1,
     "adjusted_value": -3.45,
-    "adjusted_rank": 385
+    "adjusted_rank": 385,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "pattymills_fa",
@@ -16981,7 +18136,10 @@
     "value_rank": 401,
     "position_multiplier": 0.98,
     "adjusted_value": -3.48,
-    "adjusted_rank": 386
+    "adjusted_rank": 386,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "delonwright_fa",
@@ -17025,7 +18183,10 @@
     "value_rank": 402,
     "position_multiplier": 0.98,
     "adjusted_value": -3.53,
-    "adjusted_rank": 387
+    "adjusted_rank": 387,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ajjohnson_was",
@@ -17069,7 +18230,10 @@
     "value_rank": 403,
     "position_multiplier": 0.98,
     "adjusted_value": -3.53,
-    "adjusted_rank": 388
+    "adjusted_rank": 388,
+    "injury_status": "DTD",
+    "injury_description": "Sep 24: Wizards general manager Will Dawkins said Johnson will be limited for the start of training camp with a leg bruise, Chase Hughes of Monumental Sports Network reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "julianphillips_chi",
@@ -17113,7 +18277,10 @@
     "value_rank": 381,
     "position_multiplier": 1.1,
     "adjusted_value": -3.56,
-    "adjusted_rank": 389
+    "adjusted_rank": 389,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "maximeraynaud_sac",
@@ -17157,7 +18324,10 @@
     "value_rank": 382,
     "position_multiplier": 1.1,
     "adjusted_value": -3.56,
-    "adjusted_rank": 390
+    "adjusted_rank": 390,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "landryshamet_ny",
@@ -17201,7 +18371,10 @@
     "value_rank": 383,
     "position_multiplier": 1.1,
     "adjusted_value": -3.59,
-    "adjusted_rank": 391
+    "adjusted_rank": 391,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brunofernando_fa",
@@ -17245,7 +18418,10 @@
     "value_rank": 386,
     "position_multiplier": 1.1,
     "adjusted_value": -3.65,
-    "adjusted_rank": 392
+    "adjusted_rank": 392,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "patconnaughton_cha",
@@ -17289,7 +18465,10 @@
     "value_rank": 387,
     "position_multiplier": 1.1,
     "adjusted_value": -3.66,
-    "adjusted_rank": 393
+    "adjusted_rank": 393,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaserichardson_orl",
@@ -17333,7 +18512,10 @@
     "value_rank": 388,
     "position_multiplier": 1.1,
     "adjusted_value": -3.69,
-    "adjusted_rank": 394
+    "adjusted_rank": 394,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jakobewalter_tor",
@@ -17377,7 +18559,10 @@
     "value_rank": 414,
     "position_multiplier": 0.98,
     "adjusted_value": -3.74,
-    "adjusted_rank": 395
+    "adjusted_rank": 395,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaacjones_sac",
@@ -17421,7 +18606,10 @@
     "value_rank": 391,
     "position_multiplier": 1.1,
     "adjusted_value": -3.77,
-    "adjusted_rank": 396
+    "adjusted_rank": 396,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeffdowtinjr_fa",
@@ -17465,7 +18653,10 @@
     "value_rank": 415,
     "position_multiplier": 0.98,
     "adjusted_value": -3.77,
-    "adjusted_rank": 397
+    "adjusted_rank": 397,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandonbostonjr_fa",
@@ -17509,7 +18700,10 @@
     "value_rank": 393,
     "position_multiplier": 1.1,
     "adjusted_value": -3.8,
-    "adjusted_rank": 398
+    "adjusted_rank": 398,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "asanewell_atl",
@@ -17553,7 +18747,10 @@
     "value_rank": 394,
     "position_multiplier": 1.1,
     "adjusted_value": -3.8,
-    "adjusted_rank": 399
+    "adjusted_rank": 399,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kylelowry_phi",
@@ -17597,7 +18794,10 @@
     "value_rank": 417,
     "position_multiplier": 0.98,
     "adjusted_value": -3.81,
-    "adjusted_rank": 400
+    "adjusted_rank": 400,
+    "injury_status": "DTD",
+    "injury_description": "rest",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "malakibranham_was",
@@ -17641,7 +18841,10 @@
     "value_rank": 395,
     "position_multiplier": 1.1,
     "adjusted_value": -3.83,
-    "adjusted_rank": 401
+    "adjusted_rank": 401,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "camspencer_mem",
@@ -17685,7 +18888,10 @@
     "value_rank": 396,
     "position_multiplier": 1.1,
     "adjusted_value": -3.83,
-    "adjusted_rank": 402
+    "adjusted_rank": 402,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "maxikleber_lal",
@@ -17729,7 +18935,10 @@
     "value_rank": 397,
     "position_multiplier": 1.1,
     "adjusted_value": -3.84,
-    "adjusted_rank": 403
+    "adjusted_rank": 403,
+    "injury_status": "DTD",
+    "injury_description": "quadriceps",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "kevinknoxii_fa",
@@ -17773,7 +18982,10 @@
     "value_rank": 398,
     "position_multiplier": 1.1,
     "adjusted_value": -3.85,
-    "adjusted_rank": 404
+    "adjusted_rank": 404,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tolusmith_det",
@@ -17817,7 +19029,10 @@
     "value_rank": 416,
     "adjusted_value": -3.85,
     "position_multiplier": 1.0,
-    "adjusted_rank": 405
+    "adjusted_rank": 405,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "collingillespie_pho",
@@ -17861,7 +19076,10 @@
     "value_rank": 421,
     "position_multiplier": 0.98,
     "adjusted_value": -3.85,
-    "adjusted_rank": 406
+    "adjusted_rank": 406,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jabariwalker_phi",
@@ -17905,7 +19123,10 @@
     "value_rank": 399,
     "position_multiplier": 1.1,
     "adjusted_value": -3.87,
-    "adjusted_rank": 407
+    "adjusted_rank": 407,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joshokogie_hou",
@@ -17949,7 +19170,10 @@
     "value_rank": 400,
     "position_multiplier": 1.1,
     "adjusted_value": -3.88,
-    "adjusted_rank": 408
+    "adjusted_rank": 408,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "boneshyland_min",
@@ -17993,7 +19217,10 @@
     "value_rank": 424,
     "position_multiplier": 0.98,
     "adjusted_value": -3.92,
-    "adjusted_rank": 409
+    "adjusted_rank": 409,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaysontatum_bos",
@@ -18037,7 +19264,10 @@
     "value_rank": 404,
     "position_multiplier": 1.1,
     "adjusted_value": -3.96,
-    "adjusted_rank": 410
+    "adjusted_rank": 410,
+    "injury_status": "Out",
+    "injury_description": "Achilles",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "pjtucker_fa",
@@ -18081,7 +19311,10 @@
     "value_rank": 405,
     "position_multiplier": 1.1,
     "adjusted_value": -3.98,
-    "adjusted_rank": 411
+    "adjusted_rank": 411,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaredrhoden_fa",
@@ -18125,7 +19358,10 @@
     "value_rank": 406,
     "position_multiplier": 1.1,
     "adjusted_value": -4.0,
-    "adjusted_rank": 412
+    "adjusted_rank": 412,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "oscartshiebwe_fa",
@@ -18169,7 +19405,10 @@
     "value_rank": 407,
     "position_multiplier": 1.1,
     "adjusted_value": -4.02,
-    "adjusted_rank": 413
+    "adjusted_rank": 413,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandencarlson_fa",
@@ -18213,7 +19452,10 @@
     "value_rank": 425,
     "adjusted_value": -4.02,
     "position_multiplier": 1.0,
-    "adjusted_rank": 414
+    "adjusted_rank": 414,
+    "injury_status": "DTD",
+    "injury_description": "calf",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "thomassorber_okc",
@@ -18257,7 +19499,10 @@
     "value_rank": 408,
     "position_multiplier": 1.1,
     "adjusted_value": -4.03,
-    "adjusted_rank": 415
+    "adjusted_rank": 415,
+    "injury_status": "Out",
+    "injury_description": "Sep 5: The Thunder announced Friday that Sorber has sustained a torn ACL in his right knee during an offseason workout, NBA reporter Marc Stein reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "rickycounciliv_fa",
@@ -18301,7 +19546,10 @@
     "value_rank": 409,
     "position_multiplier": 1.1,
     "adjusted_value": -4.1,
-    "adjusted_rank": 416
+    "adjusted_rank": 416,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "calebhoustan_atl",
@@ -18345,7 +19593,10 @@
     "value_rank": 410,
     "position_multiplier": 1.1,
     "adjusted_value": -4.11,
-    "adjusted_rank": 417
+    "adjusted_rank": 417,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "calebmartin_dal",
@@ -18389,7 +19640,10 @@
     "value_rank": 411,
     "position_multiplier": 1.1,
     "adjusted_value": -4.12,
-    "adjusted_rank": 418
+    "adjusted_rank": 418,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "duopreath_por",
@@ -18433,7 +19687,10 @@
     "value_rank": 412,
     "position_multiplier": 1.1,
     "adjusted_value": -4.14,
-    "adjusted_rank": 419
+    "adjusted_rank": 419,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "blakewesley_por",
@@ -18477,7 +19734,10 @@
     "value_rank": 433,
     "position_multiplier": 0.98,
     "adjusted_value": -4.16,
-    "adjusted_rank": 420
+    "adjusted_rank": 420,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lindywatersiii_fa",
@@ -18521,7 +19781,10 @@
     "value_rank": 413,
     "position_multiplier": 1.1,
     "adjusted_value": -4.19,
-    "adjusted_rank": 421
+    "adjusted_rank": 421,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brandonwilliams_dal",
@@ -18565,7 +19828,10 @@
     "value_rank": 436,
     "position_multiplier": 0.98,
     "adjusted_value": -4.19,
-    "adjusted_rank": 422
+    "adjusted_rank": 422,
+    "injury_status": "DTD",
+    "injury_description": "hamstring",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jaeseantate_hou",
@@ -18609,7 +19875,10 @@
     "value_rank": 418,
     "position_multiplier": 1.1,
     "adjusted_value": -4.29,
-    "adjusted_rank": 423
+    "adjusted_rank": 423,
+    "injury_status": "DTD",
+    "injury_description": "ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "micahpeavy_no",
@@ -18653,7 +19922,10 @@
     "value_rank": 419,
     "position_multiplier": 1.1,
     "adjusted_value": -4.3,
-    "adjusted_rank": 424
+    "adjusted_rank": 424,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "guisantos_gs",
@@ -18697,7 +19969,10 @@
     "value_rank": 420,
     "position_multiplier": 1.1,
     "adjusted_value": -4.3,
-    "adjusted_rank": 425
+    "adjusted_rank": 425,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "nolantraor_bkn",
@@ -18741,7 +20016,10 @@
     "value_rank": 439,
     "position_multiplier": 0.98,
     "adjusted_value": -4.31,
-    "adjusted_rank": 426
+    "adjusted_rank": 426,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "devincarter_sac",
@@ -18785,7 +20063,10 @@
     "value_rank": 442,
     "position_multiplier": 0.98,
     "adjusted_value": -4.33,
-    "adjusted_rank": 427
+    "adjusted_rank": 427,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "markellefultz_fa",
@@ -18829,7 +20110,10 @@
     "value_rank": 443,
     "position_multiplier": 0.98,
     "adjusted_value": -4.33,
-    "adjusted_rank": 428
+    "adjusted_rank": 428,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "andrejacksonjr_mil",
@@ -18873,7 +20157,10 @@
     "value_rank": 422,
     "position_multiplier": 1.1,
     "adjusted_value": -4.37,
-    "adjusted_rank": 429
+    "adjusted_rank": 429,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tidjanesalaun_cha",
@@ -18917,7 +20204,10 @@
     "value_rank": 423,
     "position_multiplier": 1.1,
     "adjusted_value": -4.39,
-    "adjusted_rank": 430
+    "adjusted_rank": 430,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "micahpotter_fa",
@@ -18961,7 +20251,10 @@
     "value_rank": 426,
     "position_multiplier": 1.1,
     "adjusted_value": -4.48,
-    "adjusted_rank": 431
+    "adjusted_rank": 431,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "wendellmoorejr_fa",
@@ -19005,7 +20298,10 @@
     "value_rank": 427,
     "position_multiplier": 1.1,
     "adjusted_value": -4.48,
-    "adjusted_rank": 432
+    "adjusted_rank": 432,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylontyson_cle",
@@ -19049,7 +20345,10 @@
     "value_rank": 428,
     "position_multiplier": 1.1,
     "adjusted_value": -4.49,
-    "adjusted_rank": 433
+    "adjusted_rank": 433,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "deanthonymelton_fa",
@@ -19093,7 +20392,10 @@
     "value_rank": 450,
     "position_multiplier": 0.98,
     "adjusted_value": -4.5,
-    "adjusted_rank": 434
+    "adjusted_rank": 434,
+    "injury_status": "Out",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "rayjdennis_ind",
@@ -19137,7 +20439,10 @@
     "value_rank": 448,
     "adjusted_value": -4.51,
     "position_multiplier": 1.0,
-    "adjusted_rank": 435
+    "adjusted_rank": 435,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ericgordon_phi",
@@ -19181,7 +20486,10 @@
     "value_rank": 429,
     "position_multiplier": 1.1,
     "adjusted_value": -4.52,
-    "adjusted_rank": 436
+    "adjusted_rank": 436,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylenmartin_was",
@@ -19225,7 +20533,10 @@
     "value_rank": 449,
     "adjusted_value": -4.55,
     "position_multiplier": 1.0,
-    "adjusted_rank": 437
+    "adjusted_rank": 437,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "drusmith_fa",
@@ -19269,7 +20580,10 @@
     "value_rank": 455,
     "position_multiplier": 0.98,
     "adjusted_value": -4.56,
-    "adjusted_rank": 438
+    "adjusted_rank": 438,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dariosaric_sac",
@@ -19313,7 +20627,10 @@
     "value_rank": 430,
     "position_multiplier": 1.1,
     "adjusted_value": -4.57,
-    "adjusted_rank": 439
+    "adjusted_rank": 439,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "malachiflynn_fa",
@@ -19357,7 +20674,10 @@
     "value_rank": 456,
     "position_multiplier": 0.98,
     "adjusted_value": -4.57,
-    "adjusted_rank": 440
+    "adjusted_rank": 440,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lamarstevens_fa",
@@ -19401,7 +20721,10 @@
     "value_rank": 431,
     "position_multiplier": 1.1,
     "adjusted_value": -4.58,
-    "adjusted_rank": 441
+    "adjusted_rank": 441,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "evanfournier_fa",
@@ -19445,7 +20768,10 @@
     "value_rank": 432,
     "position_multiplier": 1.1,
     "adjusted_value": -4.6,
-    "adjusted_rank": 442
+    "adjusted_rank": 442,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kylorkelley_fa",
@@ -19489,7 +20815,10 @@
     "value_rank": 453,
     "adjusted_value": -4.61,
     "position_multiplier": 1.0,
-    "adjusted_rank": 443
+    "adjusted_rank": 443,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "quentonjackson_ind",
@@ -19533,7 +20862,10 @@
     "value_rank": 459,
     "adjusted_value": -4.69,
     "position_multiplier": 1.0,
-    "adjusted_rank": 444
+    "adjusted_rank": 444,
+    "injury_status": "DTD",
+    "injury_description": "Oct 11: Jackson suffered a hamstring injury during Saturday's preseason game against the Thunder and won't return,Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "camreddish_fa",
@@ -19577,7 +20909,10 @@
     "value_rank": 434,
     "position_multiplier": 1.1,
     "adjusted_value": -4.7,
-    "adjusted_rank": 445
+    "adjusted_rank": 445,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "davidroddy_fa",
@@ -19621,7 +20956,10 @@
     "value_rank": 435,
     "position_multiplier": 1.1,
     "adjusted_value": -4.71,
-    "adjusted_rank": 446
+    "adjusted_rank": 446,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tonybradley_fa",
@@ -19665,7 +21003,10 @@
     "value_rank": 460,
     "adjusted_value": -4.71,
     "position_multiplier": 1.0,
-    "adjusted_rank": 447
+    "adjusted_rank": 447,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alijahmartin_tor",
@@ -19709,7 +21050,10 @@
     "value_rank": 437,
     "position_multiplier": 1.1,
     "adjusted_value": -4.77,
-    "adjusted_rank": 448
+    "adjusted_rank": 448,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bojanbogdanovic_fa",
@@ -19753,7 +21097,10 @@
     "value_rank": 438,
     "position_multiplier": 1.1,
     "adjusted_value": -4.79,
-    "adjusted_rank": 449
+    "adjusted_rank": 449,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "alexlen_fa",
@@ -19797,7 +21144,10 @@
     "value_rank": 440,
     "position_multiplier": 1.1,
     "adjusted_value": -4.85,
-    "adjusted_rank": 450
+    "adjusted_rank": 450,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "treyjemison_lal",
@@ -19841,7 +21191,10 @@
     "value_rank": 441,
     "position_multiplier": 1.1,
     "adjusted_value": -4.85,
-    "adjusted_rank": 451
+    "adjusted_rank": 451,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "anthonygill_fa",
@@ -19885,7 +21238,10 @@
     "value_rank": 444,
     "position_multiplier": 1.1,
     "adjusted_value": -4.91,
-    "adjusted_rank": 452
+    "adjusted_rank": 452,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "colincastleton_fa",
@@ -19929,7 +21285,10 @@
     "value_rank": 445,
     "position_multiplier": 1.1,
     "adjusted_value": -4.91,
-    "adjusted_rank": 453
+    "adjusted_rank": 453,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "robdillingham_min",
@@ -19973,7 +21332,10 @@
     "value_rank": 471,
     "position_multiplier": 0.98,
     "adjusted_value": -4.91,
-    "adjusted_rank": 454
+    "adjusted_rank": 454,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kenyonmartinjr_uta",
@@ -20017,7 +21379,10 @@
     "value_rank": 446,
     "position_multiplier": 1.1,
     "adjusted_value": -4.92,
-    "adjusted_rank": 455
+    "adjusted_rank": 455,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jadenspringer_no",
@@ -20061,7 +21426,10 @@
     "value_rank": 447,
     "position_multiplier": 1.1,
     "adjusted_value": -4.93,
-    "adjusted_rank": 456
+    "adjusted_rank": 456,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "brycemcgowens_fa",
@@ -20105,7 +21473,10 @@
     "value_rank": 476,
     "position_multiplier": 0.98,
     "adjusted_value": -5.02,
-    "adjusted_rank": 457
+    "adjusted_rank": 457,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ousmanedieng_okc",
@@ -20149,7 +21520,10 @@
     "value_rank": 451,
     "position_multiplier": 1.1,
     "adjusted_value": -5.05,
-    "adjusted_rank": 458
+    "adjusted_rank": 458,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "drakepowell_bkn",
@@ -20193,7 +21567,10 @@
     "value_rank": 452,
     "position_multiplier": 1.1,
     "adjusted_value": -5.07,
-    "adjusted_rank": 459
+    "adjusted_rank": 459,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "yanickonanniederhauser_lac",
@@ -20237,7 +21614,10 @@
     "value_rank": 454,
     "position_multiplier": 1.1,
     "adjusted_value": -5.08,
-    "adjusted_rank": 460
+    "adjusted_rank": 460,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jeffgreen_hou",
@@ -20281,7 +21661,10 @@
     "value_rank": 457,
     "position_multiplier": 1.1,
     "adjusted_value": -5.13,
-    "adjusted_rank": 461
+    "adjusted_rank": 461,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bismackbiyombo_fa",
@@ -20325,7 +21708,10 @@
     "value_rank": 458,
     "position_multiplier": 1.1,
     "adjusted_value": -5.15,
-    "adjusted_rank": 462
+    "adjusted_rank": 462,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "keionbrooksjr_fa",
@@ -20369,7 +21755,10 @@
     "value_rank": 480,
     "adjusted_value": -5.15,
     "position_multiplier": 1.0,
-    "adjusted_rank": 463
+    "adjusted_rank": 463,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "coryjoseph_fa",
@@ -20413,7 +21802,10 @@
     "value_rank": 488,
     "position_multiplier": 0.98,
     "adjusted_value": -5.16,
-    "adjusted_rank": 464
+    "adjusted_rank": 464,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "liammcneeley_cha",
@@ -20457,7 +21849,10 @@
     "value_rank": 461,
     "position_multiplier": 1.1,
     "adjusted_value": -5.19,
-    "adjusted_rank": 465
+    "adjusted_rank": 465,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanmclaughlin_sa",
@@ -20501,7 +21896,10 @@
     "value_rank": 491,
     "position_multiplier": 0.98,
     "adjusted_value": -5.2,
-    "adjusted_rank": 466
+    "adjusted_rank": 466,
+    "injury_status": "DTD",
+    "injury_description": "undisclosed",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "sionjames_cha",
@@ -20545,7 +21943,10 @@
     "value_rank": 462,
     "position_multiplier": 1.1,
     "adjusted_value": -5.23,
-    "adjusted_rank": 467
+    "adjusted_rank": 467,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaecrowder_fa",
@@ -20589,7 +21990,10 @@
     "value_rank": 463,
     "position_multiplier": 1.1,
     "adjusted_value": -5.25,
-    "adjusted_rank": 468
+    "adjusted_rank": 468,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "rayanrupert_por",
@@ -20633,7 +22037,10 @@
     "value_rank": 492,
     "position_multiplier": 0.98,
     "adjusted_value": -5.25,
-    "adjusted_rank": 469
+    "adjusted_rank": 469,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanwalsh_bos",
@@ -20677,7 +22084,10 @@
     "value_rank": 464,
     "position_multiplier": 1.1,
     "adjusted_value": -5.27,
-    "adjusted_rank": 470
+    "adjusted_rank": 470,
+    "injury_status": "DTD",
+    "injury_description": "groin",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "trevelinqueen_fa",
@@ -20721,7 +22131,10 @@
     "value_rank": 465,
     "position_multiplier": 1.1,
     "adjusted_value": -5.33,
-    "adjusted_rank": 471
+    "adjusted_rank": 471,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dannywolf_bkn",
@@ -20765,7 +22178,10 @@
     "value_rank": 466,
     "position_multiplier": 1.1,
     "adjusted_value": -5.35,
-    "adjusted_rank": 472
+    "adjusted_rank": 472,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "svimykhailiuk_uta",
@@ -20809,7 +22225,10 @@
     "value_rank": 467,
     "position_multiplier": 1.1,
     "adjusted_value": -5.45,
-    "adjusted_rank": 473
+    "adjusted_rank": 473,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kevinlove_uta",
@@ -20853,7 +22272,10 @@
     "value_rank": 468,
     "position_multiplier": 1.1,
     "adjusted_value": -5.48,
-    "adjusted_rank": 474
+    "adjusted_rank": 474,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "codywilliams_uta",
@@ -20897,7 +22319,10 @@
     "value_rank": 469,
     "position_multiplier": 1.1,
     "adjusted_value": -5.49,
-    "adjusted_rank": 475
+    "adjusted_rank": 475,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chazlanier_det",
@@ -20941,7 +22366,10 @@
     "value_rank": 470,
     "position_multiplier": 1.1,
     "adjusted_value": -5.49,
-    "adjusted_rank": 476
+    "adjusted_rank": 476,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "marjonbeauchamp_fa",
@@ -20985,7 +22413,10 @@
     "value_rank": 472,
     "position_multiplier": 1.1,
     "adjusted_value": -5.53,
-    "adjusted_rank": 477
+    "adjusted_rank": 477,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "antonioreeves_cha",
@@ -21029,7 +22460,10 @@
     "value_rank": 473,
     "position_multiplier": 1.1,
     "adjusted_value": -5.53,
-    "adjusted_rank": 478
+    "adjusted_rank": 478,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jevoncarter_chi",
@@ -21073,7 +22507,10 @@
     "value_rank": 502,
     "position_multiplier": 0.98,
     "adjusted_value": -5.59,
-    "adjusted_rank": 479
+    "adjusted_rank": 479,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamalcain_fa",
@@ -21117,7 +22554,10 @@
     "value_rank": 474,
     "position_multiplier": 1.1,
     "adjusted_value": -5.6,
-    "adjusted_rank": 480
+    "adjusted_rank": 480,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jetthoward_orl",
@@ -21161,7 +22601,10 @@
     "value_rank": 475,
     "position_multiplier": 1.1,
     "adjusted_value": -5.62,
-    "adjusted_rank": 481
+    "adjusted_rank": 481,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jordanmiller_lac",
@@ -21205,7 +22648,10 @@
     "value_rank": 477,
     "position_multiplier": 1.1,
     "adjusted_value": -5.63,
-    "adjusted_rank": 482
+    "adjusted_rank": 482,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johnibroome_phi",
@@ -21249,7 +22695,10 @@
     "value_rank": 478,
     "position_multiplier": 1.1,
     "adjusted_value": -5.64,
-    "adjusted_rank": 483
+    "adjusted_rank": 483,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chrisduarte_fa",
@@ -21293,7 +22742,10 @@
     "value_rank": 479,
     "position_multiplier": 1.1,
     "adjusted_value": -5.64,
-    "adjusted_rank": 484
+    "adjusted_rank": 484,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "garretttemple_tor",
@@ -21337,7 +22789,10 @@
     "value_rank": 505,
     "position_multiplier": 0.98,
     "adjusted_value": -5.64,
-    "adjusted_rank": 485
+    "adjusted_rank": 485,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "killianhayes_fa",
@@ -21381,7 +22836,10 @@
     "value_rank": 506,
     "position_multiplier": 0.98,
     "adjusted_value": -5.66,
-    "adjusted_rank": 486
+    "adjusted_rank": 486,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "krismurray_por",
@@ -21425,7 +22883,10 @@
     "value_rank": 481,
     "position_multiplier": 1.1,
     "adjusted_value": -5.68,
-    "adjusted_rank": 487
+    "adjusted_rank": 487,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dominickbarlow_phi",
@@ -21469,7 +22930,10 @@
     "value_rank": 482,
     "position_multiplier": 1.1,
     "adjusted_value": -5.72,
-    "adjusted_rank": 488
+    "adjusted_rank": 488,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "arielhukporti_ny",
@@ -21513,7 +22977,10 @@
     "value_rank": 483,
     "position_multiplier": 1.1,
     "adjusted_value": -5.73,
-    "adjusted_rank": 489
+    "adjusted_rank": 489,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "baylorscheierman_bos",
@@ -21557,7 +23024,10 @@
     "value_rank": 484,
     "position_multiplier": 1.1,
     "adjusted_value": -5.74,
-    "adjusted_rank": 490
+    "adjusted_rank": 490,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "justinedwards_phi",
@@ -21601,7 +23071,10 @@
     "value_rank": 485,
     "position_multiplier": 1.1,
     "adjusted_value": -5.74,
-    "adjusted_rank": 491
+    "adjusted_rank": 491,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "yukikawamura_chi",
@@ -21645,7 +23118,10 @@
     "value_rank": 504,
     "adjusted_value": -5.74,
     "position_multiplier": 1.0,
-    "adjusted_rank": 492
+    "adjusted_rank": 492,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kjsimpson_cha",
@@ -21689,7 +23165,10 @@
     "value_rank": 509,
     "position_multiplier": 0.98,
     "adjusted_value": -5.75,
-    "adjusted_rank": 493
+    "adjusted_rank": 493,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ajlawson_fa",
@@ -21733,7 +23212,10 @@
     "value_rank": 486,
     "position_multiplier": 1.1,
     "adjusted_value": -5.76,
-    "adjusted_rank": 494
+    "adjusted_rank": 494,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "damionbaugh_fa",
@@ -21777,7 +23259,10 @@
     "value_rank": 510,
     "position_multiplier": 0.98,
     "adjusted_value": -5.78,
-    "adjusted_rank": 495
+    "adjusted_rank": 495,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zekennaji_den",
@@ -21821,7 +23306,10 @@
     "value_rank": 487,
     "position_multiplier": 1.1,
     "adjusted_value": -5.79,
-    "adjusted_rank": 496
+    "adjusted_rank": 496,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tylersmith_mil",
@@ -21865,7 +23353,10 @@
     "value_rank": 489,
     "position_multiplier": 1.1,
     "adjusted_value": -5.81,
-    "adjusted_rank": 497
+    "adjusted_rank": 497,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joeingles_min",
@@ -21909,7 +23400,10 @@
     "value_rank": 490,
     "position_multiplier": 1.1,
     "adjusted_value": -5.81,
-    "adjusted_rank": 498
+    "adjusted_rank": 498,
+    "injury_status": "DTD",
+    "injury_description": "groin",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "marcusbagley_fa",
@@ -21953,7 +23447,10 @@
     "value_rank": 507,
     "adjusted_value": -5.81,
     "position_multiplier": 1.0,
-    "adjusted_rank": 499
+    "adjusted_rank": 499,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jalenpickett_den",
@@ -21997,7 +23494,10 @@
     "value_rank": 511,
     "position_multiplier": 0.98,
     "adjusted_value": -5.86,
-    "adjusted_rank": 500
+    "adjusted_rank": 500,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "pellelarsson_mia",
@@ -22041,7 +23541,10 @@
     "value_rank": 493,
     "position_multiplier": 1.1,
     "adjusted_value": -5.93,
-    "adjusted_rank": 501
+    "adjusted_rank": 501,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "noahpenda_orl",
@@ -22085,7 +23588,10 @@
     "value_rank": 494,
     "position_multiplier": 1.1,
     "adjusted_value": -5.96,
-    "adjusted_rank": 502
+    "adjusted_rank": 502,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "adouthiero_lal",
@@ -22129,7 +23635,10 @@
     "value_rank": 495,
     "position_multiplier": 1.1,
     "adjusted_value": -6.01,
-    "adjusted_rank": 503
+    "adjusted_rank": 503,
+    "injury_status": "DTD",
+    "injury_description": "knee",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "tosanevbuomwan_bkn",
@@ -22173,7 +23682,10 @@
     "value_rank": 496,
     "position_multiplier": 1.1,
     "adjusted_value": -6.02,
-    "adjusted_rank": 504
+    "adjusted_rank": 504,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jtthor_fa",
@@ -22217,7 +23729,10 @@
     "value_rank": 497,
     "position_multiplier": 1.1,
     "adjusted_value": -6.04,
-    "adjusted_rank": 505
+    "adjusted_rank": 505,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "oshaebrissett_fa",
@@ -22261,7 +23776,10 @@
     "value_rank": 498,
     "position_multiplier": 1.1,
     "adjusted_value": -6.05,
-    "adjusted_rank": 506
+    "adjusted_rank": 506,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "joanberinger_min",
@@ -22305,7 +23823,10 @@
     "value_rank": 499,
     "position_multiplier": 1.1,
     "adjusted_value": -6.08,
-    "adjusted_rank": 507
+    "adjusted_rank": 507,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "willriley_was",
@@ -22349,7 +23870,10 @@
     "value_rank": 500,
     "position_multiplier": 1.1,
     "adjusted_value": -6.16,
-    "adjusted_rank": 508
+    "adjusted_rank": 508,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "orlandorobinson_orl",
@@ -22393,7 +23917,10 @@
     "value_rank": 501,
     "position_multiplier": 1.1,
     "adjusted_value": -6.2,
-    "adjusted_rank": 509
+    "adjusted_rank": 509,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "lesterquinones_fa",
@@ -22437,7 +23964,10 @@
     "value_rank": 503,
     "position_multiplier": 1.1,
     "adjusted_value": -6.29,
-    "adjusted_rank": 510
+    "adjusted_rank": 510,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "bronnyjames_lal",
@@ -22481,7 +24011,10 @@
     "value_rank": 519,
     "position_multiplier": 0.98,
     "adjusted_value": -6.29,
-    "adjusted_rank": 511
+    "adjusted_rank": 511,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kobebufkin_atl",
@@ -22525,7 +24058,10 @@
     "value_rank": 520,
     "position_multiplier": 0.98,
     "adjusted_value": -6.31,
-    "adjusted_rank": 512
+    "adjusted_rank": 512,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tajgibson_fa",
@@ -22569,7 +24105,10 @@
     "value_rank": 508,
     "position_multiplier": 1.1,
     "adjusted_value": -6.44,
-    "adjusted_rank": 513
+    "adjusted_rank": 513,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "naeqwantomlin_cle",
@@ -22613,7 +24152,10 @@
     "value_rank": 523,
     "adjusted_value": -6.65,
     "position_multiplier": 1.0,
-    "adjusted_rank": 514
+    "adjusted_rank": 514,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "patrickbaldwinjr_lac",
@@ -22657,7 +24199,10 @@
     "value_rank": 512,
     "position_multiplier": 1.1,
     "adjusted_value": -6.66,
-    "adjusted_rank": 515
+    "adjusted_rank": 515,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "hugogonzlez_bos",
@@ -22701,7 +24246,10 @@
     "value_rank": 513,
     "position_multiplier": 1.1,
     "adjusted_value": -6.69,
-    "adjusted_rank": 516
+    "adjusted_rank": 516,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "malikbeasley_fa",
@@ -22745,7 +24293,10 @@
     "value_rank": 514,
     "position_multiplier": 1.1,
     "adjusted_value": -6.69,
-    "adjusted_rank": 517
+    "adjusted_rank": 517,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "reecebeekman_bkn",
@@ -22789,7 +24340,10 @@
     "value_rank": 530,
     "position_multiplier": 0.98,
     "adjusted_value": -6.77,
-    "adjusted_rank": 518
+    "adjusted_rank": 518,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "torreycraig_fa",
@@ -22833,7 +24387,10 @@
     "value_rank": 515,
     "position_multiplier": 1.1,
     "adjusted_value": -6.79,
-    "adjusted_rank": 519
+    "adjusted_rank": 519,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tysonetienne_bkn",
@@ -22877,7 +24434,10 @@
     "value_rank": 531,
     "adjusted_value": -6.93,
     "position_multiplier": 1.0,
-    "adjusted_rank": 520
+    "adjusted_rank": 520,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "deandrejordan_den",
@@ -22921,7 +24481,10 @@
     "value_rank": 516,
     "position_multiplier": 1.1,
     "adjusted_value": -6.94,
-    "adjusted_rank": 521
+    "adjusted_rank": 521,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "huntertyson_den",
@@ -22965,7 +24528,10 @@
     "value_rank": 517,
     "position_multiplier": 1.1,
     "adjusted_value": -6.96,
-    "adjusted_rank": 522
+    "adjusted_rank": 522,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chrislivingston_mil",
@@ -23009,7 +24575,10 @@
     "value_rank": 518,
     "position_multiplier": 1.1,
     "adjusted_value": -7.01,
-    "adjusted_rank": 523
+    "adjusted_rank": 523,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "drewtimme_bkn",
@@ -23053,7 +24622,10 @@
     "value_rank": 532,
     "adjusted_value": -7.08,
     "position_multiplier": 1.0,
-    "adjusted_rank": 524
+    "adjusted_rank": 524,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "zaviersimpson_fa",
@@ -23097,7 +24669,10 @@
     "value_rank": 536,
     "position_multiplier": 0.98,
     "adjusted_value": -7.2,
-    "adjusted_rank": 525
+    "adjusted_rank": 525,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamareebouyea_mil",
@@ -23141,7 +24716,10 @@
     "value_rank": 537,
     "position_multiplier": 0.98,
     "adjusted_value": -7.2,
-    "adjusted_rank": 526
+    "adjusted_rank": 526,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "chumaokeke_fa",
@@ -23185,7 +24763,10 @@
     "value_rank": 521,
     "position_multiplier": 1.1,
     "adjusted_value": -7.27,
-    "adjusted_rank": 527
+    "adjusted_rank": 527,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "oliviermaxenceprosper_dal",
@@ -23229,7 +24810,10 @@
     "value_rank": 522,
     "position_multiplier": 1.1,
     "adjusted_value": -7.29,
-    "adjusted_rank": 528
+    "adjusted_rank": 528,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dougmcdermott_sac",
@@ -23273,7 +24857,10 @@
     "value_rank": 524,
     "position_multiplier": 1.1,
     "adjusted_value": -7.34,
-    "adjusted_rank": 529
+    "adjusted_rank": 529,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jaylennowell_fa",
@@ -23317,7 +24904,10 @@
     "value_rank": 525,
     "position_multiplier": 1.1,
     "adjusted_value": -7.37,
-    "adjusted_rank": 530
+    "adjusted_rank": 530,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "maxwelllewis_bkn",
@@ -23361,7 +24951,10 @@
     "value_rank": 526,
     "position_multiplier": 1.1,
     "adjusted_value": -7.52,
-    "adjusted_rank": 531
+    "adjusted_rank": 531,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "kobebrown_lac",
@@ -23405,7 +24998,10 @@
     "value_rank": 527,
     "position_multiplier": 1.1,
     "adjusted_value": -7.57,
-    "adjusted_rank": 532
+    "adjusted_rank": 532,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "johnnydavis_fa",
@@ -23449,7 +25045,10 @@
     "value_rank": 528,
     "position_multiplier": 1.1,
     "adjusted_value": -7.58,
-    "adjusted_rank": 533
+    "adjusted_rank": 533,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "colbyjones_det",
@@ -23493,7 +25092,10 @@
     "value_rank": 529,
     "position_multiplier": 1.1,
     "adjusted_value": -7.58,
-    "adjusted_rank": 534
+    "adjusted_rank": 534,
+    "injury_status": "DTD",
+    "injury_description": "ankle",
+    "injury_date": "2025-10-12"
   },
   {
     "player_id": "jalenhoodschifino_fa",
@@ -23537,7 +25139,10 @@
     "value_rank": 533,
     "position_multiplier": 1.1,
     "adjusted_value": -7.88,
-    "adjusted_rank": 535
+    "adjusted_rank": 535,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "coleswider_fa",
@@ -23581,7 +25186,10 @@
     "value_rank": 534,
     "position_multiplier": 1.1,
     "adjusted_value": -7.98,
-    "adjusted_rank": 536
+    "adjusted_rank": 536,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dillonjones_was",
@@ -23625,7 +25233,10 @@
     "value_rank": 535,
     "position_multiplier": 1.1,
     "adjusted_value": -8.03,
-    "adjusted_rank": 537
+    "adjusted_rank": 537,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jacksonrowe_gs",
@@ -23669,7 +25280,10 @@
     "value_rank": 540,
     "adjusted_value": -8.08,
     "position_multiplier": 1.0,
-    "adjusted_rank": 538
+    "adjusted_rank": 538,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "elfridpayton_fa",
@@ -23713,7 +25327,10 @@
     "value_rank": 543,
     "position_multiplier": 0.98,
     "adjusted_value": -8.19,
-    "adjusted_rank": 539
+    "adjusted_rank": 539,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "ronharperjr_det",
@@ -23757,7 +25374,10 @@
     "value_rank": 538,
     "position_multiplier": 1.1,
     "adjusted_value": -8.5,
-    "adjusted_rank": 540
+    "adjusted_rank": 540,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tristanthompson_fa",
@@ -23801,7 +25421,10 @@
     "value_rank": 539,
     "position_multiplier": 1.1,
     "adjusted_value": -8.72,
-    "adjusted_rank": 541
+    "adjusted_rank": 541,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "dariqwhitehead_bkn",
@@ -23845,7 +25468,10 @@
     "value_rank": 541,
     "position_multiplier": 1.1,
     "adjusted_value": -8.95,
-    "adjusted_rank": 542
+    "adjusted_rank": 542,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "jamesjohnson_ind",
@@ -23889,7 +25515,10 @@
     "value_rank": 542,
     "position_multiplier": 1.1,
     "adjusted_value": -9.14,
-    "adjusted_rank": 543
+    "adjusted_rank": 543,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "tazemoore_fa",
@@ -23933,7 +25562,10 @@
     "value_rank": 544,
     "adjusted_value": -9.85,
     "position_multiplier": 1.0,
-    "adjusted_rank": 544
+    "adjusted_rank": 544,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   },
   {
     "player_id": "isaiahmobley_fa",
@@ -23977,6 +25609,9 @@
     "value_rank": 545,
     "position_multiplier": 1.1,
     "adjusted_value": -12.03,
-    "adjusted_rank": 545
+    "adjusted_rank": 545,
+    "injury_status": null,
+    "injury_description": null,
+    "injury_date": null
   }
 ]
