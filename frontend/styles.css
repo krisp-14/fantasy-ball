@@ -404,6 +404,28 @@ section h3 {
     font-style: italic;
 }
 
+.player-ai-insight {
+    background: rgba(102, 126, 234, 0.15);
+    border-left: 3px solid #667eea;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.ai-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.ai-text {
+    color: #d4d4f7;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
 .player-actions {
     display: flex;
     gap: 8px;
@@ -521,7 +543,9 @@ section h3 {
    ============================================================================ */
 
 .modal {
-    display: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     position: fixed;
     z-index: 1000;
     left: 0;
@@ -534,7 +558,6 @@ section h3 {
 
 .modal-content {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-    margin: 5% auto;
     padding: 30px;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
@@ -542,6 +565,8 @@ section h3 {
     max-width: 800px;
     max-height: 80vh;
     overflow-y: auto;
+    position: relative;
+    z-index: 1001;
 }
 
 .close {
@@ -567,12 +592,11 @@ section h3 {
 }
 
 .modal-overlay {
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.5);
     z-index: 999;
 }
 
@@ -838,6 +862,223 @@ section h3 {
     background: rgba(241, 196, 15, 0.2);
     color: #f1c40f;
     border: 1px solid rgba(241, 196, 15, 0.3);
+}
+
+/* ============================================================================
+   Urgency Badges
+   ============================================================================ */
+
+.urgency-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.urgency-high {
+    background: rgba(255, 87, 34, 0.3);
+    color: #ff5722;
+    border: 1px solid rgba(255, 87, 34, 0.5);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.urgency-medium {
+    background: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+    border: 1px solid rgba(255, 193, 7, 0.4);
+}
+
+.urgency-low {
+    background: rgba(76, 175, 80, 0.2);
+    color: #4caf50;
+    border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.urgency-likely_gone {
+    background: rgba(158, 158, 158, 0.2);
+    color: #9e9e9e;
+    border: 1px solid rgba(158, 158, 158, 0.3);
+}
+
+.player-card.urgent {
+    border: 2px solid rgba(255, 87, 34, 0.5);
+    background: rgba(255, 87, 34, 0.05);
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+/* ============================================================================
+   Positional Scarcity
+   ============================================================================ */
+
+.scarcity-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.scarcity-alert {
+    background: rgba(255, 87, 34, 0.3);
+    color: #ff5722;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 8px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.scarcity-item {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    padding: 10px 12px;
+    border-left: 3px solid transparent;
+}
+
+.scarcity-item.high {
+    border-left-color: #e74c3c;
+    background: rgba(231, 76, 60, 0.1);
+}
+
+.scarcity-item.medium {
+    border-left-color: #f1c40f;
+    background: rgba(241, 196, 15, 0.1);
+}
+
+.scarcity-item.low {
+    border-left-color: #2ecc71;
+    background: rgba(46, 204, 113, 0.1);
+}
+
+.scarcity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.scarcity-pos {
+    font-weight: 700;
+    font-size: 14px;
+    color: #667eea;
+}
+
+.scarcity-indicator {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.scarcity-details {
+    font-size: 12px;
+    color: #aaa;
+    line-height: 1.5;
+}
+
+.scarcity-stat {
+    margin-bottom: 4px;
+}
+
+.scarcity-roster {
+    color: #888;
+}
+
+.scarcity-roster.need-priority {
+    color: #ff5722;
+    font-weight: 600;
+}
+
+/* ============================================================================
+   Next Pick Preview
+   ============================================================================ */
+
+.next-pick-section {
+    margin-bottom: 16px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.next-pick-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(156, 39, 176, 0.2);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 3px solid #9c27b0;
+}
+
+.next-pick-title {
+    font-weight: 700;
+    font-size: 14px;
+    color: #ce93d8;
+}
+
+.next-pick-distance {
+    font-size: 12px;
+    color: #ba68c8;
+    font-weight: 600;
+}
+
+.next-pick-target {
+    display: flex;
+    gap: 10px;
+    background: rgba(156, 39, 176, 0.1);
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border: 1px solid rgba(156, 39, 176, 0.2);
+    transition: all 0.2s;
+}
+
+.next-pick-target:hover {
+    background: rgba(156, 39, 176, 0.2);
+    border-color: #9c27b0;
+}
+
+.target-rank {
+    background: linear-gradient(135deg, #9c27b0 0%, #7b1fa2 100%);
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.target-info {
+    flex: 1;
+}
+
+.target-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.target-details {
+    font-size: 12px;
+    color: #ba68c8;
+    margin-bottom: 4px;
+}
+
+.target-reason {
+    font-size: 11px;
+    color: #999;
+    font-style: italic;
 }
 
 /* ============================================================================

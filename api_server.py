@@ -3,8 +3,9 @@ from flask_cors import CORS
 import json
 from difflib import SequenceMatcher
 import team_manager
-from recommendation_engine import get_recommendations
+from recommendation_engine import get_recommendations, get_next_pick_targets
 from injury_scraper import get_injuries, update_player_injuries
+from scarcity_analyzer import analyze_positional_scarcity, detect_position_run
 
 app = Flask(__name__)
 CORS(app)
@@ -110,11 +111,29 @@ def get_team_summary_data():
     team_state = load_json('team_tracker.json')
 
     num_players = len(team_state['my_team']['players'])
+    
+    # Get draft timing info
+    draft_config = team_state.get('draft_config', {})
+    my_picks = draft_config.get('my_picks', [])
+    current_pick = team_state.get('current_overall_pick', 1)
+    
+    # Find next pick
+    next_pick = None
+    for pick in my_picks:
+        if pick >= current_pick:
+            next_pick = pick
+            break
+    
+    picks_until_next = next_pick - current_pick if next_pick else 0
 
     summary = {
         'players': team_state['my_team']['players'],
         'roster_spots': team_state['my_team']['roster_spots'],
         'picks_made': team_state['picks_made'],
+        'current_overall_pick': current_pick,
+        'next_pick': next_pick,
+        'picks_until_next': picks_until_next,
+        'my_pick_schedule': my_picks,
         'category_balance': {}
     }
 
@@ -343,6 +362,11 @@ def mark_drafted():
             'position': player.get('position', ''),
             'pick_number': len(draft_history) + 1
         })
+        
+        # Auto-increment current overall pick
+        team_state = load_json('team_tracker.json')
+        team_state['current_overall_pick'] = team_state.get('current_overall_pick', 1) + 1
+        save_json('team_tracker.json', team_state)
 
         return jsonify({
             'success': True,
@@ -487,6 +511,58 @@ def reset_draft():
 
         return jsonify({'success': True, 'message': 'Draft reset successfully'})
 
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+@app.route('/api/update-current-pick', methods=['POST'])
+def update_current_pick():
+    """Update the current overall pick number"""
+    try:
+        data = request.json
+        new_pick = data.get('current_pick')
+        
+        if not new_pick:
+            return jsonify({'error': 'current_pick required'}), 400
+        
+        team_state = load_json('team_tracker.json')
+        team_state['current_overall_pick'] = int(new_pick)
+        save_json('team_tracker.json', team_state)
+        
+        return jsonify({
+            'success': True,
+            'current_pick': new_pick,
+            'message': f'Updated to pick #{new_pick}'
+        })
+    
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+@app.route('/api/scarcity-analysis', methods=['GET'])
+def get_scarcity_analysis():
+    """Get positional scarcity analysis"""
+    try:
+        # Analyze scarcity including draft history
+        scarcity_data = analyze_positional_scarcity(draft_history)
+        
+        # Detect position runs
+        position_run = detect_position_run(draft_history)
+        
+        return jsonify({
+            'scarcity': scarcity_data,
+            'position_run': position_run
+        })
+    
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+@app.route('/api/next-pick-targets', methods=['GET'])
+def get_next_pick_targets_api():
+    """Get top 5 targets specifically for your next pick"""
+    try:
+        targets = get_next_pick_targets(top_n=5)
+        
+        return jsonify(targets)
+    
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 

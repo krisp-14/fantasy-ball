@@ -7,6 +7,9 @@ oauth2_creds_token.json
 secrets.json
 token.json
 
+# Environment variables
+.env
+
 # Personal notes
 learning_guide.md
 steps.md

@@ -76,6 +76,14 @@ async function getCategoryBalance() {
     return await fetchAPI('/category-balance');
 }
 
+async function getScarcityAnalysis() {
+    return await fetchAPI('/scarcity-analysis');
+}
+
+async function getNextPickTargets() {
+    return await fetchAPI('/next-pick-targets');
+}
+
 async function resetDraft() {
     return await fetchAPI('/reset', { method: 'POST' });
 }
@@ -101,6 +109,27 @@ function getStatusIcon(status) {
         'GTD': '🟡'
     };
     return icons[status] || '';
+}
+
+function getUrgencyIcon(level) {
+    const icons = {
+        'high': '🔥',
+        'medium': '⚠️',
+        'low': '✅',
+        'likely_gone': '❌'
+    };
+    return icons[level] || '';
+}
+
+function getUrgencyText(level) {
+    const text = {
+        'high': 'DRAFT NOW',
+        'medium': 'Consider',
+        'low': 'Can Wait',
+        'likely_gone': 'Late Value',
+        'last_round': ''
+    };
+    return text[level] || '';
 }
 
 function showAlert(message, type = 'info') {
@@ -132,9 +161,21 @@ function renderMyTeam(teamData) {
         </div>
     `).join('');
 
-    // Update header stats
+    // Update header stats with draft timing
     document.getElementById('team-size').textContent = `Team: ${teamData.players.length}/13`;
-    document.getElementById('pick-number').textContent = `Pick #${teamData.picks_made + 1}`;
+    
+    const currentPick = teamData.current_overall_pick || 1;
+    const nextPick = teamData.next_pick;
+    const picksUntil = teamData.picks_until_next || 0;
+    
+    let pickText = `Overall Pick: ${currentPick}`;
+    if (nextPick && picksUntil > 0) {
+        pickText += ` • Your next: ${nextPick} (${picksUntil} away)`;
+    } else if (nextPick && picksUntil === 0) {
+        pickText += ` • 🔥 YOUR PICK NOW!`;
+    }
+    
+    document.getElementById('pick-number').textContent = pickText;
 }
 
 function renderCategoryBalance(balance) {
@@ -170,6 +211,83 @@ function renderCategoryBalance(balance) {
     `).join('');
 }
 
+function renderPositionalScarcity(scarcityData) {
+    const container = document.getElementById('positional-scarcity');
+
+    if (!scarcityData || !scarcityData.scarcity) {
+        container.innerHTML = '<p class="empty-state">Loading scarcity data...</p>';
+        return;
+    }
+
+    const scarcity = scarcityData.scarcity;
+    const positionRun = scarcityData.position_run;
+
+    let html = '';
+
+    // Show position run alert if detected
+    if (positionRun) {
+        html += `<div class="scarcity-alert">${positionRun.alert}</div>`;
+    }
+
+    // Show position scarcity
+    html += Object.entries(scarcity).map(([pos, stats]) => `
+        <div class="scarcity-item ${stats.scarcity_level}">
+            <div class="scarcity-header">
+                <span class="scarcity-pos">${pos}</span>
+                <span class="scarcity-indicator">${stats.scarcity_label}</span>
+            </div>
+            <div class="scarcity-details">
+                <div class="scarcity-stat">${stats.drafted} drafted, ${stats.available} left</div>
+                <div class="scarcity-roster ${stats.need_priority ? 'need-priority' : ''}">
+                    Your roster: ${stats.my_count} ${pos}${stats.need_priority ? ' ⚠️ NEED' : ''}
+                </div>
+            </div>
+        </div>
+    `).join('');
+
+    container.innerHTML = html;
+}
+
+function renderNextPickTargets(targets) {
+    const container = document.getElementById('next-pick-preview');
+
+    if (!targets || targets.length === 0) {
+        container.innerHTML = '<p class="empty-state">No targets for next pick</p>';
+        return;
+    }
+
+    const targetPick = targets[0].target_pick || 'Next';
+    const currentPick = document.getElementById('pick-number').textContent.match(/\d+/)?.[0] || '?';
+    const picksAway = targetPick - currentPick;
+
+    container.innerHTML = `
+        <div class="next-pick-header">
+            <span class="next-pick-title">Pick #${targetPick} Targets</span>
+            <span class="next-pick-distance">${picksAway} picks away</span>
+        </div>
+        ${targets.map((target, index) => {
+            const injuryBadge = target.injury_status && target.injury_status !== 'Healthy'
+                ? `<span class="injury-badge injury-${target.injury_status.toLowerCase().replace(/\s+/g, '-')}">${getStatusIcon(target.injury_status)}</span>`
+                : '';
+
+            return `
+                <div class="next-pick-target">
+                    <div class="target-rank">${index + 1}</div>
+                    <div class="target-info">
+                        <div class="target-name">
+                            ${target.name} ${injuryBadge}
+                        </div>
+                        <div class="target-details">
+                            ${target.position} • ADP: ${target.adp.toFixed(1)} • Score: ${target.recommendation_score.toFixed(1)}
+                        </div>
+                        <div class="target-reason">${target.reason}</div>
+                    </div>
+                </div>
+            `;
+        }).join('')}
+    `;
+}
+
 function renderRecommendations(recs) {
     const container = document.getElementById('recommendations-list');
 
@@ -186,20 +304,26 @@ function renderRecommendations(recs) {
             ? `<span class="injury-badge injury-${rec.injury_status.toLowerCase().replace(/\s+/g, '-')}">${getStatusIcon(rec.injury_status)} ${rec.injury_status}</span>`
             : '';
 
-        // Build team dropdown options
-        const teamOptions = leagueTeams.length > 0
-            ? leagueTeams.map(team => `<option value="${team}">${team}</option>`).join('')
+        // Urgency badge
+        const urgencyBadge = rec.urgency_level ? 
+            `<span class="urgency-badge urgency-${rec.urgency_level}">${getUrgencyIcon(rec.urgency_level)} ${getUrgencyText(rec.urgency_level)}</span>`
             : '';
 
+        // Build team dropdown options (exclude "Kris" since that's My Team at position 4)
+        const myTeamName = leagueTeams.length >= 4 ? leagueTeams[3] : 'My Team'; // Position 4 = index 3
+        const otherTeams = leagueTeams.filter((team, idx) => idx !== 3); // Remove position 4
+        const teamOptions = otherTeams.map(team => `<option value="${team}">${team}</option>`).join('');
+
         return `
-            <div class="player-card">
+            <div class="player-card ${rec.urgency_level === 'high' ? 'urgent' : ''}">
                 <div class="player-rank">${index + 1}</div>
                 <div class="player-info">
                     <div class="player-name">
                         ${rec.name}
                         ${injuryBadge}
+                        ${urgencyBadge}
                     </div>
-                    <div class="player-position">${rec.position}</div>
+                    <div class="player-position">${rec.position} • ADP: ${rec.adp ? rec.adp.toFixed(1) : 'N/A'}</div>
                 </div>
                 <div class="player-stats">
                     <div class="stat">
@@ -210,13 +334,23 @@ function renderRecommendations(recs) {
                         <span class="stat-label">Rank</span>
                         <span class="stat-value">#${rec.adjusted_rank}</span>
                     </div>
+                    <div class="stat">
+                        <span class="stat-label">Next Pick</span>
+                        <span class="stat-value">${rec.picks_until_next ? `${rec.picks_until_next} away` : 'Now'}</span>
+                    </div>
                 </div>
                 <div class="player-reason">${rec.reason}</div>
+                ${rec.ai_insight ? `
+                    <div class="player-ai-insight">
+                        <span class="ai-icon">🤖</span>
+                        <span class="ai-text">${rec.ai_insight}</span>
+                    </div>
+                ` : ''}
                 <div class="player-actions">
                     ${leagueTeams.length > 0 ? `
                         <select class="team-draft-select" data-player="${rec.name}">
                             <option value="">Draft as...</option>
-                            <option value="my-team">🏀 My Team</option>
+                            <option value="my-team">🏀 ${myTeamName}</option>
                             ${teamOptions}
                         </select>
                     ` : `
@@ -551,7 +685,9 @@ async function refreshData() {
         refreshTeam(),
         refreshRecommendations(),
         refreshRecentPicks(),
-        refreshAlerts()
+        refreshAlerts(),
+        refreshScarcity(),
+        refreshNextPickTargets()
     ]);
 }
 
@@ -597,6 +733,20 @@ async function refreshAlerts() {
     const alerts = await getAlerts();
     if (alerts) {
         renderAlerts(alerts);
+    }
+}
+
+async function refreshScarcity() {
+    const scarcityData = await getScarcityAnalysis();
+    if (scarcityData) {
+        renderPositionalScarcity(scarcityData);
+    }
+}
+
+async function refreshNextPickTargets() {
+    const targets = await getNextPickTargets();
+    if (targets) {
+        renderNextPickTargets(targets);
     }
 }
 

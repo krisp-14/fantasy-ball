@@ -1,6 +1,12 @@
 {
   "my_team": {
-    "players": [],
+    "players": [
+      "Shai Gilgeous-Alexander",
+      "Amen Thompson",
+      "Nikola Jokic",
+      "Austin Reaves",
+      "Brandon Ingram"
+    ],
     "roster_spots": {
       "PG": 0,
       "SG": 0,
@@ -11,41 +17,42 @@
       "BENCH": 0
     },
     "category_totals": {
-      "fg_pct_sum": 0,
-      "fg_pct_count": 0,
-      "ft_pct_sum": 0,
-      "ft_pct_count": 0,
-      "three_pm": 0,
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 0
+      "fg_pct_sum": 2.599,
+      "fg_pct_count": 5,
+      "ft_pct_sum": 4.059000000000001,
+      "ft_pct_count": 5,
+      "three_pm": 612.4,
+      "pts": 7885.5,
+      "reb": 2506.4,
+      "ast": 2273.3,
+      "stl": 465.3,
+      "blk": 268.8,
+      "to": 861.4000000000001
     },
     "category_z_scores": {
-      "fg_pct": 0,
-      "ft_pct": 0,
-      "three_pm": 0,
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 0
+      "fg_pct": 3.59,
+      "ft_pct": 2.6700000000000004,
+      "three_pm": 4.49,
+      "pts": 10.96,
+      "reb": 8.08,
+      "ast": 13.02,
+      "stl": 9.579999999999998,
+      "blk": 5.06,
+      "to": -9.450000000000001
     },
     "category_strength": {
       "fg_pct": 0,
       "ft_pct": 0,
       "three_pm": 0,
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 0
+      "pts": 2,
+      "reb": 1,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": -1
     }
   },
-  "picks_made": 0,
-  "next_pick": 4
+  "picks_made": 5,
+  "next_pick": 4,
+  "current_overall_pick": 53
 }

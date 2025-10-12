@@ -69,6 +69,9 @@ def add_player(player_name):
     # Add player to team
     team_data['my_team']['players'].append(player['name'])
     team_data['picks_made'] += 1
+    
+    # Auto-increment current overall pick
+    team_data['current_overall_pick'] = team_data.get('current_overall_pick', 1) + 1
 
     # Update category Z-scores (running totals)
     for cat in team_data['my_team']['category_z_scores'].keys():
